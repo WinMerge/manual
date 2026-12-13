@@ -109,6 +109,27 @@ différences.</para>
 ces colonnes.</para>
         </listitem>
       </varlistentry>
+
+      <varlistentry>
+        <term>Aligner: improve line alignment<indexterm>
+            <primary>aligner plugins</primary>
+          </indexterm></term>
+
+        <listitem>
+          <para>This type of plugin transforms the text used to determine line alignment
+during a comparison. It helps WinMerge match corresponding lines when the
+original text contains differences that would otherwise make alignment
+difficult.</para>
+
+          <para>The original file contents are not changed. The transformed text is used
+only to determine line alignment, while the original text is displayed in
+the Compare window.</para>
+
+          <para>Example plugin: an Aligner plugin can ignore indentation differences when
+matching lines in source code, or ignore specified columns when aligning CSV
+files.</para>
+        </listitem>
+      </varlistentry>
     </variablelist>
   </section>
 
@@ -124,11 +145,10 @@ lorsqu'une extension de fichier comparé correspond à une extension de la
 liste du plug-in, le plug-in est considéré comme un <firstterm>plug-in
 suggéré</firstterm></para>
 
-    <para>Il existe des options WinMerge distinctes pour les types de décompression et
-de précomparaison, décrites plus loin dans cette rubrique, qui vous
-permettent d'appliquer les plug-ins soit manuellement, soit
-automatiquement. Il n'y a pas de mode automatique pour les plug-ins de
-complément d'éditeur.</para>
+    <para>There are separate WinMerge options for the unpacking, prediffer, and
+aligner types, described later in this topic, that enable you to apply the
+plugins either manually or automatically. There is no automatic mode for
+editor complement plugins.</para>
 
     <para>Lorsque vous appliquez des plug-ins à un fichier sélectionné en utilisant le
 mode automatique, WinMerge recherche dans sa liste de plug-ins suggérés pour
@@ -373,13 +393,54 @@ vous n'avez donc pas besoin de réanalyser les fichiers.</para>
     </section>
 
     <section>
+      <title>Applying aligner plugins in the Folder Compare window</title>
+
+      <para>With aligner plugins, you set the mode
+(<firstterm>&lt;Automatic&gt;</firstterm> or
+<firstterm>&lt;None&gt;</firstterm>) or the plugin name for individual
+files.</para>
+
+      <para>To set the mode for one or more files in the Folder Compare window,
+right-click the files and choose <menuchoice> <guimenu>Plugin
+Settings</guimenu> <guisubmenu>Aligner Settings</guisubmenu> </menuchoice>,
+then choose one of the submenu options:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para><guisubmenu>&lt;Automatic&gt;</guisubmenu> selects the first aligner plugin
+available for the file type.</para>
+        </listitem>
+
+        <listitem>
+          <para><guisubmenu>&lt;None&gt;</guisubmenu> means that no aligner plugin is used.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Appuyez sur <keycap>F5</keycap> pour mettre à jour la fenêtre.</para>
+
+      <para>When you open a file from the Folder Compare window, your aligner setting
+for that file is applied before the File Compare window is opened.</para>
+    </section>
+
+    <section>
+      <title>Applying aligner plugins in the File Compare window</title>
+
+      <para>In the File Compare window, you can apply an aligner plugin by clicking
+<menuchoice> <guimenu>Plugins</guimenu> <guisubmenu>Aligner</guisubmenu>
+</menuchoice> and choosing one of the plugins in the list.  Suggested
+plugins are indicated at the top of the list.</para>
+
+      <para>The files are compared again after the plugin is applied, so you don't need
+to rescan the files.</para>
+    </section>
+
+    <section>
       <title>Utilisation de pipelines de plug-ins</title>
 
-      <para>Les pipelines de plug-ins permettent d'enchaîner plusieurs plug-ins et
-expressions de filtre en utilisant le caractère « pipe »
-(<keycap>|</keycap>) comme séparateur. Ces pipelines peuvent être utilisés
-avec tous les types de plug-ins : plug-ins de décompression (unpacker), de
-précomparaison (prediffer) et de complément d'édition (editor complement).</para>
+      <para>Plugin pipelines allow you to chain multiple plugins and filter expressions
+using the pipe character (<keycap>|</keycap>) as a separator. Plugin
+pipelines can be used with all plugin types: unpacker, prediffer, aligner,
+and editor complement plugins.</para>
 
       <para>Les plug-ins sont spécifiés par leur nom. Par exemple :</para>
 
@@ -2633,6 +2694,102 @@ exemple, les fichiers NC et BASIC).</para>
 
             <seg>Non</seg>
 
+            <seg>Non</seg>
+          </seglistitem>
+        </segmentedlist></para>
+    </section>
+
+    <section id="IgnoreAccents">
+      <title><filename>IgnoreAccents<indexterm>
+          <primary>IgnoreAccents plugin file</primary>
+        </indexterm></filename></title>
+    
+      <para>This plugin ignores differences in accents and diacritical marks.  It
+normalizes Unicode text to decomposed form, removes combining diacritical
+marks, and then normalizes the text to composed form.</para>
+    
+      <para>This plugin can also generate an Aligner pipeline, which uses the same text
+transformation to improve line alignment.</para>
+    
+      <para><segmentedlist>
+          <segtitle>Catégorie</segtitle>
+          <segtitle>Filtre de fichiers</segtitle>
+          <segtitle>Arguments du plug-in</segtitle>
+          <segtitle>Support de la boîte de dialogue des paramètres</segtitle>
+          <seglistitem>
+            <seg>Précomparateur</seg>
+            <seg><filename class="extension">*.nomatch</filename></seg>
+            <seg>Non</seg>
+          </seglistitem>
+        </segmentedlist></para>
+    </section>
+
+    <section id="IgnoreAllWhitespace">
+      <title><filename>IgnoreAllWhitespace<indexterm>
+          <primary>IgnoreAllWhitespace plugin file</primary>
+        </indexterm></filename></title>
+    
+      <para>This plugin ignores all whitespace characters, including spaces and tabs.</para>
+    
+      <para>This plugin can also generate an Aligner pipeline, which removes whitespace
+characters when matching lines.</para>
+    
+      <para><segmentedlist>
+          <segtitle>Catégorie</segtitle>
+          <segtitle>Filtre de fichiers</segtitle>
+          <segtitle>Arguments du plug-in</segtitle>
+          <segtitle>Support de la boîte de dialogue des paramètres</segtitle>
+          <seglistitem>
+            <seg>Précomparateur</seg>
+            <seg><filename class="extension">*.nomatch</filename></seg>
+            <seg>Non</seg>
+          </seglistitem>
+        </segmentedlist></para>
+    </section>
+    
+    <section id="IgnoreCase">
+      <title><filename>IgnoreCase<indexterm>
+          <primary>IgnoreCase plugin file</primary>
+        </indexterm></filename></title>
+    
+      <para>This plugin ignores differences between uppercase and lowercase letters.</para>
+    
+      <para>This plugin can also generate an Aligner pipeline, which converts text to
+lowercase when matching lines.</para>
+    
+      <para><segmentedlist>
+          <segtitle>Catégorie</segtitle>
+          <segtitle>Filtre de fichiers</segtitle>
+          <segtitle>Arguments du plug-in</segtitle>
+          <segtitle>Support de la boîte de dialogue des paramètres</segtitle>
+          <seglistitem>
+            <seg>Précomparateur</seg>
+            <seg><filename class="extension">*.nomatch</filename></seg>
+            <seg>Non</seg>
+          </seglistitem>
+        </segmentedlist></para>
+    </section>
+    
+    <section id="PreventBlankLineMatch">
+      <title><filename>PreventBlankLineMatch<indexterm>
+          <primary>PreventBlankLineMatch plugin file</primary>
+        </indexterm></filename></title>
+    
+      <para>This plugin prevents blank lines at different positions from being matched
+with each other during line alignment.</para>
+    
+      <para>Blank lines are replaced with unique identifiers based on the file path and
+line number, so that blank lines at different positions are treated as
+different lines.</para>
+    
+      <para><segmentedlist>
+          <segtitle>Catégorie</segtitle>
+          <segtitle>Filtre de fichiers</segtitle>
+          <segtitle>Arguments du plug-in</segtitle>
+          <segtitle>Support de la boîte de dialogue des paramètres</segtitle>
+          <seglistitem>
+            <seg>Aligner</seg>
+            <seg><filename class="extension">*.nomatch</filename></seg>
             <seg>Non</seg>
           </seglistitem>
         </segmentedlist></para>
