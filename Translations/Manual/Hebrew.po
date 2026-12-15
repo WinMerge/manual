@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WinMerge 2.16\n"
 "Report-Msgid-Bugs-To: https://github.com/WinMerge/winmerge/issues\n"
-"POT-Creation-Date: 2026-11-25 06:43+0900\n"
+"POT-Creation-Date: 2026-12-16 07:53+0900\n"
 "PO-Revision-Date: 2025-03-13 09:13+0900\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -662,25 +662,28 @@ msgid ""
 "r</option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/r-</option></"
 "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/e</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/f</option> <replaceable>filter</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/m</option> "
-"<replaceable>compare-method</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/t</option> <replaceable>window-type</replaceable></"
-"arg> <arg><option>/x</option></arg> <arg><option>/xq</option></arg> "
-"<arg><option>/s</option></arg> <arg><option>/sw</option></arg> <arg><option>/"
-"s-</option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/g</option> "
-"<replaceable>group-name</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/ul</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/um</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/ur</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/u</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/wl</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/wm</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/wr</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/new</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/self-compare</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/clipboard-compare</option></arg> <arg><option>/"
-"minimize</option></arg> <arg><option>/maximize</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/fl</option></arg> <arg "
+"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/"
+"displayfilter</option> <replaceable>filter-expression</replaceable></arg> "
+"<arg choice=\"opt\" rep=\"norepeat\"><option>/fd</option> "
+"<replaceable>filter-expression</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/m</option> <replaceable>compare-method</"
+"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/t</option> "
+"<replaceable>window-type</replaceable></arg> <arg><option>/x</option></arg> "
+"<arg><option>/xq</option></arg> <arg><option>/s</option></arg> <arg><option>/"
+"sw</option></arg> <arg><option>/s-</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/g</option> <replaceable>group-name</replaceable></"
+"arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ul</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/um</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/ur</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/u</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/wl</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/wm</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/wr</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/new</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/self-compare</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/clipboard-compare</option></arg> "
+"<arg><option>/minimize</option></arg> <arg><option>/maximize</option></arg> "
+"<arg choice=\"opt\" rep=\"norepeat\"><option>/fl</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/fm</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/fr</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/l</option> <replaceable>linenumber</"
@@ -785,7 +788,7 @@ msgstr ""
 "arg>"
 
 #. type: Content of: <article><cmdsynopsis>
-#: English/Command_line.xml:165
+#: English/Command_line.xml:171
 msgid ""
 "<command>WinMergeU</command> <arg choice=\"plain\" "
 "rep=\"norepeat\"><replaceable>conflictfile</replaceable></arg>"
@@ -794,7 +797,7 @@ msgstr ""
 "rep=\"norepeat\"><replaceable>conflictfile</replaceable></arg>"
 
 #. type: Content of: <article><para>
-#: English/Command_line.xml:171
+#: English/Command_line.xml:177
 msgid ""
 "Entering the command with no parameters or pathnames simply opens the "
 "WinMerge window. Parameters are prefixed with either a forward slash "
@@ -806,29 +809,66 @@ msgstr ""
 "literal> ). לנתיבים אין תו קידומת."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:178
+#: English/Command_line.xml:184
 msgid "<option>/?</option>"
 msgstr "<option>/?</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:180
+#: English/Command_line.xml:186
 msgid "Opens WinMerge Help at this topic."
 msgstr "פותח את עזרה של WinMerge בנושא זה."
 
+#. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
+#: English/Command_line.xml:192
+#, fuzzy
+#| msgid "in line filters"
+msgid "display filter"
+msgstr "במסנני שורות"
+
+#. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
+#: English/Command_line.xml:193 English/Command_line.xml:252
+#: English/Command_line.xml:268 English/Command_line.xml:284
+msgid "applying in command line"
+msgstr "החלה בשורת הפקודה"
+
+#. type: Content of: <article><variablelist><varlistentry><term>
+#: English/Command_line.xml:196
+#, fuzzy
+#| msgid "<option>/fileext <replaceable>file-extension</replaceable></option>"
+msgid ""
+"<option>/displayfilter <replaceable>filter-expression</replaceable></option>"
+msgstr "<option>/fileext <replaceable>file-extension</replaceable></option>"
+
+#. type: Content of: <article><variablelist><varlistentry><term>
+#: English/Command_line.xml:197
+#, fuzzy
+#| msgid "<option>/fileext <replaceable>file-extension</replaceable></option>"
+msgid "<option>/fd <replaceable>filter-expression</replaceable></option>"
+msgstr "<option>/fileext <replaceable>file-extension</replaceable></option>"
+
+#. type: Content of: <article><variablelist><varlistentry><listitem><para>
+#: English/Command_line.xml:199
+msgid ""
+"Applies a display filter expression and shows the display filter bar.  The "
+"filter target is inferred from the opened comparison window type: Text/Table "
+"compare applies a display line filter, and Folder compare applies a display "
+"file filter."
+msgstr ""
+
 #. type: Content of: <article><section><section><title><indexterm><seealso>
-#: English/Command_line.xml:186 English/Compare_dirs.xml:54
+#: English/Command_line.xml:208 English/Compare_dirs.xml:54
 #: English/Compare_dirs.xml:254 English/Open_paths.xml:288
 #: English/Open_paths.xml:294
 msgid "recursive folder compare"
 msgstr "השוואת תיקיות רקורסיבית"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:188
+#: English/Command_line.xml:210
 msgid "<option>/r</option>"
 msgstr "<option>/r</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:190
+#: English/Command_line.xml:212
 msgid ""
 "Compares all files in all subfolders (recursive compare). Unique folders "
 "(occurring only on one side) are listed in the compare result as separate "
@@ -844,17 +884,17 @@ msgstr ""
 "תיקיות המשנה."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:201
+#: English/Command_line.xml:223
 msgid "non-recursive folder compare"
 msgstr "השוואת תיקיות לא רקורסיבית"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:203
+#: English/Command_line.xml:225
 msgid "<option>/r-</option>"
 msgstr "<option>/r-</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:205
+#: English/Command_line.xml:227
 msgid ""
 "Compares all files within the specified folders but excludes the files and "
 "subfolders within its subfolders.  This allows for a shorter comparison time."
@@ -863,24 +903,24 @@ msgstr ""
 "בתוך תיקיות המשנה שלו. זה מאפשר זמן השוואה קצר יותר."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:213 English/Command_line.xml:297
-#: English/Command_line.xml:330 English/Command_line.xml:435
+#: English/Command_line.xml:235 English/Command_line.xml:319
+#: English/Command_line.xml:352 English/Command_line.xml:457
 #: English/Configuration.xml:277 English/Quick_start.xml:22
 msgid "WinMerge window"
 msgstr "חלון WinMerge"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:214
+#: English/Command_line.xml:236
 msgid "closing"
 msgstr "סגירה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:217
+#: English/Command_line.xml:239
 msgid "<option>/e</option>"
 msgstr "<option>/e</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:219
+#: English/Command_line.xml:241
 msgid ""
 "Enables you to close WinMerge with a single <keycap>Esc</keycap> key press. "
 "This is useful when you use WinMerge as an external compare application: you "
@@ -893,7 +933,7 @@ msgstr ""
 "keycap> מספר פעמים כדי לסגור את כל החלונות שלו."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:229 English/Configuration.xml:820
+#: English/Command_line.xml:251 English/Configuration.xml:820
 #: English/Configuration.xml:848 English/Configuration.xml:871
 #: English/Filters.xml:4 English/Filters.xml:96 English/Filters.xml:100
 #: English/Filters.xml:142 English/Filters.xml:1609 English/Filters.xml:1613
@@ -903,19 +943,13 @@ msgstr ""
 msgid "filters"
 msgstr "מסננים"
 
-#. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:230 English/Command_line.xml:246
-#: English/Command_line.xml:262
-msgid "applying in command line"
-msgstr "החלה בשורת הפקודה"
-
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:233
+#: English/Command_line.xml:255
 msgid "<option>/f</option>"
 msgstr "<option>/f</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:235
+#: English/Command_line.xml:257
 msgid ""
 "Applies a specified filter to restrict the comparison. The filter can be a "
 "filemask like <filename><userinput>*.h *.cpp</userinput></filename>, or the "
@@ -928,17 +962,17 @@ msgstr ""
 "או שם המכילים רווחים."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:245
+#: English/Command_line.xml:267
 msgid "compare method"
 msgstr "שיטת השוואה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:249
+#: English/Command_line.xml:271
 msgid "<option>/m <replaceable>compare-method</replaceable></option>"
 msgstr "<option>/m <replaceable>compare-method</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:251
+#: English/Command_line.xml:273
 #, fuzzy
 #| msgid ""
 #| "Sets the compare method to use for the comparison.  This can be one of "
@@ -958,17 +992,17 @@ msgstr ""
 "<userinput>SizeDate</userinput> או <userinput>Size</userinput>."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:261
+#: English/Command_line.xml:283
 msgid "window type"
 msgstr "סוג חלון"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:265
+#: English/Command_line.xml:287
 msgid "<option>/t <replaceable>window-type</replaceable></option>"
 msgstr "<option>/t <replaceable>window-type</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:267
+#: English/Command_line.xml:289
 msgid ""
 "Specifies the type of window in which to display files.  This can be one of "
 "the keywords <userinput>Text</userinput>, <userinput>Table</userinput>, "
@@ -981,12 +1015,12 @@ msgstr ""
 "<userinput>Webpage</userinput> או <userinput>Folder</userinput>."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:275
+#: English/Command_line.xml:297
 msgid "<option>/x</option>"
 msgstr "<option>/x</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:277
+#: English/Command_line.xml:299
 msgid ""
 "Closes WinMerge (after displaying an information dialog) when you start a "
 "comparison of identical files. The parameter has no effect after the "
@@ -1002,29 +1036,29 @@ msgstr ""
 "הבדלים."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:288
+#: English/Command_line.xml:310
 msgid "<option>/xq</option>"
 msgstr "<option>/xq</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:290
+#: English/Command_line.xml:312
 msgid ""
 "Is similar to <option>/x</option> but does not show the message about "
 "identical files."
 msgstr "דומה ל-<option>/x</option> אבל לא מציג את ההודעה על קבצים זהים."
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Command_line.xml:298 English/Configuration.xml:279
+#: English/Command_line.xml:320 English/Configuration.xml:279
 msgid "limiting instances"
 msgstr "הגבלת מופעים"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:301
+#: English/Command_line.xml:323
 msgid "<option>/s</option>"
 msgstr "<option>/s</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:303
+#: English/Command_line.xml:325
 msgid ""
 "Limits WinMerge windows to a single instance.  For example, if WinMerge is "
 "already running, a new compare opens in the same instance. Without this "
@@ -1036,12 +1070,12 @@ msgstr ""
 "אחרות, השוואה חדשה עשויה להיפתח בחלון הקיים או בחלון חדש."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:312
+#: English/Command_line.xml:334
 msgid "<option>/sw</option>"
 msgstr "<option>/sw</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:314
+#: English/Command_line.xml:336
 msgid ""
 "Limit the WinMerge window to one instance as well as the option /s.  "
 "However, it waits for the instance displaying the window to terminate."
@@ -1050,12 +1084,12 @@ msgstr ""
 "שהמופע המציג את החלון יסתיים."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:321
+#: English/Command_line.xml:343
 msgid "<option>/s-</option>"
 msgstr "<option>/s-</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:323
+#: English/Command_line.xml:345
 msgid ""
 "Ensure that another instance is always executed, ignoring the value of the "
 "\"Allow only one instance to run\" option."
@@ -1064,19 +1098,19 @@ msgstr ""
 "אחד\"."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:331
+#: English/Command_line.xml:353
 msgid "instance groups"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:334
+#: English/Command_line.xml:356
 #, fuzzy
 #| msgid "<option>/c <replaceable>charpos</replaceable></option>"
 msgid "<option>/g</option> <replaceable>group-name</replaceable>"
 msgstr "<option>/c <replaceable>charpos</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:337
+#: English/Command_line.xml:359
 msgid ""
 "Specifies a group name for the WinMerge instance. When used with the "
 "<option>/s</option> option, instances with the same group name share the "
@@ -1084,18 +1118,18 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <article><section><qandaset><qandaentry><question><para><indexterm><primary>
-#: English/Command_line.xml:345 English/Configuration.xml:430
+#: English/Command_line.xml:367 English/Configuration.xml:430
 #: English/Faq.xml:114
 msgid "MRU list"
 msgstr "רשימת MRU"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:348
+#: English/Command_line.xml:370
 msgid "<option>/ul</option>"
 msgstr "<option>/ul</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:350
+#: English/Command_line.xml:372
 msgid ""
 "Prevents WinMerge from adding the left path to the Most Recently Used (MRU) "
 "list. External applications should not add paths to the MRU list in the "
@@ -1106,12 +1140,12 @@ msgstr ""
 "או תיקיות."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:357
+#: English/Command_line.xml:379
 msgid "<option>/um</option>"
 msgstr "<option>/um</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:359
+#: English/Command_line.xml:381
 msgid ""
 "Prevents WinMerge from adding the middle path to the Most Recently Used "
 "(MRU) list. External applications should not add paths to the MRU list in "
@@ -1122,12 +1156,12 @@ msgstr ""
 "או תיקיות."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:366
+#: English/Command_line.xml:388
 msgid "<option>/ur</option>"
 msgstr "<option>/ur</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:368
+#: English/Command_line.xml:390
 msgid ""
 "Prevents WinMerge from adding the right path to the Most Recently Used (MRU) "
 "list. External applications should not add paths to the MRU list in the "
@@ -1138,12 +1172,12 @@ msgstr ""
 "או תיקיות."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:375
+#: English/Command_line.xml:397
 msgid "<option>/u</option>"
 msgstr "<option>/u</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:377
+#: English/Command_line.xml:399
 msgid ""
 "Prevents WinMerge from adding either path (left or right) to the Most "
 "Recently Used (MRU) list. External applications should not add paths to the "
@@ -1154,18 +1188,18 @@ msgstr ""
 "קבצים או תיקיות."
 
 #. type: Content of: <article><section><section><title><indexterm><see>
-#: English/Command_line.xml:386 English/Compare_dirs.xml:741
+#: English/Command_line.xml:408 English/Compare_dirs.xml:741
 #: English/Compare_dirs.xml:745
 msgid "protecting files"
 msgstr "הגנה על קבצים"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:389
+#: English/Command_line.xml:411
 msgid "<option>/wl</option>"
 msgstr "<option>/wl</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:391
+#: English/Command_line.xml:413
 msgid ""
 "Opens the left side as read-only. Use this when you don't want to change "
 "left side items in the compare."
@@ -1174,12 +1208,12 @@ msgstr ""
 "שמאל בהשוואה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:397
+#: English/Command_line.xml:419
 msgid "<option>/wm</option>"
 msgstr "<option>/wm</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:399
+#: English/Command_line.xml:421
 msgid ""
 "Opens the middle side as read-only. Use this when you don't want to change "
 "right side items in the compare."
@@ -1188,12 +1222,12 @@ msgstr ""
 "ימין בהשוואה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:405
+#: English/Command_line.xml:427
 msgid "<option>/wr</option>"
 msgstr "<option>/wr</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:407
+#: English/Command_line.xml:429
 msgid ""
 "Opens the right side as read-only. Use this when you don't want to change "
 "right side items in the compare."
@@ -1202,47 +1236,47 @@ msgstr ""
 "בהשוואה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:413
+#: English/Command_line.xml:435
 msgid "<option>/new</option>"
 msgstr "<option>/new</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:415
+#: English/Command_line.xml:437
 msgid "Opens a new blank window."
 msgstr "פותח חלון ריק חדש."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:420
+#: English/Command_line.xml:442
 msgid "<option>/self-compare</option>"
 msgstr "<option>/self-compare</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:422
+#: English/Command_line.xml:444
 msgid "Compares the specified file with a copy of the file."
 msgstr "משווה את הקובץ שצוין עם עותק של הקובץ."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:427
+#: English/Command_line.xml:449
 msgid "<option>/clipboard-compare</option>"
 msgstr "<option>/clipboard-compare</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:429
+#: English/Command_line.xml:451
 msgid "Compares the two most recent contents of the clipboard history."
 msgstr "משווה את שתי התוכן העדכניים ביותר של היסטוריית הלוח."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:436
+#: English/Command_line.xml:458
 msgid "opening minimized or maximized"
 msgstr "פתיחה ממוזערת או מוגדלת"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:439
+#: English/Command_line.xml:461
 msgid "<option>/minimize</option>"
 msgstr "<option>/minimize</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:441
+#: English/Command_line.xml:463
 msgid ""
 "Starts WinMerge as a minimized window.  This option can be useful during "
 "lengthy compares."
@@ -1251,72 +1285,72 @@ msgstr ""
 "ממושכות."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:447
+#: English/Command_line.xml:469
 msgid "<option>/maximize</option>"
 msgstr "<option>/maximize</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:449
+#: English/Command_line.xml:471
 msgid "Starts WinMerge as a maximized window."
 msgstr "מפעיל את WinMerge כחלון מוגדל."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:455
+#: English/Command_line.xml:477
 msgid "<option>/fl</option>"
 msgstr "<option>/fl</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:457
+#: English/Command_line.xml:479
 msgid "Sets focus to the left side at startup."
 msgstr "מגדיר מיקוד לצד שמאל בעת ההפעלה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:462
+#: English/Command_line.xml:484
 msgid "<option>/fm</option>"
 msgstr "<option>/fm</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:464
+#: English/Command_line.xml:486
 msgid "Sets focus to the middle side at startup."
 msgstr "מגדיר מיקוד לצד האמצעי בעת ההפעלה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:469
+#: English/Command_line.xml:491
 msgid "<option>/fr</option>"
 msgstr "<option>/fr</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:471
+#: English/Command_line.xml:493
 msgid "Sets focus to the right side at startup."
 msgstr "מגדיר מיקוד לצד ימין בעת ההפעלה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:476
+#: English/Command_line.xml:498
 msgid "<option>/l <replaceable>linenumber</replaceable></option>"
 msgstr "<option>/l <replaceable>linenumber</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:478
+#: English/Command_line.xml:500
 msgid "Specifies a line number to jump to after loading the files."
 msgstr "מציין מספר שורה לקפיצה אליה לאחר טעינת הקבצים."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:483
+#: English/Command_line.xml:505
 msgid "<option>/c <replaceable>charpos</replaceable></option>"
 msgstr "<option>/c <replaceable>charpos</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:485
+#: English/Command_line.xml:507
 msgid "Specifies a character position to jump to after loading the files."
 msgstr "מציין מיקום תו לקפיצה אליו לאחר טעינת הקבצים."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:490
+#: English/Command_line.xml:512
 msgid "<option>/table-delimiter <replaceable>delimiter</replaceable></option>"
 msgstr "<option>/table-delimiter <replaceable>delimiter</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:492
+#: English/Command_line.xml:514
 msgid ""
 "Specifies a delimiter character for table editing. To specify a tab "
 "character, specify \"tab\", \"\\t\", or \"\\x09\"."
@@ -1325,12 +1359,12 @@ msgstr ""
 "\"\\x09\"."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:497
+#: English/Command_line.xml:519
 msgid "<option>/dl</option>"
 msgstr "<option>/dl</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:499
+#: English/Command_line.xml:521
 msgid ""
 "Specifies a description in the left side title bar, overriding the default "
 "folder or filename text. For example: <userinput>/dl \"Version 1.0</"
@@ -1342,101 +1376,101 @@ msgstr ""
 "dl WorkingCopy</userinput>. השתמש בסימני ציטוט סביב תיאורים המכילים רווחים."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:508
+#: English/Command_line.xml:530
 msgid "<option>/dm</option>"
 msgstr "<option>/dm</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:510
+#: English/Command_line.xml:532
 msgid ""
 "Specifies a description in the middle side title bar, just like <option>/dl</"
 "option>."
 msgstr "מציין תיאור בשורת הכותרת בצד האמצעי, בדיוק כמו <option>/dl</option>."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:516
+#: English/Command_line.xml:538
 msgid "<option>/dr</option>"
 msgstr "<option>/dr</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:518
+#: English/Command_line.xml:540
 msgid ""
 "Specifies a description in the right side title bar, just like <option>/dl</"
 "option>."
 msgstr "מציין תיאור בשורת הכותרת בצד ימין, בדיוק כמו <option>/dl</option>."
 
 #. type: Content of: <article><section><section><indexterm><primary>
-#: English/Command_line.xml:525 English/Command_line.xml:539
-#: English/Command_line.xml:553 English/Compare_files.xml:817
+#: English/Command_line.xml:547 English/Command_line.xml:561
+#: English/Command_line.xml:575 English/Compare_files.xml:817
 #, fuzzy
 #| msgid "3-way merge tool"
 msgid "3-way merge"
 msgstr "כלי מיזוג תלת-כיווני"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:526
+#: English/Command_line.xml:548
 #, fuzzy
 #| msgid "Auto-merge at startup time"
 msgid "auto-merge with /al option"
 msgstr "מיזוג אוטומטי בעת ההפעלה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:528
+#: English/Command_line.xml:550
 msgid "<option>/al</option>"
 msgstr "<option>/al</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:531
+#: English/Command_line.xml:553
 msgid ""
 "Auto-merges at startup with pane arrangement: left (merge target)  - middle "
 "(theirs) - right (base)."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:540
+#: English/Command_line.xml:562
 #, fuzzy
 #| msgid "Auto-merge at startup time"
 msgid "auto-merge with /am option"
 msgstr "מיזוג אוטומטי בעת ההפעלה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:542
+#: English/Command_line.xml:564
 msgid "<option>/am</option>"
 msgstr "<option>/am</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:545
+#: English/Command_line.xml:567
 msgid ""
 "Auto-merges at startup with pane arrangement: left (theirs)  - middle (merge "
 "target) - right (mine)."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:554
+#: English/Command_line.xml:576
 #, fuzzy
 #| msgid "Auto-merge at startup time"
 msgid "auto-merge with /ar option"
 msgstr "מיזוג אוטומטי בעת ההפעלה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:556
+#: English/Command_line.xml:578
 msgid "<option>/ar</option>"
 msgstr "<option>/ar</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:559
+#: English/Command_line.xml:581
 msgid ""
 "Auto-merges at startup with pane arrangement: left (base)  - middle (theirs) "
 "- right (merge target)."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:566
+#: English/Command_line.xml:588
 msgid "<option>/noninteractive</option>"
 msgstr "<option>/noninteractive</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:569
+#: English/Command_line.xml:591
 msgid ""
 "Runs WinMerge without displaying message boxes during comparison or report "
 "generation.  The process terminates automatically when the operation is "
@@ -1444,24 +1478,24 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:577
+#: English/Command_line.xml:599
 msgid "<option>/noprefs</option>"
 msgstr "<option>/noprefs</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:580
+#: English/Command_line.xml:602
 msgid ""
 "Runs WinMerge without loading or saving settings from the registry.  All "
 "comparisons use default preferences only."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:587
+#: English/Command_line.xml:609
 msgid "<option>/enableexitcode</option>"
 msgstr "<option>/enableexitcode</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:589
+#: English/Command_line.xml:611
 msgid ""
 "Sets the comparison result to the process exit code. 0: identical, 1: "
 "different, 2: error"
@@ -1469,12 +1503,12 @@ msgstr ""
 "מגדיר את קוד היציאה של התהליך לתוצאת ההשוואה: 0 – זהה, 1 – שונה, 2 – שגיאה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:594
+#: English/Command_line.xml:616
 msgid "<option>/ignorews</option>"
 msgstr "<option>/ignorews</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:596
+#: English/Command_line.xml:618
 #, fuzzy
 #| msgid "1 = Ignore comment differences"
 msgid ""
@@ -1483,110 +1517,110 @@ msgid ""
 msgstr "1 = התעלם מהבדלי תגובות"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:598
+#: English/Command_line.xml:620
 #, fuzzy
 #| msgid "0 = Do not ignore codepage differences"
 msgid "<option>/ignorews:0</option> - do not ignore whitespace differences."
 msgstr "0 = אל תתעלם מהבדלי קידוד"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:599
+#: English/Command_line.xml:621
 msgid ""
 "<option>/ignorews</option> or <option>/ignorews:1</option> - ignore "
 "differences in the amount of whitespace."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:600
+#: English/Command_line.xml:622
 msgid "<option>/ignorews:2</option> - ignore all whitespace characters."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:606
+#: English/Command_line.xml:628
 msgid "<option>/ignoreblanklines</option>"
 msgstr "<option>/ignoreblanklines</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:608
+#: English/Command_line.xml:630
 msgid "Controls the \"Ignore blank lines\" option persistently:"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:610
+#: English/Command_line.xml:632
 #, fuzzy
 #| msgid "<option>/ignoreblanklines</option>"
 msgid "<option>/ignoreblanklines:0</option> - disables ignoring blank lines."
 msgstr "<option>/ignoreblanklines</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:611
+#: English/Command_line.xml:633
 msgid ""
 "<option>/ignoreblanklines</option> or <option>/ignoreblanklines:1</option> - "
 "enables ignoring blank lines."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:617
+#: English/Command_line.xml:639
 msgid "<option>/ignorecase</option>"
 msgstr "<option>/ignorecase</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:619
+#: English/Command_line.xml:641
 msgid "Controls the \"Ignore case\" option persistently:"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:621
+#: English/Command_line.xml:643
 #, fuzzy
 #| msgid "<option>Enabled</option>: File encoding differences are ignored."
 msgid "<option>/ignorecase:0</option> - disables ignoring case differences."
 msgstr "<option>Enabled</option>: הבדלים בקידוד קבצים מתעלמים מהם."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:622
+#: English/Command_line.xml:644
 msgid ""
 "<option>/ignorecase</option> or <option>/ignorecase:1</option> - enables "
 "ignoring case differences."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:628
+#: English/Command_line.xml:650
 msgid "<option>/ignoreeol</option>"
 msgstr "<option>/ignoreeol</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:630
+#: English/Command_line.xml:652
 msgid "Controls the \"Ignore EOL differences\" option persistently:"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:632
+#: English/Command_line.xml:654
 #, fuzzy
 #| msgid "<option>Enabled</option>: File encoding differences are ignored."
 msgid "<option>/ignoreeol:0</option> - disables ignoring EOL differences."
 msgstr "<option>Enabled</option>: הבדלים בקידוד קבצים מתעלמים מהם."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:633
+#: English/Command_line.xml:655
 msgid ""
 "<option>/ignoreeol</option> or <option>/ignoreeol:1</option> - enables "
 "ignoring EOL differences."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:639
+#: English/Command_line.xml:661
 msgid "<option>/ignorecodepage</option>"
 msgstr "<option>/ignorecodepage</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:641
+#: English/Command_line.xml:663
 #, fuzzy
 #| msgid "1 = Ignore codepage differences"
 msgid "Controls the \"Ignore codepage differences\" option persistently:"
 msgstr "1 = התעלם מהבדלי קידוד"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:643
+#: English/Command_line.xml:665
 #, fuzzy
 #| msgid "<option>Enabled</option>: File encoding differences are ignored."
 msgid ""
@@ -1594,33 +1628,33 @@ msgid ""
 msgstr "<option>Enabled</option>: הבדלים בקידוד קבצים מתעלמים מהם."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:644
+#: English/Command_line.xml:666
 msgid ""
 "<option>/ignorecodepage</option> or <option>/ignorecodepage:1</option> - "
 "enables ignoring codepage differences."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:650
+#: English/Command_line.xml:672
 msgid "<option>/ignorecomments</option>"
 msgstr "<option>/ignorecomments</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:652
+#: English/Command_line.xml:674
 #, fuzzy
 #| msgid "1 = Ignore comment differences"
 msgid "Controls the \"Ignore comment differences\" option persistently:"
 msgstr "1 = התעלם מהבדלי תגובות"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:654
+#: English/Command_line.xml:676
 #, fuzzy
 #| msgid "<option>/ignorecomments</option>"
 msgid "<option>/ignorecomments:0</option> - disables ignoring comments."
 msgstr "<option>/ignorecomments</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:655
+#: English/Command_line.xml:677
 #, fuzzy
 #| msgid "<option>/ignorecomments</option>"
 msgid ""
@@ -1629,90 +1663,90 @@ msgid ""
 msgstr "<option>/ignorecomments</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:661
+#: English/Command_line.xml:683
 #, fuzzy
 #| msgid "<option>/l <replaceable>linenumber</replaceable></option>"
 msgid "<option>/unpacker <replaceable>plugin pipeline</replaceable></option>"
 msgstr "<option>/l <replaceable>linenumber</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:664
+#: English/Command_line.xml:686
 msgid ""
 "Specifies the plugin pipeline for the Unpacker plugin.  Example: <option>/"
 "unpacker \"SortAscending|SelectLines 1-10\"</option>"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:671
+#: English/Command_line.xml:693
 #, fuzzy
 #| msgid "<option>/inifile <replaceable>inifile</replaceable></option>"
 msgid "<option>/prediffer <replaceable>plugin pipeline</replaceable></option>"
 msgstr "<option>/inifile <replaceable>inifile</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:674
+#: English/Command_line.xml:696
 msgid ""
 "Specifies the plugin pipeline for the Prediffer plugin.  Example: <option>/"
 "prediffer \"IgnoreColumns 1-10\"</option>"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:681
+#: English/Command_line.xml:703
 #, fuzzy
 #| msgid "<option>/c <replaceable>charpos</replaceable></option>"
 msgid "<option>/cp <replaceable>codepage</replaceable></option>"
 msgstr "<option>/c <replaceable>charpos</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:684
+#: English/Command_line.xml:706
 msgid ""
 "Specifies the codepage to use for file comparison.  Example: <option>/cp "
 "65001</option>"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:691
+#: English/Command_line.xml:713
 msgid "<option>/fileext <replaceable>file-extension</replaceable></option>"
 msgstr "<option>/fileext <replaceable>file-extension</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:693
+#: English/Command_line.xml:715
 msgid "Specifies a file extension for determining syntax hightliting."
 msgstr "מציין סיומת קובץ לקביעת הדגשת תחביר."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:698
+#: English/Command_line.xml:720
 #, fuzzy
 #| msgid "<option>/l <replaceable>linenumber</replaceable></option>"
 msgid "<option>/cfg <replaceable>name=value</replaceable></option>"
 msgstr "<option>/l <replaceable>linenumber</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:701
+#: English/Command_line.xml:723
 msgid "Sets a configuration value in the WinMerge registry or INI file."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:704
+#: English/Command_line.xml:726
 msgid "Example: <option>/cfg Settings/DiffAlgorithm=3</option>"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:707
+#: English/Command_line.xml:729
 msgid ""
 "If the section name is unambiguous and does not conflict with other setting "
 "names, it can be omitted:"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:710
+#: English/Command_line.xml:732
 #, fuzzy
 #| msgid "<option>/cfg</option>"
 msgid "<option>/cfg DiffAlgo=3</option>"
 msgstr "<option>/cfg</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:713
+#: English/Command_line.xml:735
 msgid ""
 "Note: This entry does not explain which configuration names are available.  "
 "For a list of settings, refer to "
@@ -1721,37 +1755,37 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:720
+#: English/Command_line.xml:742
 msgid "<option><replaceable>leftpath</replaceable></option>"
 msgstr "<option><replaceable>leftpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:722
+#: English/Command_line.xml:744
 msgid "Specifies the folder, file or project file to open on the left side."
 msgstr "מציין את התיקייה, הקובץ או קובץ הפרויקט לפתיחה בצד שמאל."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:727
+#: English/Command_line.xml:749
 msgid "<option><replaceable>middlepath</replaceable></option>"
 msgstr "<option><replaceable>middlepath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:729
+#: English/Command_line.xml:751
 msgid "Specifies the folder, file or project file to open on the middle side."
 msgstr "מציין את התיקייה, הקובץ או קובץ הפרויקט לפתיחה בצד האמצעי."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:734
+#: English/Command_line.xml:756
 msgid "<option><replaceable>rightpath</replaceable></option>"
 msgstr "<option><replaceable>rightpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:736
+#: English/Command_line.xml:758
 msgid "Specifies the folder, file or project file to open on the right side."
 msgstr "מציין את התיקייה, הקובץ או קובץ הפרויקט לפתיחה בצד ימין."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:738
+#: English/Command_line.xml:760
 msgid ""
 "WinMerge cannot compare files to folders, so the path parameters "
 "(<option><replaceable>leftpath</replaceable></option>, "
@@ -1770,7 +1804,7 @@ msgstr ""
 "הנכונים."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:747
+#: English/Command_line.xml:769
 msgid ""
 "In file comparisons, you can specify a folder name in one of the path "
 "parameters, as long as the folder contains a file with the same name as the "
@@ -1780,12 +1814,12 @@ msgstr ""
 "מכילה קובץ עם אותו שם כמו זה שצוין בנתיב הקובץ האחר."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:751
+#: English/Command_line.xml:773
 msgid "For example, consider this command:"
 msgstr "לדוגמה, שקול את הפקודה הזו:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:753
+#: English/Command_line.xml:775
 msgid ""
 "<userinput>WinMergeU <filename>C:\\Folder\\File.txt</filename> <filename "
 "class=\"directory\">C:\\Folder2</filename> </userinput>"
@@ -1794,7 +1828,7 @@ msgstr ""
 "class=\"directory\">C:\\Folder2</filename> </userinput>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:756
+#: English/Command_line.xml:778
 msgid ""
 "If <filename class=\"directory\">C:\\Folder2</filename> contains a file "
 "named <filename>File.txt</filename>: WinMerge implicitly resolves the second "
@@ -1810,23 +1844,23 @@ msgstr ""
 "קובץ בשם <filename>File.txt</filename>."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:769 English/Compare_files.xml:1716
+#: English/Command_line.xml:791 English/Compare_files.xml:1716
 #: English/Intro_diffs.xml:253 English/Intro_diffs.xml:407
 msgid "merging differences"
 msgstr "מיזוג הבדלים"
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Command_line.xml:770 English/Intro_diffs.xml:409
+#: English/Command_line.xml:792 English/Intro_diffs.xml:409
 msgid "result file"
 msgstr "קובץ תוצאה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:773
+#: English/Command_line.xml:795
 msgid "<option>/o <replaceable>outputpath</replaceable></option>"
 msgstr "<option>/o <replaceable>outputpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:775
+#: English/Command_line.xml:797
 msgid ""
 "Specifies an optional output file path where you want merged result files to "
 "be saved."
@@ -1834,7 +1868,7 @@ msgstr ""
 "מציין נתיב קובץ פלט אופציונלי שבו ברצונך לשמור את קבצי התוצאה הממוזגים."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:778
+#: English/Command_line.xml:800
 msgid ""
 "The output path is rarely needed when you start WinMerge from the command "
 "line. It is meant to be used with version control tools, where you might "
@@ -1850,7 +1884,7 @@ msgstr ""
 "האלה, הוא נכתב לנתיב הפלט, ומשאיר את שניים או שלושת קבצי המקור ללא פגע."
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:786
+#: English/Command_line.xml:808
 msgid ""
 "In a three-way text comparison, specifying an output path also opens the "
 "Merge Result pane at the bottom of the File Compare window, where the merge "
@@ -1860,7 +1894,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:792
+#: English/Command_line.xml:814
 msgid ""
 "Version control systems typically refer to the source and result files using "
 "terms like <glossterm>theirs</glossterm>, <glossterm>mine</glossterm>, and "
@@ -1875,37 +1909,37 @@ msgstr ""
 "בסדר זה."
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:802
+#: English/Command_line.xml:824
 #, fuzzy
 #| msgid "<option>/o <replaceable>outputpath</replaceable></option>"
 msgid "<option>/or <replaceable>outputpath</replaceable></option>"
 msgstr "<option>/o <replaceable>outputpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:805
+#: English/Command_line.xml:827
 msgid ""
 "Outputs a comparison report for files or folders.  Example: "
 "<option>WinMergeU path1 path2 /or c:\\tmp\\report.html</option>"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:808
+#: English/Command_line.xml:830
 msgid "It is often useful to combine this option with:"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:810
+#: English/Command_line.xml:832
 msgid ""
 "<option>/noninteractive</option> - exits WinMerge after producing the report."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:811
+#: English/Command_line.xml:833
 msgid "<option>/minimize</option> - starts WinMerge in minimized state."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:812
+#: English/Command_line.xml:834
 msgid ""
 "<option>/noprefs</option> - ignores the current preferences and uses default "
 "settings.  Any changes made with <option>/cfg</option> will then be "
@@ -1913,77 +1947,77 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:816
+#: English/Command_line.xml:838
 msgid ""
 "The following <option>/cfg</option> settings can also be useful (parameter "
 "names may change in the future):"
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:818
+#: English/Command_line.xml:840
 #, fuzzy
 #| msgid "in file comparisons"
 msgid "For file comparisons:"
 msgstr "בהשוואות קבצים"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:820
+#: English/Command_line.xml:842
 msgid ""
 "<option>/cfg Settings/DiffContextV2=0</option> - hides matching lines in the "
 "report (equivalent to View -> Diff Context -> 0 Lines)."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:821
+#: English/Command_line.xml:843
 msgid ""
 "<option>/cfg Settings/ViewLineNumbers=1</option> - outputs line numbers (set "
 "to 0 to disable)."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:823
+#: English/Command_line.xml:845
 #, fuzzy
 #| msgid "in folder comparisons"
 msgid "For folder comparisons:"
 msgstr "בהשוואות תיקיות"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:825
+#: English/Command_line.xml:847
 msgid ""
 "<option>/cfg Settings/DirViewExpandSubdirs=1</option> - automatically expand "
 "all subfolders."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:826
+#: English/Command_line.xml:848
 msgid ""
 "<option>/cfg ReportFiles/ReportType=2</option> - report style: Simple HTML."
 msgstr ""
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:827
+#: English/Command_line.xml:849
 msgid ""
 "<option>/cfg ReportFiles/IncludeFileCmpReport=1</option> - include file "
 "comparison reports."
 msgstr ""
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:834 English/Compare_files.xml:2040
+#: English/Command_line.xml:856 English/Compare_files.xml:2040
 msgid "conflict files"
 msgstr "קבצי קונפליקט"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:835 English/Command_line.xml:851
+#: English/Command_line.xml:857 English/Command_line.xml:873
 msgid "specifying on command line"
 msgstr "ציון בשורת הפקודה"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:838
+#: English/Command_line.xml:860
 msgid "<option><replaceable>conflictfile</replaceable></option>"
 msgstr "<option><replaceable>conflictfile</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:840
+#: English/Command_line.xml:862
 msgid ""
 "Specifies a conflict file, typically generated by a Version control system. "
 "The conflict file opens in the File Compare window, where you can merge and "
@@ -1996,17 +2030,17 @@ msgstr ""
 "אחרים עם קובץ קונפליקט."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:850
+#: English/Command_line.xml:872
 msgid "ini file"
 msgstr "קובץ ini"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:854
+#: English/Command_line.xml:876
 msgid "<option>/inifile <replaceable>inifile</replaceable></option>"
 msgstr "<option>/inifile <replaceable>inifile</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:856
+#: English/Command_line.xml:878
 msgid ""
 "specifies an INI file used to load and save settings instead of the registry."
 msgstr "מציין קובץ INI המשמש לטעינה ושמירת הגדרות במקום הרישום."
@@ -3132,7 +3166,7 @@ msgstr ""
 "פקודות ההעתקה של סרגל הכלים."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Compare_dirs.xml:614 English/Configuration.xml:2967
+#: English/Compare_dirs.xml:614 English/Configuration.xml:2980
 msgid "deleting files"
 msgstr "מחיקת קבצים"
 
@@ -3423,7 +3457,7 @@ msgstr ""
 "<guimenuitem>רענן נבחר</guimenuitem> </menuchoice> מהתפריט הראשי."
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Compare_dirs.xml:798 English/Configuration.xml:2872
+#: English/Compare_dirs.xml:798 English/Configuration.xml:2885
 msgid "archiving files"
 msgstr "ארכיון קבצים"
 
@@ -6797,8 +6831,8 @@ msgstr ""
 
 #. type: Content of: <article><section><section><section><para>
 #: English/Compare_files.xml:1711 English/Compare_images.xml:117
-#: English/Configuration.xml:2652 English/Configuration.xml:2818
-#: English/Configuration.xml:2957 English/Configuration.xml:3383
+#: English/Configuration.xml:2652 English/Configuration.xml:2831
+#: English/Configuration.xml:2970 English/Configuration.xml:3396
 #: English/Filters.xml:2694 English/Filters.xml:3136 English/Filters.xml:3141
 #: English/Filters.xml:3152
 msgid "TBD"
@@ -8214,10 +8248,10 @@ msgstr "השוואת דפי אינטרנט עם תוכן שונה מאוד עש�
 #. type: Content of: <article><section><title><indexterm><secondary>
 #: English/Configuration.xml:5 English/Configuration.xml:2647
 #: English/Configuration.xml:2661 English/Configuration.xml:2745
-#: English/Configuration.xml:2796 English/Configuration.xml:2814
-#: English/Configuration.xml:2826 English/Configuration.xml:2854
-#: English/Configuration.xml:2952 English/Configuration.xml:2969
-#: English/Configuration.xml:3240
+#: English/Configuration.xml:2809 English/Configuration.xml:2827
+#: English/Configuration.xml:2839 English/Configuration.xml:2867
+#: English/Configuration.xml:2965 English/Configuration.xml:2982
+#: English/Configuration.xml:3253
 msgid "options"
 msgstr "אפשרויות"
 
@@ -9212,7 +9246,7 @@ msgid "<option>Enabled</option>: Numeric differences are ignored."
 msgstr "<option>מופעל</option>: מתעלמים מהבדלים מספריים."
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:796 English/Configuration.xml:3238
+#: English/Configuration.xml:796 English/Configuration.xml:3251
 msgid "codepage"
 msgstr "דף קוד"
 
@@ -11171,7 +11205,7 @@ msgid "Editor &gt; General page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "עורך &gt; דף כללי<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:2201 English/Configuration.xml:2771
+#: English/Configuration.xml:2201 English/Configuration.xml:2784
 msgid "syntax highlighting"
 msgstr "הדגשת תחביר"
 
@@ -11821,7 +11855,7 @@ msgstr ""
 "הקבצים. אתה יכול להגדיר את הרקע, צבע שנמחק וצבע טקסט."
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2756 English/Configuration.xml:2837
+#: English/Configuration.xml:2756 English/Configuration.xml:2850
 msgid ""
 "To change a color, click in its box to open a standard Color chooser dialog. "
 "Choose one of the predefined colors or define your own custom color, then "
@@ -11832,25 +11866,39 @@ msgstr ""
 "<guibutton>אישור</guibutton> כדי לטעון את הצבע החדש בתיבה."
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2763 English/Configuration.xml:2786
-#: English/Configuration.xml:2844
+#: English/Configuration.xml:2763 English/Configuration.xml:2799
+#: English/Configuration.xml:2857
 msgid ""
 "To revert to the default colors of a scheme, choose a different scheme and "
 "return to the modified scheme."
 msgstr "כדי לחזור לצבעי ברירת המחדל של ערכה, בחר ערכה אחרת וחזור לערכה ששונתה."
 
-#. type: Content of: <article><section><title><indexterm><secondary>
+#. type: Content of: <article><section><variablelist><varlistentry><term>
+#: English/Configuration.xml:2769
+#, fuzzy
+#| msgid "Open the <guilabel>Select Files or Folders</guilabel> dialog"
+msgid "<guilabel>Hatch deleted lines</guilabel>"
+msgstr "פתח את תיבת הדו-שיח <guilabel>בחר קבצים או תיקיות</guilabel>"
+
+#. type: Content of: <article><section><variablelist><varlistentry><listitem><para>
 #: English/Configuration.xml:2773
+msgid ""
+"When enabled, draws deleted lines (empty placeholder lines) with a diagonal "
+"hatch pattern instead of a solid background color."
+msgstr ""
+
+#. type: Content of: <article><section><title><indexterm><secondary>
+#: English/Configuration.xml:2786
 msgid "color options"
 msgstr "אפשרויות צבע"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2770
+#: English/Configuration.xml:2783
 msgid "Colors &gt; Syntax page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "צבעים &gt; דף תחביר<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2778
+#: English/Configuration.xml:2791
 msgid ""
 "By default, the WinMerge File Compare window marks the syntax of certain "
 "kinds of source code, as described in <xref "
@@ -11863,17 +11911,17 @@ msgstr ""
 "זה מפרט את רכיבי התחביר המזוהים ומאפשר לך לשנות את צבע הטקסט והמשקל שלהם."
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:2794
+#: English/Configuration.xml:2807
 msgid "text colors"
 msgstr "צבעי טקסט"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2793
+#: English/Configuration.xml:2806
 msgid "Colors &gt; Text page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "צבעים &gt; דף טקסט<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2801
+#: English/Configuration.xml:2814
 msgid ""
 "Use this page to change the colors used for text. First, check the option, "
 "<guilabel>Use customized text colors</guilabel>. This activates the text "
@@ -11887,28 +11935,28 @@ msgstr ""
 "סוג של טקסט, אתה יכול לבחור צבע עבור הרקע והטקסט."
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:2812
+#: English/Configuration.xml:2825
 msgid "marker colors"
 msgstr "צבעי סמן"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2811
+#: English/Configuration.xml:2824
 msgid "Colors &gt; Markers page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "צבעים &gt; דף סמנים<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:2824
+#: English/Configuration.xml:2837
 msgid "folder compare colors"
 msgstr "צבעי השוואת תיקיות"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2823
+#: English/Configuration.xml:2836
 msgid ""
 "Colors &gt; Folder Compare page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "צבעים &gt; דף השוואת תיקיות<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2831
+#: English/Configuration.xml:2844
 msgid ""
 "By default, the WinMerge Folder Compare window use background colors to show "
 "the status from a item (equal, different, not exists on all sides or "
@@ -11918,21 +11966,21 @@ msgstr ""
 "הסטטוס מפריט (שווה, שונה, לא קיים בכל הצדדים או מסונן)."
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:2852
+#: English/Configuration.xml:2865
 #, fuzzy
 #| msgid "text colors"
 msgid "system colors"
 msgstr "צבעי טקסט"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2851
+#: English/Configuration.xml:2864
 #, fuzzy
 #| msgid "Colors &gt; Syntax page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgid "Colors &gt; System page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "צבעים &gt; דף תחביר<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2859
+#: English/Configuration.xml:2872
 msgid ""
 "Use this page to customize the system colors used by WinMerge. Enable "
 "<guilabel>Use custom system colors</guilabel>, select a system color from "
@@ -11940,7 +11988,7 @@ msgid ""
 msgstr ""
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2865
+#: English/Configuration.xml:2878
 #, fuzzy
 #| msgid "Select the line and click <guibutton>Edit</guibutton>."
 msgid ""
@@ -11949,37 +11997,37 @@ msgid ""
 msgstr "בחר את השורה ולחץ על <guibutton>ערוך</guibutton>."
 
 #. type: Content of: <article><section><title><indexterm><secondary>
-#: English/Configuration.xml:2874
+#: English/Configuration.xml:2887
 msgid "configuring support after installation"
 msgstr "הגדרת תמיכה לאחר ההתקנה"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2871
+#: English/Configuration.xml:2884
 msgid "Archive Support page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "דף תמיכה בארכיון<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:2879
+#: English/Configuration.xml:2892
 msgid "This page contains options for configuring archive support using 7-Zip."
 msgstr "דף זה מכיל אפשרויות להגדרת תמיכה בארכיון באמצעות 7-Zip."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:2886 English/Open_paths.xml:60
+#: English/Configuration.xml:2899 English/Open_paths.xml:60
 msgid "7-Zip archives"
 msgstr "ארכיוני 7-Zip"
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Configuration.xml:2888
+#: English/Configuration.xml:2901
 msgid "enabling and disabling integration"
 msgstr "אפשרות והשבתת שילוב"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:2885
+#: English/Configuration.xml:2898
 msgid "Enable archive file support<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "אפשר תמיכה בקבצי ארכיון<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:2893
+#: English/Configuration.xml:2906
 msgid ""
 "This option controls how WinMerge handles archive files (based on 7-Zip "
 "integration)."
@@ -11987,29 +12035,29 @@ msgstr ""
 "אפשרות זו שולטת כיצד WinMerge מטפל בקבצי ארכיון (בהתבסס על שילוב 7-Zip)."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:2900
+#: English/Configuration.xml:2913
 msgid "<option>Enabled</option> (default): WinMerge recognizes 7-Zip archives."
 msgstr "<option>Enabled</option> (ברירת מחדל): WinMerge מזהה ארכיוני 7-Zip."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:2907
+#: English/Configuration.xml:2920
 msgid "<option>Disabled</option>: Turns off 7-Zip archive integration."
 msgstr "<option>Disabled</option>: מכבה את שילוב ארכיון 7-Zip."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:2917
+#: English/Configuration.xml:2930
 msgid "detecting archive types"
 msgstr "זיהוי סוגי ארכיון"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:2916
+#: English/Configuration.xml:2929
 msgid ""
 "Detect archive type from file signature<placeholder type=\"indexterm\" "
 "id=\"0\"/>"
 msgstr "זהה סוג ארכיון מחתימת קובץ<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:2924
+#: English/Configuration.xml:2937
 msgid ""
 "<option>Disabled</option> (default): WinMerge recognizes only archives whose "
 "file extension is known on your system (for example, in the registry or "
@@ -12019,7 +12067,7 @@ msgstr ""
 "שלהם ידועה במערכת שלך (לדוגמה, במרשם או באמצעות שיוך קבצים)."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:2932
+#: English/Configuration.xml:2945
 msgid ""
 "<option>Enabled</option>: WinMerge can recognize archive files even if their "
 "file extension is not known. To recognize an archive, WinMerge searches the "
@@ -12030,36 +12078,36 @@ msgstr ""
 "חתימת הארכיון."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para><tip><para>
-#: English/Configuration.xml:2937
+#: English/Configuration.xml:2950
 msgid ""
 "You can use this option to enable WinMerge to recognize Open Office files."
 msgstr ""
 "אתה יכול להשתמש באפשרות זו כדי לאפשר ל-WinMerge לזהות קבצי Open Office."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:2950 English/Open_paths.xml:367
+#: English/Configuration.xml:2963 English/Open_paths.xml:367
 #: English/Quick_start.xml:203
 msgid "project files"
 msgstr "קבצי פרויקט"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2949
+#: English/Configuration.xml:2962
 msgid "Project page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "דף פרויקט<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:2962
+#: English/Configuration.xml:2975
 msgid "System page"
 msgstr "דף מערכת"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:2966
+#: English/Configuration.xml:2979
 msgid ""
 "Send deleted files to Recycle Bin<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "שלח קבצים שנמחקו לסל המיחזור<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:2976
+#: English/Configuration.xml:2989
 msgid ""
 "<option>Enabled</option> (default): Files and folders that you delete in a "
 "Folder Compare window are moved to the Recycle Bin, if it is available."
@@ -12068,7 +12116,7 @@ msgstr ""
 "תיקיות מועברים לסל המיחזור, אם הוא זמין."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><important><para>
-#: English/Configuration.xml:2983
+#: English/Configuration.xml:2996
 msgid ""
 "Remember: if the Recycle Bin on your system has been deactivated, this "
 "option does not work, and deleted files are lost!"
@@ -12076,7 +12124,7 @@ msgstr ""
 "זכור: אם סל המיחזור במערכת שלך בוטל, אפשרות זו לא תפעל, וקבצים שנמחקו יאבדו!"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:2993
+#: English/Configuration.xml:3006
 msgid ""
 "<option>Disabled</option>: Files and folders deleted in a directory compare "
 "actually deleted."
@@ -12084,22 +12132,22 @@ msgstr ""
 "<option>Disabled</option>: קבצים ותיקיות שנמחקו בהשוואת ספריות נמחקים בפועל."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:3003
+#: English/Configuration.xml:3016
 msgid "external editor"
 msgstr "עורך חיצוני"
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Configuration.xml:3005
+#: English/Configuration.xml:3018
 msgid "configuring"
 msgstr "הגדרה"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3002
+#: English/Configuration.xml:3015
 msgid "External editor<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "עורך חיצוני<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3010
+#: English/Configuration.xml:3023
 msgid ""
 "The WinMerge File Compare window provides common editing functions.  If you "
 "prefer using your favorite, full-featured editor, you can configure WinMerge "
@@ -12110,7 +12158,7 @@ msgstr ""
 "עורך חיצוני מתפריט ההקשר של השוואת תיקיות."
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3017
+#: English/Configuration.xml:3030
 msgid ""
 "Installation configures Notepad as the default external editor, because it "
 "is found on all Windows systems. To configure a different external editor, "
@@ -12121,7 +12169,7 @@ msgstr ""
 "ההפעלה שלו."
 
 #. type: Content of: <article><section><section><tip><para>
-#: English/Configuration.xml:3024
+#: English/Configuration.xml:3037
 msgid ""
 "Along with the path, you can include any command line parameters supported "
 "by the external tool, in this format: <command> <replaceable>path to "
@@ -12134,7 +12182,7 @@ msgstr ""
 "<replaceable>...</replaceable> </option>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3037
+#: English/Configuration.xml:3050
 msgid ""
 "To use the configured external editor, right-click a file in the Folder "
 "Compare window and choose <menuchoice> <guimenuitem>Open Left</guimenuitem> "
@@ -12149,40 +12197,40 @@ msgstr ""
 "guimenuitem> </menuchoice>."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:3053
+#: English/Configuration.xml:3066
 msgid "user data"
 msgstr ""
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Configuration.xml:3054
+#: English/Configuration.xml:3067
 #, fuzzy
 #| msgid "locations"
 msgid "storage location"
 msgstr "מיקומים"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3052
+#: English/Configuration.xml:3065
 #, fuzzy
 #| msgid "Frhed settings<placeholder type=\"indexterm\" id=\"0\"/>"
 msgid "Store user data in<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "הגדרות Frhed<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3059
+#: English/Configuration.xml:3072
 msgid ""
 "Specifies where WinMerge stores user data such as filters, plugins, color "
 "schemes, and configuration logs."
 msgstr ""
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3066
+#: English/Configuration.xml:3079
 msgid ""
 "<guilabel>AppData (Roaming) folder</guilabel> (default): Stores user data in "
 "the roaming application data folder of your user profile."
 msgstr ""
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3073
+#: English/Configuration.xml:3086
 #, fuzzy
 #| msgid ""
 #| "<guilabel>System's temp folder</guilabel> (default): For example, this "
@@ -12195,27 +12243,27 @@ msgstr ""
 "להיות <filename>C:\\Windows\\Temp</filename> במערכת שלך."
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3080
+#: English/Configuration.xml:3093
 msgid "This setting affects newly created user data only."
 msgstr ""
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:3087 English/Filters.xml:1637
+#: English/Configuration.xml:3100 English/Filters.xml:1637
 msgid "Filters folders"
 msgstr "תיקיות סינון"
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Configuration.xml:3089
+#: English/Configuration.xml:3102
 msgid "specifying default private folder"
 msgstr "ציון תיקייה פרטית ברירת מחדל"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3086
+#: English/Configuration.xml:3099
 msgid "Filter folder<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "תיקיית סינון<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3094
+#: English/Configuration.xml:3107
 msgid ""
 "Use this field to specify your own private folder for file filters.  By "
 "default this folder is your user profile directory (for example, "
@@ -12227,17 +12275,17 @@ msgstr ""
 "ב-Windows 10). כשאתה יוצר מסנן קבצים, הוא מתווסף אוטומטית לתיקייה זו."
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Configuration.xml:3104
+#: English/Configuration.xml:3117
 msgid "temporary files, folder used"
 msgstr "קבצים זמניים, תיקייה בשימוש"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3103
+#: English/Configuration.xml:3116
 msgid "Temporary files folder<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "תיקיית קבצים זמניים<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3109
+#: English/Configuration.xml:3122
 msgid ""
 "Specify the folder where WinMerge stores temporary files. Either one of "
 "these options is available:"
@@ -12245,7 +12293,7 @@ msgstr ""
 "ציין את התיקייה שבה WinMerge מאחסן קבצים זמניים. אחת מהאפשרויות הבאות זמינה:"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3116
+#: English/Configuration.xml:3129
 msgid ""
 "<guilabel>System's temp folder</guilabel> (default): For example, this might "
 "be <filename>C:\\Windows\\Temp</filename> on your system."
@@ -12254,7 +12302,7 @@ msgstr ""
 "להיות <filename>C:\\Windows\\Temp</filename> במערכת שלך."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3123
+#: English/Configuration.xml:3136
 msgid ""
 "<guilabel>Custom folder</guilabel>: Click <guibutton>Browse</guibutton> and "
 "select a different folder where you have write access."
@@ -12263,27 +12311,27 @@ msgstr ""
 "ובחר תיקייה אחרת שבה יש לך גישה לכתיבה."
 
 #. type: Content of: <article><section><title><indexterm><primary>
-#: English/Configuration.xml:3134
+#: English/Configuration.xml:3147
 msgid "backup files, options"
 msgstr "קבצי גיבוי, אפשרויות"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:3133
+#: English/Configuration.xml:3146
 msgid "Backup Files page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "דף קבצי גיבוי<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:3139
+#: English/Configuration.xml:3152
 msgid "This page allows you to control how WinMerge creates backup files."
 msgstr "דף זה מאפשר לך לשלוט כיצד WinMerge יוצר קבצי גיבוי."
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3144
+#: English/Configuration.xml:3157
 msgid "Create backup files for"
 msgstr "צור קבצי גיבוי ב"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3147
+#: English/Configuration.xml:3160
 msgid ""
 "Specify when WinMerge should create backup files. You can enable or disable "
 "each of these options independently:"
@@ -12292,7 +12340,7 @@ msgstr ""
 "מהאפשרויות האלה באופן עצמאי:"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3154
+#: English/Configuration.xml:3167
 msgid ""
 "<guilabel>Folder compare</guilabel> (disabled by default): Backup files are "
 "create whenever files are overwritten (copied)."
@@ -12301,7 +12349,7 @@ msgstr ""
 "בכל פעם שקבצים מוחלפים (מועתקים)."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3162
+#: English/Configuration.xml:3175
 msgid ""
 "<guilabel>File compare</guilabel> (enabled by default): Backup files are "
 "created whenever files are saved."
@@ -12310,12 +12358,12 @@ msgstr ""
 "פעם שקבצים נשמרים."
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3170
+#: English/Configuration.xml:3183
 msgid "Create backup files in"
 msgstr "צור קבצי גיבוי אל"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3173
+#: English/Configuration.xml:3186
 msgid ""
 "Specify where backup files are created. Only one of these options can be "
 "enabled:"
@@ -12323,7 +12371,7 @@ msgstr ""
 "ציין היכן קבצי גיבוי נוצרים. רק אחת מהאפשרויות האלה יכולה להיות מופעלת:"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3180
+#: English/Configuration.xml:3193
 msgid ""
 "<guilabel>Original file's folder</guilabel> (enabled by default): Backup "
 "files are created in the same folder as the source file. This is usually a "
@@ -12335,7 +12383,7 @@ msgstr ""
 "שניקוי קבצי גיבוי בתיקיות גדולות יכול לקחת הרבה עבודה."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3189
+#: English/Configuration.xml:3202
 msgid ""
 "<guilabel>Global backup folder</guilabel> (disabled by default): All backup "
 "files are created in one global folder. This makes them easy to clean up. "
@@ -12347,12 +12395,12 @@ msgstr ""
 "מקור מרובים עם אותו שם קובץ, אז קובץ הגיבוי האחרון דורס את הקודם באותו שם."
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3200
+#: English/Configuration.xml:3213
 msgid "Backup filename"
 msgstr "שם קובץ גיבוי"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3203
+#: English/Configuration.xml:3216
 msgid ""
 "When WinMerge creates a backup file, it appends an extension to the source "
 "file name. You can choose either or both of these extension schemes:"
@@ -12361,7 +12409,7 @@ msgstr ""
 "לבחור באחת או בשתיהן של תוכניות הסיומת האלה:"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3211
+#: English/Configuration.xml:3224
 msgid ""
 "<guilabel>Append .bak extension</guilabel> (enabled by default): For "
 "example, the <filename>file.txt</filename> is backed up to <filename>file."
@@ -12371,7 +12419,7 @@ msgstr ""
 "<filename>file.txt</filename> מגובה אל <filename>file.txt.bak</filename>."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3219
+#: English/Configuration.xml:3232
 msgid ""
 "<guilabel>Append timestamp</guilabel> (enabled by default): Timestamps are "
 "almost always unique, so this option usually avoids duplicating backup file "
@@ -12382,7 +12430,7 @@ msgstr ""
 "לקבצי המקור יש את אותם שמות."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3226
+#: English/Configuration.xml:3239
 msgid ""
 "Also, storing a copy of a file each time you save it provides a way to track "
 "changes to the file. However, you should consider that this option can "
@@ -12392,12 +12440,12 @@ msgstr ""
 "בקובץ. עם זאת, עליך לשקול שאפשרות זו יכולה ליצור הרבה קבצים."
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:3237
+#: English/Configuration.xml:3250
 msgid "Codepage page<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "דף קידוד<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
-#: English/Configuration.xml:3245
+#: English/Configuration.xml:3258
 msgid ""
 "WinMerge detects handles file encoding transparently, and in most cases you "
 "should not need to change the default settings.This page allows you to "
@@ -12408,7 +12456,7 @@ msgstr ""
 "מסוימים, אם תצטרך."
 
 #. type: Content of: <article><section><note><para>
-#: English/Configuration.xml:3252
+#: English/Configuration.xml:3265
 msgid ""
 "A full explanation of text encoding and Windows codepages is beyond the "
 "scope of WinMerge documentation. Fortunately, there is lots of information "
@@ -12419,7 +12467,7 @@ msgstr ""
 "להתחיל בהם:"
 
 #. type: Content of: <article><section><note><itemizedlist><listitem><para>
-#: English/Configuration.xml:3261
+#: English/Configuration.xml:3274
 msgid ""
 "<ulink url=\"https://en.wikipedia.org/wiki/Code_pages\"> Wikipedia: Code "
 "pages </ulink>, <ulink url=\"https://en.wikipedia.org/wiki/"
@@ -12430,7 +12478,7 @@ msgstr ""
 "Character_encoding\"> קידוד תווים </ulink>"
 
 #. type: Content of: <article><section><note><itemizedlist><listitem><para>
-#: English/Configuration.xml:3274
+#: English/Configuration.xml:3287
 msgid ""
 "<ulink url=\"https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-"
 "ucoderef/28fefe92-d66c-4b03-90a9-97b473223d43\"> Microsoft: Code Pages "
@@ -12441,12 +12489,12 @@ msgstr ""
 "הנתמכים על ידי Windows </ulink>"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3284
+#: English/Configuration.xml:3297
 msgid "Default Codepage"
 msgstr "קידוד עמודים ברירת מחדל"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3287
+#: English/Configuration.xml:3300
 msgid ""
 "Choose one of these radio buttons to set the default codepage that WinMerge "
 "uses when handling ANSI files:"
@@ -12455,7 +12503,7 @@ msgstr ""
 "ש-WinMerge משתמש בו בעת טיפול בקבצי ANSI:"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3294
+#: English/Configuration.xml:3307
 msgid ""
 "<guilabel>System codepage</guilabel> (default):The codepage used by your "
 "Windows system. This default is usually the best choice.  However if you "
@@ -12469,7 +12517,7 @@ msgstr ""
 
 #. This is just a guess - don't find any info on this option.
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3303
+#: English/Configuration.xml:3316
 msgid ""
 "<guilabel>According to WinMerge User Interface</guilabel>: The encoding used "
 "by your installation of WinMerge."
@@ -12478,7 +12526,7 @@ msgstr ""
 "שלך של WinMerge."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3310
+#: English/Configuration.xml:3323
 msgid ""
 "<guilabel>Custom codepage</guilabel>: Enter the codepage number explicitly. "
 "For example, <userinput>UTF-8</userinput> or <userinput>ISO-8851-1</"
@@ -12489,19 +12537,19 @@ msgstr ""
 "userinput>."
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3319
+#: English/Configuration.xml:3332
 msgid "Detect codepage info for these files: .html, .rc, .xml"
 msgstr "זהה מידע קידוד עמודים עבור קבצים אלה: .html, .rc, .xml"
 
 #. type: Content of: <article><section><section><important><para>
-#: English/Configuration.xml:3323
+#: English/Configuration.xml:3336
 msgid ""
 "Character conversions can result in lossy conversions. Use this option with "
 "care when files use a codepage that differs from your current codepage."
 msgstr ""
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3332
+#: English/Configuration.xml:3345
 #, fuzzy
 #| msgid ""
 #| "<option>Enabled</option>: WinMerge detects the codepage for these "
@@ -12523,7 +12571,7 @@ msgstr ""
 "אפשרות קידוד העמודים ברירת המחדל."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3340
+#: English/Configuration.xml:3353
 msgid ""
 "This option is of interest when your documents use a codepage that is "
 "different from the codepage of your Windows configuration."
@@ -12532,7 +12580,7 @@ msgstr ""
 "העמודים של תצורת Windows שלך."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3346
+#: English/Configuration.xml:3359
 msgid ""
 "For example, you might merge two Slovak or two Japanese files in an English "
 "environment. With this option enabled (and with the required fonts), your "
@@ -12544,7 +12592,7 @@ msgstr ""
 "מוצגים באמצעות תווים סלובקיים או יפניים."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3353
+#: English/Configuration.xml:3366
 msgid ""
 "WinMerge also detects a codepage difference between the left/right files. To "
 "avoid lossy conversions when you merge, copy, or paste, we suggest that you "
@@ -12555,7 +12603,7 @@ msgstr ""
 "העמודים."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><caution><para>
-#: English/Configuration.xml:3360
+#: English/Configuration.xml:3373
 msgid ""
 "When you copy or paste text to an external application, the external "
 "application must use the same codepage as WinMerge does.  Refer to the "
@@ -12569,7 +12617,7 @@ msgstr ""
 "אינו תומך בקידודי עמודים מותאמים אישית, השבת אפשרות זו."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
-#: English/Configuration.xml:3372
+#: English/Configuration.xml:3385
 #, fuzzy
 #| msgid ""
 #| "<option>Disabled</option> (default): WinMerge does not read codepage "
@@ -12583,35 +12631,35 @@ msgstr ""
 "מקבצי המקור. הוא משתמש בהגדרת קידוד העמודים ברירת המחדל במקום זאת."
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3381
+#: English/Configuration.xml:3394
 msgid "Detect codepage for text files using mlang.dll"
 msgstr "זהה קידוד עמודים עבור קבצי טקסט באמצעות mlang.dll"
 
 #. type: Content of: <article><section><title>
-#: English/Configuration.xml:3389
+#: English/Configuration.xml:3402
 msgid "Shell Integration page"
 msgstr "דף שילוב מעטפת"
 
 #. type: Content of: <article><title><indexterm><primary>
-#: English/Configuration.xml:3394 English/Faq.xml:95 English/Install.xml:174
+#: English/Configuration.xml:3407 English/Faq.xml:95 English/Install.xml:174
 #: English/Install.xml:189 English/Install.xml:352
 #: English/Version_control.xml:4
 msgid "integration"
 msgstr "שילוב"
 
 #. type: Content of: <article><section><title><indexterm><secondary>
-#: English/Configuration.xml:3396 English/Install.xml:191
+#: English/Configuration.xml:3409 English/Install.xml:191
 #: English/Install.xml:354
 msgid "with Windows shell"
 msgstr "עם מעטפת Windows"
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3393
+#: English/Configuration.xml:3406
 msgid "Explorer<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "סייר<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3401
+#: English/Configuration.xml:3414
 msgid ""
 "The <option>Add to context menu</option> option enables you to launch "
 "WinMerge directly from Windows Explorer, comparing items that you have "
@@ -12624,12 +12672,12 @@ msgstr ""
 "שתיהן מהאפשרויות האלה:"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><term>
-#: English/Configuration.xml:3410
+#: English/Configuration.xml:3423
 msgid "Enable advanced menu"
 msgstr "אפשר תפריט מתקדם"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Configuration.xml:3416
+#: English/Configuration.xml:3429
 msgid ""
 "<option>Disabled</option> (default): Only the <guimenuitem>WinMerge</"
 "guimenuitem> shortcut is included in the Windows Explorer context menu."
@@ -12638,7 +12686,7 @@ msgstr ""
 "guimenuitem> כלול בתפריט ההקשר של Windows Explorer."
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Configuration.xml:3424
+#: English/Configuration.xml:3437
 msgid ""
 "<option>Enabled</option>: Replaces the <guimenuitem>WinMerge</guimenuitem> "
 "shortcut in the Explorer context menu with <guimenuitem>Compare</"
@@ -12649,12 +12697,12 @@ msgstr ""
 "guimenuitem>."
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><term>
-#: English/Configuration.xml:3437
+#: English/Configuration.xml:3450
 msgid "Enable Compare As menu"
 msgstr "אפשר תפריט השווה כ"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Configuration.xml:3443
+#: English/Configuration.xml:3456
 msgid ""
 "<option>Disabled</option> (default): Removes <guimenuitem>Compare As</"
 "guimenuitem> menu item from Explorer context menu."
@@ -12663,7 +12711,7 @@ msgstr ""
 "<guimenuitem>השווה כ</guimenuitem> מתפריט ההקשר של Explorer."
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Configuration.xml:3451
+#: English/Configuration.xml:3464
 msgid ""
 "<option>Enabled</option>: Adds <guimenuitem>Compare As</guimenuitem> menu "
 "item to Explorer context menu."
@@ -12672,7 +12720,7 @@ msgstr ""
 "guimenuitem> לתפריט ההקשר של Explorer."
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3462
+#: English/Configuration.xml:3475
 msgid ""
 "<xref linkend=\"OpenPaths_shell-integ\" /> describes how to use the WinMerge "
 "and Compare shortcuts."
@@ -12681,14 +12729,14 @@ msgstr ""
 "WinMerge והשווה."
 
 #. type: Content of: <article><section><section><title>
-#: English/Configuration.xml:3468
+#: English/Configuration.xml:3481
 #, fuzzy
 #| msgid "List"
 msgid "Jump List"
 msgstr "List"
 
 #. type: Content of: <article><section><section><para>
-#: English/Configuration.xml:3471
+#: English/Configuration.xml:3484
 msgid ""
 "The Jump List displays recent comparisons and provides shortcuts for "
 "starting new text, table, binary, image, webpage, and folder comparisons, as "

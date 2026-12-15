@@ -2637,6 +2637,18 @@ sur <guibutton>OK</guibutton> pour charger la nouvelle couleur dans la case.</pa
     <para>
 Pour revenir aux couleurs par défaut d'un schéma, choisissez un autre schéma
 puis revenez au schéma modifié.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guilabel>Hatch deleted lines</guilabel></term>
+
+        <listitem>
+          <para>
+When enabled, draws deleted lines (empty placeholder lines) with a diagonal
+hatch pattern instead of a solid background color.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
   </section>
 
   <section id="Configuration_colors_syntax">

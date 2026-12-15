@@ -2552,6 +2552,18 @@ aby załadować nowy kolor do pola.</para>
     <para>
 Aby powrócić do domyślnych kolorów schematu należy wybrać inny schemat i
 powrócić do zmodyfikowanego schematu.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guilabel>Hatch deleted lines</guilabel></term>
+
+        <listitem>
+          <para>
+When enabled, draws deleted lines (empty placeholder lines) with a diagonal
+hatch pattern instead of a solid background color.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
   </section>
 
   <section id="Configuration_colors_syntax">

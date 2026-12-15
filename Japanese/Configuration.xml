@@ -2209,6 +2209,17 @@ Dark</option>（デフォルト）、<option>Solarized Dark</option>、および
 
     <para>
 配色のデフォルト色に戻すには、別の配色を選択してから、変更した配色に戻してください。</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guilabel>削除行を斜線表示</guilabel></term>
+
+        <listitem>
+          <para>
+有効にすると、削除された行（空のプレースホルダー行）を単色の背景ではなく斜線パターンで描画します。</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
   </section>
 
   <section id="Configuration_colors_syntax">

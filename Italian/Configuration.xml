@@ -2605,6 +2605,18 @@ predefiniti o definisci il tuo colore personalizzato, quindi seleziona
     <para>
 Per ripristinare i colori predefiniti di uno schema, scegli uno schema
 diverso e torna allo schema modificato.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guilabel>Hatch deleted lines</guilabel></term>
+
+        <listitem>
+          <para>
+When enabled, draws deleted lines (empty placeholder lines) with a diagonal
+hatch pattern instead of a solid background color.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
   </section>
 
   <section id="Configuration_colors_syntax">

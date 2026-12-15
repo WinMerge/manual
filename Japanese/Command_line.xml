@@ -22,7 +22,11 @@ rep="norepeat"><option>/r</option></arg> <arg choice="opt"
 rep="norepeat"><option>/r-</option></arg> <arg choice="opt"
 rep="norepeat"><option>/e</option></arg> <arg choice="opt"
 rep="norepeat"><option>/f</option> <replaceable>filter</replaceable></arg>
-<arg choice="opt" rep="norepeat"><option>/m</option>
+<arg choice="opt" rep="norepeat"><option>/displayfilter</option>
+<replaceable>filter-expression</replaceable></arg> <arg choice="opt"
+rep="norepeat"><option>/fd</option>
+<replaceable>filter-expression</replaceable></arg> <arg choice="opt"
+rep="norepeat"><option>/m</option>
 <replaceable>compare-method</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/t</option>
 <replaceable>window-type</replaceable></arg> <arg><option>/x</option></arg>
@@ -99,6 +103,21 @@ rep="norepeat"><replaceable>conflictfile</replaceable></arg></cmdsynopsis>
       <term><option>/?</option></term>
       <listitem>
         <para>このトピックのWinMergeヘルプを開きます。</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <indexterm>
+        <primary>表示フィルター</primary>
+        <secondary>コマンドラインでの適用</secondary>
+      </indexterm>
+
+      <term><option>/displayfilter  <replaceable>フィルタ式</replaceable></option></term>
+      <term><option>/fd <replaceable>フィルタ式</replaceable></option></term>
+      <listitem>
+        <para>表示フィルタ式を適用し、表示フィルタ
+バーを表示します。フィルタの対象は、開かれた比較ウィンドウの種類から推測されます。テキスト/テーブル比較では表示行フィルタが適用され、フォルダ比較では表示ファイル
+フィルタが適用されます。</para>
       </listitem>
     </varlistentry>
 

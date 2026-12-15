@@ -87,23 +87,18 @@ class="registered">Microsoft</trademark> <application>Excel</application>
       </varlistentry>
 
       <varlistentry>
-        <term>Aligner: improve line alignment<indexterm>
-            <primary>aligner plugins</primary>
+        <term>行合わせプラグイン: 行揃えの改善<indexterm>
+            <primary>行合わせプラグイン</primary>
           </indexterm></term>
 
         <listitem>
-          <para>This type of plugin transforms the text used to determine line alignment
-during a comparison. It helps WinMerge match corresponding lines when the
-original text contains differences that would otherwise make alignment
-difficult.</para>
+          <para>この種類のプラグインは、比較中に行合わせを判定するために使われるテキストを変換します。元のテキストに行合わせを難しくするような差異が含まれている場合に、WinMerge
+が対応する行を一致させやすくします。</para>
 
-          <para>The original file contents are not changed. The transformed text is used
-only to determine line alignment, while the original text is displayed in
-the Compare window.</para>
+          <para>元のファイルの内容は変更されません。変換されたテキストは行合わせの判定にのみ使われ、比較ウィンドウには元のテキストが表示されます。</para>
 
-          <para>Example plugin: an Aligner plugin can ignore indentation differences when
-matching lines in source code, or ignore specified columns when aligning CSV
-files.</para>
+          <para>プラグインの例: 行合わせプラグインを使用すると、ソースコードの行を一致させる際にインデントの違いを無視したり、CSV
+ファイルを揃える際に指定した列を無視したりできます。</para>
         </listitem>
       </varlistentry>
     </variablelist>
@@ -119,10 +114,8 @@ files.</para>
 比較するファイルの拡張子があるプラグインの拡張子リストと一致する場合、
 そのプラグインが<firstterm>推奨プラグイン</firstterm>となります。</para>
 
-    <para>There are separate WinMerge options for the unpacking, prediffer, and
-aligner types, described later in this topic, that enable you to apply the
-plugins either manually or automatically. There is no automatic mode for
-editor complement plugins.</para>
+    <para>このトピックで後述する展開プラグインタイプ、比較前処理プラグインタイプ、行合わせプラグインタイプには
+別々のオプションがあり、これらを使用して手動または自動でプラグインを適用できます。 エディタースクリプトプラグインには自動モードはありません。</para>
 
     <para>自動モードを使用して選択したファイルにプラグインを適用すると、 WinMergeは、そのファイルタイプの推奨プラグインのリストを検索し、
 名前が一致する最初のプラグインを適用します。 検索はアルファベット順で実行されます。このため、ファイルタイプに複数の推奨プラグインがある場合、
@@ -330,54 +323,49 @@ editor complement plugins.</para>
     </section>
 
     <section>
-      <title>Applying aligner plugins in the Folder Compare window</title>
+      <title>フォルダー比較ウィンドウでの行合わせプラグインの適用</title>
 
-      <para>With aligner plugins, you set the mode
-(<firstterm>&lt;Automatic&gt;</firstterm> or
-<firstterm>&lt;None&gt;</firstterm>) or the plugin name for individual
-files.</para>
+      <para>行合わせプラグインでは、モード(<firstterm>&lt;Automatic&gt;</firstterm>または
+<firstterm>&lt;None&gt;</firstterm>）またはプラグイン名を個々のファイルに設定します。
+（これをすべてのファイルのモードを設定する展開プラグインと比較してください。）
+つまり、同じフォルダー内のいくつかのファイルには異なる行合わせモードがあります。</para>
 
-      <para>To set the mode for one or more files in the Folder Compare window,
-right-click the files and choose <menuchoice> <guimenu>Plugin
-Settings</guimenu> <guisubmenu>Aligner Settings</guisubmenu> </menuchoice>,
-then choose one of the submenu options:</para>
+      <para>フォルダー比較ウィンドウで1つ以上のファイルのモードを設定するには、 ファイルを右クリックして<menuchoice>
+<guimenu>プラグイン設定</guimenu> <guisubmenu>行合わせプラグイン設定</guisubmenu>
+</menuchoice>を選択し、サブメニューオプションのいずれかを選択します。</para>
 
       <itemizedlist>
         <listitem>
-          <para><guisubmenu>&lt;Automatic&gt;</guisubmenu> selects the first aligner plugin
-available for the file type.</para>
+          <para><guisubmenu>&lt;Automatic&gt;</guisubmenu> は、
+指定したファイルのタイプに使用できる行合わせプラグインの最初のものを選択します。</para>
         </listitem>
 
         <listitem>
-          <para><guisubmenu>&lt;None&gt;</guisubmenu> means that no aligner plugin is used.</para>
+          <para><guisubmenu>&lt;None&gt;</guisubmenu>は、行合わせプラグインを使用しません。</para>
         </listitem>
       </itemizedlist>
 
       <para>ウィンドウを更新するには<keycap>F5</keycap>をクリックしてください。</para>
 
-      <para>When you open a file from the Folder Compare window, your aligner setting
-for that file is applied before the File Compare window is opened.</para>
+      <para>フォルダー比較ウィンドウからファイルを開くと、 ファイル比較ウィンドウが開く前にそのファイルの行合わせプラグイン設定が適用されます。</para>
     </section>
 
     <section>
-      <title>Applying aligner plugins in the File Compare window</title>
+      <title>ファイル比較ウィンドウでの行合わせプラグインの適用</title>
 
-      <para>In the File Compare window, you can apply an aligner plugin by clicking
-<menuchoice> <guimenu>Plugins</guimenu> <guisubmenu>Aligner</guisubmenu>
-</menuchoice> and choosing one of the plugins in the list.  Suggested
-plugins are indicated at the top of the list.</para>
+      <para>ファイル比較ウィンドウで、 <menuchoice> <guimenu>プラグイン</guimenu>
+<guisubmenu>行合わせプラグイン</guisubmenu>
+</menuchoice>をクリックして、リスト内のプラグインの1つを選択することにより、
+行合わせプラグインを適用できます。推奨されるプラグインはリストの上部に示されています。
+プラグインが適用された後にファイルが再度比較されるため、ファイルを再スキャンする必要はありません。</para>
 
-      <para>The files are compared again after the plugin is applied, so you don't need
-to rescan the files.</para>
+      <para>プラグインの適用後にファイルが自動的に再比較されるため、手動で再スキャンする必要はありません。</para>
     </section>
 
     <section>
       <title>プラグインパイプラインの使用</title>
 
-      <para>Plugin pipelines allow you to chain multiple plugins and filter expressions
-using the pipe character (<keycap>|</keycap>) as a separator. Plugin
-pipelines can be used with all plugin types: unpacker, prediffer, aligner,
-and editor complement plugins.</para>
+      <para>プラグインパイプラインを使用すると、パイプ文字（<keycap>|</keycap>）を区切り文字として、複数のプラグインやフィルター式を連結できます。プラグインパイプラインは、展開プラグイン、比較前処理プラグイン、行合わせプラグイン、エディター補完プラグインのすべてのプラグインタイプで使用できます。</para>
 
       <para>プラグインは名前で指定します。例えば、次のように指定します。</para>
 
@@ -2618,15 +2606,13 @@ class="extension">*.ts</filename></seg>
 
     <section id="IgnoreAccents">
       <title><filename>IgnoreAccents<indexterm>
-          <primary>IgnoreAccents plugin file</primary>
+          <primary>IgnoreAccents プラグイン ファイル</primary>
         </indexterm></filename></title>
     
-      <para>This plugin ignores differences in accents and diacritical marks.  It
-normalizes Unicode text to decomposed form, removes combining diacritical
-marks, and then normalizes the text to composed form.</para>
+      <para>このプラグインはアクセント記号や発音区別符号の違いを無視します。Unicode
+テキストを分解形式に正規化し、結合発音区別符号を削除した後、合成形式に正規化します。</para>
     
-      <para>This plugin can also generate an Aligner pipeline, which uses the same text
-transformation to improve line alignment.</para>
+      <para>このプラグインは行合わせパイプラインを生成することもでき、同じテキスト変換を行合わせの改善に使用します。</para>
     
       <para><segmentedlist>
           <segtitle>分類</segtitle>
@@ -2643,13 +2629,12 @@ transformation to improve line alignment.</para>
 
     <section id="IgnoreAllWhitespace">
       <title><filename>IgnoreAllWhitespace<indexterm>
-          <primary>IgnoreAllWhitespace plugin file</primary>
+          <primary>IgnoreAllWhitespace プラグイン ファイル</primary>
         </indexterm></filename></title>
     
-      <para>This plugin ignores all whitespace characters, including spaces and tabs.</para>
+      <para>このプラグインはスペースやタブを含むすべての空白文字を無視します。</para>
     
-      <para>This plugin can also generate an Aligner pipeline, which removes whitespace
-characters when matching lines.</para>
+      <para>このプラグインは行合わせパイプラインを生成することもでき、行を一致させる際に空白文字を削除します。</para>
     
       <para><segmentedlist>
           <segtitle>分類</segtitle>
@@ -2666,13 +2651,12 @@ characters when matching lines.</para>
     
     <section id="IgnoreCase">
       <title><filename>IgnoreCase<indexterm>
-          <primary>IgnoreCase plugin file</primary>
+          <primary>IgnoreCase プラグイン ファイル</primary>
         </indexterm></filename></title>
     
-      <para>This plugin ignores differences between uppercase and lowercase letters.</para>
+      <para>このプラグインは文字間の大文字、 小文字の差異を無視します。</para>
     
-      <para>This plugin can also generate an Aligner pipeline, which converts text to
-lowercase when matching lines.</para>
+      <para>このプラグインは行合わせパイプラインを生成することもでき、行を一致させる際にテキストを小文字に変換します。</para>
     
       <para><segmentedlist>
           <segtitle>分類</segtitle>
@@ -2689,15 +2673,12 @@ lowercase when matching lines.</para>
     
     <section id="PreventBlankLineMatch">
       <title><filename>PreventBlankLineMatch<indexterm>
-          <primary>PreventBlankLineMatch plugin file</primary>
+          <primary>PreventBlankLineMatch プラグイン ファイル</primary>
         </indexterm></filename></title>
     
-      <para>This plugin prevents blank lines at different positions from being matched
-with each other during line alignment.</para>
+      <para>このプラグインは、行合わせの際に異なる位置にある空行同士が一致するのを防ぎます。</para>
     
-      <para>Blank lines are replaced with unique identifiers based on the file path and
-line number, so that blank lines at different positions are treated as
-different lines.</para>
+      <para>空行はファイルパスと行番号に基づいた一意の識別子に置き換えられるため、異なる位置にある空行は別の行として扱われます。</para>
     
       <para><segmentedlist>
           <segtitle>分類</segtitle>
@@ -2705,7 +2686,7 @@ different lines.</para>
           <segtitle>プラグイン引数</segtitle>
           <segtitle>設定ダイアログサポート</segtitle>
           <seglistitem>
-            <seg>Aligner</seg>
+            <seg>行合わせプラグイン</seg>
             <seg><filename class="extension">*.nomatch</filename></seg>
             <seg>いいえ</seg>
           </seglistitem>

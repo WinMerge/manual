@@ -2643,6 +2643,18 @@ recuadro.</para>
     <para>
 Para volver a los colores predeterminados de un esquema, seleccione otro
 esquema y vuelva al esquema modificado.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guilabel>Hatch deleted lines</guilabel></term>
+
+        <listitem>
+          <para>
+When enabled, draws deleted lines (empty placeholder lines) with a diagonal
+hatch pattern instead of a solid background color.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
   </section>
 
   <section id="Configuration_colors_syntax">
