@@ -1,4 +1,4 @@
 Manual.cfg text eol=lf
-English/*.xml text eol=lf
+**/*.xml text eol=lf
 Translations/Manual/*.po text eol=lf
 Translations/Manual/*.pot text eol=lf
