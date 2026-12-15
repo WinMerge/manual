@@ -2763,6 +2763,19 @@ beta	release</screen>
       To revert to the default colors of a scheme, choose a different scheme
       and return to the modified scheme.
     </para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guilabel>Hatch deleted lines</guilabel></term>
+
+        <listitem>
+          <para>
+            When enabled, draws deleted lines (empty placeholder lines) with a
+            diagonal hatch pattern instead of a solid background color.
+          </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
   </section>
 
   <section id="Configuration_colors_syntax">
