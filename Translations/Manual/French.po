@@ -630,73 +630,7 @@ msgstr ""
 
 #. type: Content of: <article><para><cmdsynopsis>
 #: English/Command_line.xml:25
-#, fuzzy
-#| msgid ""
-#| "<command>WinMergeU</command> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/r</option></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/r-</option></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/e</option></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/f</option> <replaceable>filter</replaceable></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/m</option> "
-#| "<replaceable>compare-method</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/t</option> <replaceable>window-type</"
-#| "replaceable></arg> <arg><option>/x</option></arg> <arg><option>/xq</"
-#| "option></arg> <arg><option>/s</option></arg> <arg><option>/sw</option></"
-#| "arg> <arg><option>/s-</option></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/g</option> <replaceable>group-name</"
-#| "replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ul</"
-#| "option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/um</option></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ur</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/u</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/wl</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/wm</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/wr</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/new</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/self-compare</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/clipboard-compare</option></arg> "
-#| "<arg><option>/minimize</option></arg> <arg><option>/maximize</option></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/fl</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/fm</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/fr</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/l</option> "
-#| "<replaceable>linenumber</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/c</option> <replaceable>charpos</replaceable></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/table-delimiter</"
-#| "option> <replaceable>delimiter</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/dl</option> <replaceable>leftdesc</"
-#| "replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/dm</"
-#| "option> <replaceable>middledesc</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/dr</option> <replaceable>rightdesc</"
-#| "replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/al</"
-#| "option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/am</option></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ar</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/noninteractive</option></arg> "
-#| "<arg choice=\"opt\" rep=\"norepeat\"><option>/noprefs</option></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/enableexitcode</option></arg> "
-#| "<arg choice=\"opt\" rep=\"norepeat\"><option>/ignorews</option></arg> "
-#| "<arg choice=\"opt\" rep=\"norepeat\"><option>/ignoreblanklines</option></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ignorecase</option></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ignoreeol</option></"
-#| "arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ignorecodepage</"
-#| "option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/"
-#| "ignorecomments</option></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/unpacker</option> <replaceable>unpacker-name</"
-#| "replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/"
-#| "prediffer</option> <replaceable>prediffer-name</replaceable></arg> <arg "
-#| "choice=\"opt\" rep=\"norepeat\"><option>/cp</option> "
-#| "<replaceable>codepage</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/fileext</option> <replaceable>file-extension</"
-#| "replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/cfg</"
-#| "option> <replaceable>name=value</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/inifile</option> <replaceable>inifile</"
-#| "replaceable></arg> <arg choice=\"plain\" "
-#| "rep=\"norepeat\"><replaceable>leftpath</replaceable></arg> <arg "
-#| "cchoice=\"opt\" rep=\"norepeat\"><replaceable>middlepath</replaceable></"
-#| "arg> <arg choice=\"plain\" rep=\"norepeat\"><replaceable>rightpath</"
-#| "replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/o</"
-#| "option> <replaceable>outputpath</replaceable></arg> <arg choice=\"opt\" "
-#| "rep=\"norepeat\"><option>/or</option> <replaceable>reportpath</"
-#| "replaceable></arg>"
+#
 msgid ""
 "<command>WinMergeU</command> <arg choice=\"opt\" rep=\"norepeat\"><option>/"
 "r</option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/r-</option></"
@@ -765,70 +699,83 @@ msgid ""
 "rep=\"norepeat\"><option>/or</option> <replaceable>reportpath</replaceable></"
 "arg>"
 msgstr ""
-"<command>WinMergeU</command> <arg choice=\"opt\" rep=\"norepeat\"><option>/"
-"r</option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/r-</option></"
-"arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/e</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/f</option> <replaceable>filtre</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/m</option> "
+"<command>WinMergeU</command> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/r</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/r-</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/e</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/f</option> <replaceable>filtre</replaceable></arg> "
+"<arg choice=\"opt\" rep=\"norepeat\"><option>/displayfilter</option> "
+"<replaceable>expression-de-filtre</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/fd</option> "
+"<replaceable>expression-de-filtre</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/m</option> "
 "<replaceable>méthode-de-comparaison</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/t</option> <replaceable>type-de-fenêtre</"
-"replaceable></arg> <arg><option>/x</option></arg> <arg><option>/xq</option></"
-"arg> <arg><option>/s</option></arg> <arg><option>/sw</option></arg> "
+"rep=\"norepeat\"><option>/t</option> "
+"<replaceable>type-de-fenêtre</replaceable></arg> "
+"<arg><option>/x</option></arg> <arg><option>/xq</option></arg> "
+"<arg><option>/s</option></arg> <arg><option>/sw</option></arg> "
 "<arg><option>/s-</option></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/g</option> <replaceable>nom-du-groupe</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ul</"
-"option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/um</option></"
-"arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ur</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/u</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/wl</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/wm</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/wr</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/new</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/self-compare</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/clipboard-compare</option></arg> "
+"rep=\"norepeat\"><option>/g</option> "
+"<replaceable>nom-du-groupe</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/ul</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/um</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/ur</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/u</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/wl</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/wm</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/wr</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/new</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/self-compare</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/clipboard-compare</option></arg> "
 "<arg><option>/minimize</option></arg> <arg><option>/maximize</option></arg> "
 "<arg choice=\"opt\" rep=\"norepeat\"><option>/fl</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/fm</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/fr</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/l</option> <replaceable>numéro-de-"
-"ligne</replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/c</"
-"option> <replaceable>position-du-caractère</replaceable></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/table-delimiter</option> "
+"choice=\"opt\" rep=\"norepeat\"><option>/l</option> "
+"<replaceable>numéro-de-ligne</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/c</option> "
+"<replaceable>position-du-caractère</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/table-delimiter</option> "
 "<replaceable>délimiteur</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/dl</option> <replaceable>desc-gauche</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/dm</option> "
+"rep=\"norepeat\"><option>/dl</option> "
+"<replaceable>desc-gauche</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/dm</option> "
 "<replaceable>desc-milieu</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/dr</option> <replaceable>desc-droite</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/al</"
-"option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/am</option></"
-"arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/ar</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/noninteractive</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/noprefs</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/enableexitcode</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/ignorews</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/ignoreblanklines</option></arg> "
-"<arg choice=\"opt\" rep=\"norepeat\"><option>/ignorecase</option></arg> <arg "
+"rep=\"norepeat\"><option>/dr</option> "
+"<replaceable>desc-droite</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/al</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/am</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/ar</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/noninteractive</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/noprefs</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/enableexitcode</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/ignorews</option></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/ignoreblanklines</option></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/ignorecase</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/ignoreeol</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/ignorecodepage</option></arg> <arg "
 "choice=\"opt\" rep=\"norepeat\"><option>/ignorecomments</option></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/unpacker</option> <replaceable>nom-"
-"du-décompresseur</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/prediffer</option> <replaceable>nom-du-"
-"précomparateur</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/cp</option> <replaceable>page-de-code</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/fileext</"
-"option> <replaceable>extension-du-fichier</replaceable></arg> <arg "
-"choice=\"opt\" rep=\"norepeat\"><option>/cfg</option> "
+"choice=\"opt\" rep=\"norepeat\"><option>/unpacker</option> "
+"<replaceable>nom-du-décompresseur</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/prediffer</option> "
+"<replaceable>nom-du-précomparateur</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/cp</option> "
+"<replaceable>page-de-code</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/fileext</option> "
+"<replaceable>extension-du-fichier</replaceable></arg> <arg choice=\"opt\" "
+"rep=\"norepeat\"><option>/cfg</option> "
 "<replaceable>nom=valeur</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/inifile</option> <replaceable>fichier-ini</"
-"replaceable></arg> <arg choice=\"plain\" "
+"rep=\"norepeat\"><option>/inifile</option> "
+"<replaceable>fichier-ini</replaceable></arg> <arg choice=\"plain\" "
 "rep=\"norepeat\"><replaceable>chemin_gauche</replaceable></arg> <arg "
-"cchoice=\"opt\" rep=\"norepeat\"><replaceable>chemin_milieu</replaceable></"
-"arg> <arg choice=\"plain\" rep=\"norepeat\"><replaceable>chemin_droite</"
-"replaceable></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/o</option> "
+"cchoice=\"opt\" "
+"rep=\"norepeat\"><replaceable>chemin_milieu</replaceable></arg> <arg "
+"choice=\"plain\" "
+"rep=\"norepeat\"><replaceable>chemin_droite</replaceable></arg> <arg "
+"choice=\"opt\" rep=\"norepeat\"><option>/o</option> "
 "<replaceable>chemin_sortie</replaceable></arg> <arg choice=\"opt\" "
-"rep=\"norepeat\"><option>/or</option> <replaceable>chemin_rapport</"
-"replaceable></arg>"
+"rep=\"norepeat\"><option>/or</option> "
+"<replaceable>chemin_rapport</replaceable></arg>"
 
 #. type: Content of: <article><cmdsynopsis>
 #: English/Command_line.xml:171
@@ -864,10 +811,9 @@ msgstr "Ouvre l'aide de WinMerge sur cette rubrique."
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
 #: English/Command_line.xml:192
-#, fuzzy
-#| msgid "display line filter"
+#
 msgid "display filter"
-msgstr "filtre d'affichage des lignes"
+msgstr "filtre d'affichage"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
 #: English/Command_line.xml:193 English/Command_line.xml:252
@@ -877,18 +823,18 @@ msgstr "application en ligne de commande"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
 #: English/Command_line.xml:196
-#, fuzzy
-#| msgid "<option>/fileext <replaceable>file-extension</replaceable></option>"
+#
 msgid ""
 "<option>/displayfilter <replaceable>filter-expression</replaceable></option>"
-msgstr "<option>/fileext <replaceable>extension-fichier</replaceable></option>"
+msgstr ""
+"<option>/displayfilter "
+"<replaceable>expression-de-filtre</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
 #: English/Command_line.xml:197
-#, fuzzy
-#| msgid "<option>/fileext <replaceable>file-extension</replaceable></option>"
+#
 msgid "<option>/fd <replaceable>filter-expression</replaceable></option>"
-msgstr "<option>/fileext <replaceable>extension-fichier</replaceable></option>"
+msgstr "<option>/fd <replaceable>expression-de-filtre</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
 #: English/Command_line.xml:199
@@ -898,6 +844,11 @@ msgid ""
 "compare applies a display line filter, and Folder compare applies a display "
 "file filter."
 msgstr ""
+"Applique une expression de filtre d'affichage et affiche la barre du filtre "
+"d'affichage. La cible du filtre est déduite du type de fenêtre de "
+"comparaison ouverte : la comparaison de texte ou de tableaux applique un "
+"filtre d'affichage des lignes, et la comparaison de dossiers applique un "
+"filtre d'affichage des fichiers."
 
 #. type: Content of: <article><section><section><title><indexterm><seealso>
 #: English/Command_line.xml:208 English/Compare_dirs.xml:54
@@ -12061,33 +12012,27 @@ msgstr ""
 #. type: Content of: <article><section><section><title>
 #: English/Configuration.xml:2051
 msgid "Prefer WIC decoder"
-msgstr ""
+msgstr "Préférer le décodeur WIC"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
 #: English/Configuration.xml:2055
-#, fuzzy
-#| msgid ""
-#| "<option>Disabled</option> (default): WinMerge does not detect renamed or "
-#| "moved files/folders."
+#
 msgid ""
 "<option>Disabled</option> (default): WinMerge uses its standard image "
 "decoder."
 msgstr ""
-"<option>Désactivé</option> (par défaut) : WinMerge ne détecte pas les "
-"fichiers/dossiers renommés ou déplacés."
+"<option>Désactivé</option> (par défaut) : WinMerge utilise son décodeur "
+"d'images standard."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
 #: English/Configuration.xml:2061
-#, fuzzy
-#| msgid ""
-#| "<option>Disabled</option>: WinMerge ignore unique subfolders when "
-#| "comparing folders."
+#
 msgid ""
 "<option>Enabled</option>: WinMerge prefers the Windows Imaging Component "
 "(WIC) decoder when opening images."
 msgstr ""
-"<option>Désactivé</option> : WinMerge ignore les sous-dossiers uniques lors "
-"de la comparaison de dossiers."
+"<option>Activé</option> : WinMerge utilise de préférence le décodeur Windows "
+"Imaging Component (WIC) pour ouvrir les images."
 
 #. type: Content of: <article><section><section><title>
 #: English/Configuration.xml:2068
@@ -12699,34 +12644,26 @@ msgstr "Choisissez l'une de ces sous-options :"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><itemizedlist><listitem><para>
 #: English/Configuration.xml:2525
-#, fuzzy
-#| msgid ""
-#| "<guilabel>Character level</guilabel>: Highlights individual characters "
-#| "that are different. This option can be useful if you are looking for "
-#| "changes within words, or for file formats that do not have clear word "
-#| "breaks."
+#
 msgid ""
 "<guilabel>Character level</guilabel> (default): Highlights individual "
 "characters that are different. This option can be useful if you are looking "
 "for changes within words, or for file formats that do not have clear word "
 "breaks."
 msgstr ""
-"<guilabel>Précision au caractère</guilabel> : met en évidence les caractères "
-"individuels qui diffèrent. Cette option peut être utile si vous recherchez "
-"des changements à l'intérieur des mots, ou pour des formats de fichiers "
-"n'ayant pas de coupures de mots claires."
+"<guilabel>Précision au caractère</guilabel> (par défaut) : met en évidence "
+"les caractères individuels qui diffèrent. Cette option peut être utile si "
+"vous recherchez des changements à l'intérieur des mots, ou pour des formats "
+"de fichiers n'ayant pas de coupures de mots claires."
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><itemizedlist><listitem><para>
 #: English/Configuration.xml:2534
-#, fuzzy
-#| msgid ""
-#| "<guilabel>Word-level</guilabel> (default): Highlights entire words that "
-#| "are different."
+#
 msgid ""
 "<guilabel>Word-level</guilabel>: Highlights entire words that are different."
 msgstr ""
-"<guilabel>Précision au mot</guilabel> (par défaut) : met en évidence les "
-"mots entiers qui sont différents."
+"<guilabel>Précision au mot</guilabel> : met en évidence les mots entiers qui "
+"sont différents."
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><itemizedlist><listitem><itemizedlist><listitem><para>
 #: English/Configuration.xml:2541
@@ -13051,12 +12988,9 @@ msgstr ""
 
 #. type: Content of: <article><section><variablelist><varlistentry><term>
 #: English/Configuration.xml:2769
-#, fuzzy
-#| msgid "Open the <guilabel>Select Files or Folders</guilabel> dialog"
+#
 msgid "<guilabel>Hatch deleted lines</guilabel>"
-msgstr ""
-"Ouvrir la boîte de dialogue <guilabel>Sélectionner des fichiers ou dossiers</"
-"guilabel>"
+msgstr "<guilabel>Hachurer les lignes supprimées</guilabel>"
 
 #. type: Content of: <article><section><variablelist><varlistentry><listitem><para>
 #: English/Configuration.xml:2773
@@ -13064,6 +12998,9 @@ msgid ""
 "When enabled, draws deleted lines (empty placeholder lines) with a diagonal "
 "hatch pattern instead of a solid background color."
 msgstr ""
+"Si cette option est activée, les lignes supprimées (lignes vides de "
+"remplissage) sont dessinées avec des hachures diagonales au lieu d'une "
+"couleur d'arrière-plan unie."
 
 #. type: Content of: <article><section><title><indexterm><secondary>
 #: English/Configuration.xml:2786
@@ -13152,17 +13089,15 @@ msgstr ""
 
 #. type: Content of: <article><section><title><indexterm><primary>
 #: English/Configuration.xml:2865
-#, fuzzy
-#| msgid "text colors"
+#
 msgid "system colors"
-msgstr "couleurs de texte"
+msgstr "couleurs du système"
 
 #. type: Content of: <article><section><title>
 #: English/Configuration.xml:2864
-#, fuzzy
-#| msgid "Colors &gt; Syntax page<placeholder type=\"indexterm\" id=\"0\"/>"
+#
 msgid "Colors &gt; System page<placeholder type=\"indexterm\" id=\"0\"/>"
-msgstr "Page Couleurs &gt; Syntaxe<placeholder type=\"indexterm\" id=\"0\"/>"
+msgstr "Page Couleurs &gt; Système<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><para>
 #: English/Configuration.xml:2872
@@ -13171,15 +13106,21 @@ msgid ""
 "<guilabel>Use custom system colors</guilabel>, select a system color from "
 "the list, and click its color box to choose a replacement color."
 msgstr ""
+"Utilisez cette page pour personnaliser les couleurs du système utilisées par "
+"WinMerge. Activez <guilabel>Utiliser les couleurs du système "
+"personnalisées</guilabel>, sélectionnez une couleur du système dans la "
+"liste, puis cliquez sur sa case de couleur pour choisir une couleur de "
+"remplacement."
 
 #. type: Content of: <article><section><para>
 #: English/Configuration.xml:2878
-#, fuzzy
-#| msgid "Select the line and click <guibutton>Edit</guibutton>."
+#
 msgid ""
 "To revert to the default system colors, click <guibutton>Defaults</"
 "guibutton>."
-msgstr "Sélectionnez la ligne et cliquez sur <guibutton>Modifier</guibutton>."
+msgstr ""
+"Pour rétablir les couleurs du système par défaut, cliquez sur <guibutton>Par "
+"défaut</guibutton>."
 
 #. type: Content of: <article><section><title><indexterm><secondary>
 #: English/Configuration.xml:2887
@@ -13775,16 +13716,13 @@ msgid ""
 "Character conversions can result in lossy conversions. Use this option with "
 "care when files use a codepage that differs from your current codepage."
 msgstr ""
+"Les conversions de caractères peuvent entraîner des pertes. Utilisez cette "
+"option avec prudence lorsque les fichiers utilisent une page de code "
+"différente de votre page de code actuelle."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
 #: English/Configuration.xml:3345
-#, fuzzy
-#| msgid ""
-#| "<option>Enabled</option>: WinMerge detects the codepage for these "
-#| "extensions: <filename class=\"extension\">html</filename>, <filename "
-#| "class=\"extension\">rc</filename> (resource files for VC++)  and "
-#| "<filename class=\"extension\">xml</filename>. The detected codepage "
-#| "overrides the setting for the default codepage option."
+#
 msgid ""
 "<option>Enabled</option> (default): WinMerge detects the codepage for these "
 "extensions: <filename class=\"extension\">html</filename>, <filename "
@@ -13792,8 +13730,8 @@ msgid ""
 "class=\"extension\">xml</filename>. The detected codepage overrides the "
 "setting for the default codepage option."
 msgstr ""
-"<option>Activé</option> : WinMerge détecte la page de code pour ces "
-"extensions : <filename class=\"extension\">html</filename>, <filename "
+"<option>Activé</option> (par défaut) : WinMerge détecte la page de code pour "
+"ces extensions : <filename class=\"extension\">html</filename>, <filename "
 "class=\"extension\">rc</filename> (fichiers de ressources pour VC++) et "
 "<filename class=\"extension\">xml</filename>. La page de code détectée "
 "remplace le paramètre de l'option de page de code par défaut."
@@ -13850,18 +13788,14 @@ msgstr ""
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
 #: English/Configuration.xml:3385
-#, fuzzy
-#| msgid ""
-#| "<option>Disabled</option> (default): WinMerge does not read codepage "
-#| "information from the source files. It uses the default codepage setting "
-#| "instead."
+#
 msgid ""
 "<option>Disabled</option>: WinMerge does not read codepage information from "
 "the source files. It uses the default codepage setting instead."
 msgstr ""
-"<option>Désactivé</option> (par défaut) : WinMerge ne lit pas les "
-"informations de page de code à partir des fichiers sources. Il utilise à la "
-"place le paramètre de page de code par défaut."
+"<option>Désactivé</option> : WinMerge ne lit pas les informations de page de "
+"code à partir des fichiers sources. Il utilise à la place le paramètre de "
+"page de code par défaut."
 
 #. type: Content of: <article><section><section><title>
 #: English/Configuration.xml:3394
@@ -13966,10 +13900,9 @@ msgstr ""
 
 #. type: Content of: <article><section><section><title>
 #: English/Configuration.xml:3481
-#, fuzzy
-#| msgid "List"
+#
 msgid "Jump List"
-msgstr "List"
+msgstr "Liste de raccourcis"
 
 #. type: Content of: <article><section><section><para>
 #: English/Configuration.xml:3484
@@ -13980,6 +13913,12 @@ msgid ""
 "click <guibutton>Clear all recent items</guibutton> to remove the recent "
 "comparison history."
 msgstr ""
+"La liste de raccourcis affiche les comparaisons récentes et fournit des "
+"raccourcis pour démarrer de nouvelles comparaisons de texte, de tableaux, de "
+"fichiers binaires, d'images, de pages Web et de dossiers, ainsi que pour "
+"comparer le contenu du presse-papiers. Sélectionnez un élément pour l'ouvrir "
+"à nouveau, ou cliquez sur <guibutton>Effacer tous les éléments "
+"récents</guibutton> pour supprimer l'historique des comparaisons récentes."
 
 #. type: Content of: <article><title>
 #: English/Faq.xml:3
@@ -25619,19 +25558,18 @@ msgstr ""
 
 #. type: Content of: <article><section><variablelist><varlistentry><term><indexterm><primary>
 #: English/Plugins.xml:109
-#, fuzzy
-#| msgid "installing plugins"
+#
 msgid "aligner plugins"
-msgstr "installer des plug-ins"
+msgstr "plug-ins aligneurs"
 
 #. type: Content of: <article><section><variablelist><varlistentry><term>
 #: English/Plugins.xml:108
-#, fuzzy
-#| msgid "Align similar lines<placeholder type=\"indexterm\" id=\"0\"/>"
+#
 msgid ""
 "Aligner: improve line alignment<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr ""
-"Aligner les lignes similaires<placeholder type=\"indexterm\" id=\"0\"/>"
+"Aligneur : améliore l'alignement des lignes<placeholder type=\"indexterm\" "
+"id=\"0\"/>"
 
 #. type: Content of: <article><section><variablelist><varlistentry><listitem><para>
 #: English/Plugins.xml:113
@@ -25641,6 +25579,10 @@ msgid ""
 "original text contains differences that would otherwise make alignment "
 "difficult."
 msgstr ""
+"Ce type de plug-in transforme le texte utilisé pour déterminer l'alignement "
+"des lignes lors d'une comparaison. Il aide WinMerge à associer les lignes "
+"correspondantes lorsque le texte d'origine contient des différences qui "
+"rendraient autrement l'alignement difficile."
 
 #. type: Content of: <article><section><variablelist><varlistentry><listitem><para>
 #: English/Plugins.xml:118
@@ -25649,6 +25591,9 @@ msgid ""
 "only to determine line alignment, while the original text is displayed in "
 "the Compare window."
 msgstr ""
+"Le contenu d'origine des fichiers n'est pas modifié. Le texte transformé "
+"sert uniquement à déterminer l'alignement des lignes, tandis que le texte "
+"d'origine est affiché dans la fenêtre de comparaison."
 
 #. type: Content of: <article><section><variablelist><varlistentry><listitem><para>
 #: English/Plugins.xml:122
@@ -25657,6 +25602,9 @@ msgid ""
 "matching lines in source code, or ignore specified columns when aligning CSV "
 "files."
 msgstr ""
+"Exemple de plug-in : un plug-in aligneur peut ignorer les différences "
+"d'indentation lors de l'association des lignes d'un code source, ou ignorer "
+"des colonnes spécifiées lors de l'alignement de fichiers CSV."
 
 #. type: Content of: <article><section><title>
 #: English/Plugins.xml:131
@@ -25685,22 +25633,18 @@ msgstr ""
 
 #. type: Content of: <article><section><para>
 #: English/Plugins.xml:141
-#, fuzzy
-#| msgid ""
-#| "There are separate WinMerge options for the unpacking and prediffer "
-#| "types, described later in this topic, that enable you to apply the "
-#| "plugins either manually or automatically. There is no automatic mode for "
-#| "editor complement plugins."
+#
 msgid ""
 "There are separate WinMerge options for the unpacking, prediffer, and "
 "aligner types, described later in this topic, that enable you to apply the "
 "plugins either manually or automatically. There is no automatic mode for "
 "editor complement plugins."
 msgstr ""
-"Il existe des options WinMerge distinctes pour les types de décompression et "
-"de précomparaison, décrites plus loin dans cette rubrique, qui vous "
-"permettent d'appliquer les plug-ins soit manuellement, soit automatiquement. "
-"Il n'y a pas de mode automatique pour les plug-ins de complément d'éditeur."
+"Il existe des options WinMerge distinctes pour les types de décompression, "
+"de précomparaison et d'alignement, décrites plus loin dans cette rubrique, "
+"qui vous permettent d'appliquer les plug-ins soit manuellement, soit "
+"automatiquement. Il n'y a pas de mode automatique pour les plug-ins de "
+"complément d'éditeur."
 
 #. type: Content of: <article><section><para>
 #: English/Plugins.xml:146
@@ -26113,42 +26057,27 @@ msgstr ""
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:395
-#, fuzzy
-#| msgid "Applying unpacker plugins in the Folder Compare window"
+#
 msgid "Applying aligner plugins in the Folder Compare window"
 msgstr ""
-"Appliquer des plug-ins décompresseurs dans la fenêtre de comparaison de "
-"dossiers"
+"Appliquer des plug-ins aligneurs dans la fenêtre de comparaison de dossiers"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:397
-#, fuzzy
-#| msgid ""
-#| "With prediffer plugins, you set the mode (<firstterm>&lt;Automatic&gt; </"
-#| "firstterm> or <firstterm>&lt;None&gt;</firstterm>) or the plugin name for "
-#| "individual files. (Contrast this with unpacker plugins, where you set the "
-#| "mode for all files.) That is, some files in the same folder have "
-#| "different prediffer modes."
+#
 msgid ""
 "With aligner plugins, you set the mode (<firstterm>&lt;Automatic&gt;</"
 "firstterm> or <firstterm>&lt;None&gt;</firstterm>) or the plugin name for "
 "individual files."
 msgstr ""
-"Avec les plug-ins précomparateur, vous réglez le mode (<firstterm>&lt;"
-"Automatique&gt;</firstterm> ou <firstterm>&lt;Aucun&gt;</firstterm>) ou le "
-"nom du plug-in pour des fichiers individuels. (Contrairement aux plug-ins "
-"décompresseurs, où vous réglez le mode pour tous les fichiers.) C'est-à-dire "
-"que certains fichiers d'un même dossier peuvent avoir des modes "
-"précomparateur différents."
+"Avec les plug-ins aligneurs, vous réglez le mode "
+"(<firstterm>&lt;Automatique&gt;</firstterm> ou "
+"<firstterm>&lt;Aucun&gt;</firstterm>) ou le nom du plug-in pour des fichiers "
+"individuels."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:402
-#, fuzzy
-#| msgid ""
-#| "To set the mode for one or more files in the Folder Compare window, right-"
-#| "click the files and choose <menuchoice> <guimenu>Plugin Settings</"
-#| "guimenu> <guisubmenu>Prediffer Settings</guisubmenu> </menuchoice>, then "
-#| "choose one of the submenu options:"
+#
 msgid ""
 "To set the mode for one or more files in the Folder Compare window, right-"
 "click the files and choose <menuchoice> <guimenu>Plugin Settings</guimenu> "
@@ -26158,67 +26087,49 @@ msgstr ""
 "Pour régler le mode pour un ou plusieurs fichiers dans la fenêtre de "
 "comparaison de dossiers, faites un clic droit sur les fichiers et choisissez "
 "<menuchoice> <guimenu>Paramètres des plug-ins</guimenu> "
-"<guisubmenu>Paramètres de précomparaison</guisubmenu> </menuchoice>, puis "
-"choisissez l'une des options du sous-menu :"
+"<guisubmenu>Paramètres d'alignement</guisubmenu> </menuchoice>, puis "
+"choisissez l'une des options du sous-menu :"
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
 #: English/Plugins.xml:411
-#, fuzzy
-#| msgid ""
-#| "<guisubmenu>&lt;Automatic&gt;</guisubmenu> selects the first prediffer "
-#| "plugin available for the file type."
+#
 msgid ""
 "<guisubmenu>&lt;Automatic&gt;</guisubmenu> selects the first aligner plugin "
 "available for the file type."
 msgstr ""
 "<guisubmenu>&lt;Automatique&gt;</guisubmenu> sélectionne le premier plug-in "
-"précomparateur disponible pour le type de fichier."
+"aligneur disponible pour le type de fichier."
 
 #. type: Content of: <article><section><section><itemizedlist><listitem><para>
 #: English/Plugins.xml:416
-#, fuzzy
-#| msgid ""
-#| "<guisubmenu>&lt;None&gt;</guisubmenu> means that no prediffer plugin is "
-#| "used."
+#
 msgid ""
 "<guisubmenu>&lt;None&gt;</guisubmenu> means that no aligner plugin is used."
 msgstr ""
-"<guisubmenu>&lt;Aucun&gt;</guisubmenu> signifie qu'aucun plug-in "
-"précomparateur n'est utilisé."
+"<guisubmenu>&lt;Aucun&gt;</guisubmenu> signifie qu'aucun plug-in aligneur "
+"n'est utilisé."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:423
-#, fuzzy
-#| msgid ""
-#| "When you open a file from the Folder Compare window, your prediffer "
-#| "setting for that file is applied before the File Compare window is opened."
+#
 msgid ""
 "When you open a file from the Folder Compare window, your aligner setting "
 "for that file is applied before the File Compare window is opened."
 msgstr ""
 "Lorsque vous ouvrez un fichier à partir de la fenêtre de comparaison de "
-"dossiers, votre paramètre précomparateur pour ce fichier est appliqué avant "
+"dossiers, votre paramètre d'alignement pour ce fichier est appliqué avant "
 "l'ouverture de la fenêtre de comparaison de fichiers."
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:429
-#, fuzzy
-#| msgid "Applying prediffer plugins in the File Compare window"
+#
 msgid "Applying aligner plugins in the File Compare window"
 msgstr ""
-"Appliquer des plug-ins précomparateur dans la fenêtre de comparaison de "
-"fichiers"
+"Appliquer des plug-ins aligneurs dans la fenêtre de comparaison de fichiers"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:431
-#, fuzzy
-#| msgid ""
-#| "In the File Compare window, you can apply a prediffer plugin by clicking "
-#| "<menuchoice> <guimenu>Plugins</guimenu> <guisubmenu>Prediffer</"
-#| "guisubmenu> </menuchoice> and choosing one of the plugins in the list. "
-#| "Suggested plugins are indicated at the top of the list. The files are "
-#| "compared again after the plugin is applied, so you don't need to rescan "
-#| "the files."
+#
 msgid ""
 "In the File Compare window, you can apply an aligner plugin by clicking "
 "<menuchoice> <guimenu>Plugins</guimenu> <guisubmenu>Aligner</guisubmenu> </"
@@ -26226,11 +26137,10 @@ msgid ""
 "are indicated at the top of the list."
 msgstr ""
 "Dans la fenêtre de comparaison de fichiers, vous pouvez appliquer un plug-in "
-"précomparateur en cliquant sur <menuchoice> <guimenu>Plug-ins</guimenu> "
-"<guisubmenu>Précomparateur</guisubmenu> </menuchoice> et en choisissant l'un "
-"des plug-ins de la liste. Les plug-ins suggérés sont indiqués en haut de la "
-"liste. Les fichiers sont comparés à nouveau après l'application du plug-in, "
-"vous n'avez donc pas besoin de réanalyser les fichiers."
+"aligneur en cliquant sur <menuchoice> <guimenu>Plug-ins</guimenu> "
+"<guisubmenu>Aligneur</guisubmenu> </menuchoice> et en choisissant l'un des "
+"plug-ins de la liste. Les plug-ins suggérés sont indiqués en haut de la "
+"liste."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:439
@@ -26238,6 +26148,8 @@ msgid ""
 "The files are compared again after the plugin is applied, so you don't need "
 "to rescan the files."
 msgstr ""
+"Les fichiers sont comparés à nouveau après l'application du plug-in, vous "
+"n'avez donc pas besoin de réanalyser les fichiers."
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:444
@@ -26246,12 +26158,7 @@ msgstr "Utilisation de pipelines de plug-ins"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:446
-#, fuzzy
-#| msgid ""
-#| "Plugin pipelines allow you to chain multiple plugins and filter "
-#| "expressions using the pipe character (<keycap>|</keycap>) as a "
-#| "separator.  Plugin pipelines can be used with all plugin types: unpacker, "
-#| "prediffer, and editor complement plugins."
+#
 msgid ""
 "Plugin pipelines allow you to chain multiple plugins and filter expressions "
 "using the pipe character (<keycap>|</keycap>) as a separator. Plugin "
@@ -26259,10 +26166,11 @@ msgid ""
 "and editor complement plugins."
 msgstr ""
 "Les pipelines de plug-ins permettent d'enchaîner plusieurs plug-ins et "
-"expressions de filtre en utilisant le caractère « pipe » (<keycap>|</"
-"keycap>) comme séparateur. Ces pipelines peuvent être utilisés avec tous les "
-"types de plug-ins : plug-ins de décompression (unpacker), de précomparaison "
-"(prediffer) et de complément d'édition (editor complement)."
+"expressions de filtre en utilisant le caractère « pipe » "
+"(<keycap>|</keycap>) comme séparateur. Ces pipelines peuvent être utilisés "
+"avec tous les types de plug-ins : plug-ins de décompression (unpacker), de "
+"précomparaison (prediffer), d'alignement (aligner) et de complément "
+"d'édition (editor complement)."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:451
@@ -28368,22 +28276,17 @@ msgstr "<filename class=\"extension\">*.nc</filename>"
 
 #. type: Content of: <article><section><section><title><filename><indexterm><primary>
 #: English/Plugins.xml:2851
-#, fuzzy
-#| msgid "IgnoreCommentsC plugin file"
+#
 msgid "IgnoreAccents plugin file"
-msgstr "Fichier du plug-in IgnoreCommentsC"
+msgstr "Fichier du plug-in IgnoreAccents"
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:2850
-#, fuzzy
-#| msgid ""
-#| "<filename>IgnoreCommentsC<placeholder type=\"indexterm\" id=\"0\"/></"
-#| "filename>"
+#
 msgid ""
 "<filename>IgnoreAccents<placeholder type=\"indexterm\" id=\"0\"/></filename>"
 msgstr ""
-"<filename>IgnoreCommentsC<placeholder type=\"indexterm\" id=\"0\"/></"
-"filename>"
+"<filename>IgnoreAccents<placeholder type=\"indexterm\" id=\"0\"/></filename>"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2854
@@ -28392,6 +28295,9 @@ msgid ""
 "normalizes Unicode text to decomposed form, removes combining diacritical "
 "marks, and then normalizes the text to composed form."
 msgstr ""
+"Ce plug-in ignore les différences d'accents et de signes diacritiques. Il "
+"normalise le texte Unicode sous sa forme décomposée, supprime les signes "
+"diacritiques combinants, puis normalise le texte sous sa forme composée."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2858
@@ -28399,32 +28305,32 @@ msgid ""
 "This plugin can also generate an Aligner pipeline, which uses the same text "
 "transformation to improve line alignment."
 msgstr ""
+"Ce plug-in peut aussi générer un pipeline d'aligneur, qui utilise la même "
+"transformation de texte pour améliorer l'alignement des lignes."
 
 #. type: Content of: <article><section><section><title><filename><indexterm><primary>
 #: English/Plugins.xml:2876
-#, fuzzy
-#| msgid "IgnoreFieldsTab plugin file"
+#
 msgid "IgnoreAllWhitespace plugin file"
-msgstr "Fichier du plug-in IgnoreFieldsTab"
+msgstr "Fichier du plug-in IgnoreAllWhitespace"
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:2875
-#, fuzzy
-#| msgid ""
-#| "<filename>IgnoreFieldsTab<placeholder type=\"indexterm\" id=\"0\"/></"
-#| "filename>"
+#
 msgid ""
 "<filename>IgnoreAllWhitespace<placeholder type=\"indexterm\" id=\"0\"/></"
 "filename>"
 msgstr ""
-"<filename>IgnoreFieldsTab<placeholder type=\"indexterm\" id=\"0\"/></"
-"filename>"
+"<filename>IgnoreAllWhitespace<placeholder type=\"indexterm\" "
+"id=\"0\"/></filename>"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2879
 msgid ""
 "This plugin ignores all whitespace characters, including spaces and tabs."
 msgstr ""
+"Ce plug-in ignore tous les caractères d'espacement, y compris les espaces et "
+"les tabulations."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2882
@@ -28432,36 +28338,31 @@ msgid ""
 "This plugin can also generate an Aligner pipeline, which removes whitespace "
 "characters when matching lines."
 msgstr ""
+"Ce plug-in peut aussi générer un pipeline d'aligneur, qui supprime les "
+"caractères d'espacement lors de l'association des lignes."
 
 #. type: Content of: <article><section><section><title><filename><indexterm><primary>
 #: English/Plugins.xml:2900
-#, fuzzy
-#| msgid "IgnoreColumns plugin file"
+#
 msgid "IgnoreCase plugin file"
-msgstr "Fichier du plug-in IgnoreColumns"
+msgstr "Fichier du plug-in IgnoreCase"
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:2899
-#, fuzzy
-#| msgid ""
-#| "<filename>IgnoreColumns<placeholder type=\"indexterm\" id=\"0\"/></"
-#| "filename>"
+#
 msgid ""
 "<filename>IgnoreCase<placeholder type=\"indexterm\" id=\"0\"/></filename>"
 msgstr ""
-"<filename>IgnoreColumns<placeholder type=\"indexterm\" id=\"0\"/></filename>"
+"<filename>IgnoreCase<placeholder type=\"indexterm\" id=\"0\"/></filename>"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2903
-#, fuzzy
-#| msgid ""
-#| "<option>Enabled</option>: Differences between lowercase and uppercase "
-#| "letters are ignored."
+#
 msgid ""
 "This plugin ignores differences between uppercase and lowercase letters."
 msgstr ""
-"<option>Activé</option> : les différences entre les lettres minuscules et "
-"majuscules sont ignorées."
+"Ce plug-in ignore les différences entre les lettres majuscules et "
+"minuscules."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2906
@@ -28469,26 +28370,24 @@ msgid ""
 "This plugin can also generate an Aligner pipeline, which converts text to "
 "lowercase when matching lines."
 msgstr ""
+"Ce plug-in peut aussi générer un pipeline d'aligneur, qui convertit le texte "
+"en minuscules lors de l'association des lignes."
 
 #. type: Content of: <article><section><section><title><filename><indexterm><primary>
 #: English/Plugins.xml:2924
-#, fuzzy
-#| msgid "PreviewPlantUML plugin file"
+#
 msgid "PreventBlankLineMatch plugin file"
-msgstr "Fichier du plug-in PreviewPlantUML"
+msgstr "Fichier du plug-in PreventBlankLineMatch"
 
 #. type: Content of: <article><section><section><title>
 #: English/Plugins.xml:2923
-#, fuzzy
-#| msgid ""
-#| "<filename>PreviewPlantUML<placeholder type=\"indexterm\" id=\"0\"/></"
-#| "filename>"
+#
 msgid ""
 "<filename>PreventBlankLineMatch<placeholder type=\"indexterm\" id=\"0\"/></"
 "filename>"
 msgstr ""
-"<filename>PreviewPlantUML<placeholder type=\"indexterm\" id=\"0\"/></"
-"filename>"
+"<filename>PreventBlankLineMatch<placeholder type=\"indexterm\" "
+"id=\"0\"/></filename>"
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2927
@@ -28496,6 +28395,8 @@ msgid ""
 "This plugin prevents blank lines at different positions from being matched "
 "with each other during line alignment."
 msgstr ""
+"Ce plug-in empêche que des lignes vides situées à des positions différentes "
+"soient associées entre elles lors de l'alignement des lignes."
 
 #. type: Content of: <article><section><section><para>
 #: English/Plugins.xml:2930
@@ -28504,11 +28405,14 @@ msgid ""
 "line number, so that blank lines at different positions are treated as "
 "different lines."
 msgstr ""
+"Les lignes vides sont remplacées par des identifiants uniques basés sur le "
+"chemin du fichier et le numéro de ligne, afin que les lignes vides situées à "
+"des positions différentes soient traitées comme des lignes différentes."
 
 #. type: Content of: <article><section><section><para><segmentedlist><seglistitem><seg>
 #: English/Plugins.xml:2940
 msgid "Aligner"
-msgstr ""
+msgstr "Aligneur"
 
 #. type: Content of: <article><section><section><title><filename><indexterm><primary>
 #: English/Plugins.xml:2949
