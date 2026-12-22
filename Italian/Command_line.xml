@@ -116,42 +116,6 @@ dei percorsi non hanno caratteri di prefisso.</para>
     </varlistentry>
 
     <varlistentry>
-      <term><option>/loglevel <replaceable>level</replaceable></option></term>
-      <listitem>
-        <para>Sets the minimum severity written by the Logger. Valid values are
-<literal>error</literal>, <literal>warn</literal>, and
-<literal>info</literal>. The default is <literal>info</literal>.</para>
-        <para>Example: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log" /loglevel
-warn</option></para>
-      </listitem>
-    </varlistentry>
-
-    <varlistentry>
-      <term><option>/log <replaceable>logpath</replaceable></option></term>
-      <listitem>
-        <para>Writes Logger messages to the specified file. Existing content is preserved
-and new messages are appended.</para>
-        <para>Example: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log"</option></para>
-      </listitem>
-    </varlistentry>
-
-    <varlistentry>
-      <indexterm>
-        <primary>display filter</primary>
-        <secondary>applicandolo nella riga di comando</secondary>
-      </indexterm>
-
-      <term><option>/displayfilter <replaceable>filter-expression</replaceable></option></term>
-      <term><option>/fd <replaceable>filter-expression</replaceable></option></term>
-      <listitem>
-        <para>Applies a display filter expression and shows the display filter bar.  The
-filter target is inferred from the opened comparison window type: Text/Table
-compare applies a display line filter, and Folder compare applies a display
-file filter.</para>
-      </listitem>
-    </varlistentry>
-
-    <varlistentry>
       <indexterm>
         <primary>confronto ricorsivo di cartelle</primary>
       </indexterm>
@@ -208,6 +172,22 @@ essere una maschera di file come <filename><userinput>*.h
 *.cpp</userinput></filename>, o il nome di un filtro di file come
 <userinput>XML/HTML Devel</userinput>. Aggiungi virgolette attorno a una
 maschera di filtro o a un nome che contiene spazi.</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <indexterm>
+        <primary>display filter</primary>
+        <secondary>applicandolo nella riga di comando</secondary>
+      </indexterm>
+
+      <term><option>/displayfilter <replaceable>filter-expression</replaceable></option></term>
+      <term><option>/fd <replaceable>filter-expression</replaceable></option></term>
+      <listitem>
+        <para>Applies a display filter expression and shows the display filter bar.  The
+filter target is inferred from the opened comparison window type: Text/Table
+compare applies a display line filter, and Folder compare applies a display
+file filter.</para>
       </listitem>
     </varlistentry>
 
@@ -843,6 +823,26 @@ descritto in <xref linkend="ResolveConflictFiles" />. Tieni presente che non
       <listitem>
         <para>specifica un file INI usato per caricare e salvare le impostazioni al posto
 del registro.</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/loglevel <replaceable>level</replaceable></option></term>
+      <listitem>
+        <para>Sets the minimum severity written by the Logger. Valid values are
+<literal>error</literal>, <literal>warn</literal>, and
+<literal>info</literal>. The default is <literal>info</literal>.</para>
+        <para>Example: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log" /loglevel
+warn</option></para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/log <replaceable>logpath</replaceable></option></term>
+      <listitem>
+        <para>Writes Logger messages to the specified file. Existing content is preserved
+and new messages are appended.</para>
+        <para>Example: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log"</option></para>
       </listitem>
     </varlistentry>
 

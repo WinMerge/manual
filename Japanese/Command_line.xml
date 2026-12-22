@@ -111,40 +111,6 @@ rep="norepeat"><replaceable>conflictfile</replaceable></arg></cmdsynopsis>
     </varlistentry>
 
     <varlistentry>
-      <term><option>/loglevel <replaceable>level</replaceable></option></term>
-      <listitem>
-        <para>Logger が出力するログの最小重要度を指定します。指定できる値は
-<literal>error</literal>、<literal>warn</literal>、および <literal>info</literal>
-です。既定値は <literal>info</literal> です。</para>
-        <para>例: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log" /loglevel
-warn</option></para>
-      </listitem>
-    </varlistentry>
-
-    <varlistentry>
-      <term><option>/log <replaceable>logpath</replaceable></option></term>
-      <listitem>
-        <para>Logger のメッセージを指定したファイルに出力します。既存の内容は保持され、新しいメッセージは末尾に追加されます。</para>
-        <para>例: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log"</option></para>
-      </listitem>
-    </varlistentry>
-
-    <varlistentry>
-      <indexterm>
-        <primary>表示フィルター</primary>
-        <secondary>コマンドラインでの適用</secondary>
-      </indexterm>
-
-      <term><option>/displayfilter  <replaceable>フィルタ式</replaceable></option></term>
-      <term><option>/fd <replaceable>フィルタ式</replaceable></option></term>
-      <listitem>
-        <para>表示フィルタ式を適用し、表示フィルタ
-バーを表示します。フィルタの対象は、開かれた比較ウィンドウの種類から推測されます。テキスト/テーブル比較では表示行フィルタが適用され、フォルダ比較では表示ファイル
-フィルタが適用されます。</para>
-      </listitem>
-    </varlistentry>
-
-    <varlistentry>
       <indexterm>
         <primary>再帰フォルダー比較</primary>
       </indexterm>
@@ -189,6 +155,21 @@ warn</option></para>
         <para>比較を制限するために、指定したフィルターを適用します。フィルターは<filename><userinput>*.h
 *.cpp</userinput></filename>のようなファイルマスクか、<userinput>XML/HTML
 Devel</userinput>のようなファイルフィルターの名前です。スペースを含むフィルターマスクやフィルター名はダブルクォーテーションマークで括ってください。</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <indexterm>
+        <primary>表示フィルター</primary>
+        <secondary>コマンドラインでの適用</secondary>
+      </indexterm>
+
+      <term><option>/displayfilter  <replaceable>フィルタ式</replaceable></option></term>
+      <term><option>/fd <replaceable>フィルタ式</replaceable></option></term>
+      <listitem>
+        <para>表示フィルタ式を適用し、表示フィルタ
+バーを表示します。フィルタの対象は、開かれた比較ウィンドウの種類から推測されます。テキスト/テーブル比較では表示行フィルタが適用され、フォルダ比較では表示ファイル
+フィルタが適用されます。</para>
       </listitem>
     </varlistentry>
 
@@ -734,6 +715,25 @@ linkend="ResolveConflictFiles"
       <term><option>/inifile <replaceable>inifile</replaceable></option></term>
       <listitem>
         <para>レジストリの代わりに設定の読み込みと保存に使用するINIファイルを指定します。</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/loglevel <replaceable>level</replaceable></option></term>
+      <listitem>
+        <para>Logger が出力するログの最小重要度を指定します。指定できる値は
+<literal>error</literal>、<literal>warn</literal>、および <literal>info</literal>
+です。既定値は <literal>info</literal> です。</para>
+        <para>例: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log" /loglevel
+warn</option></para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/log <replaceable>logpath</replaceable></option></term>
+      <listitem>
+        <para>Logger のメッセージを指定したファイルに出力します。既存の内容は保持され、新しいメッセージは末尾に追加されます。</para>
+        <para>例: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log"</option></para>
       </listitem>
     </varlistentry>
 

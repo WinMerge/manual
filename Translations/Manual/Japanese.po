@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WinMerge\n"
 "Report-Msgid-Bugs-To: https://github.com/WinMerge/winmerge/issues\n"
-"POT-Creation-Date: 2026-12-23 08:01+0900\n"
+"POT-Creation-Date: 2026-12-23 08:17+0900\n"
 "PO-Revision-Date: 2026-10-04 20:06+0900\n"
 "Last-Translator: Takashi Sawanaka <sawanaka@d1.dion.ne.jp>\n"
 "Language-Team: Japanese <winmerge-translate@lists.sourceforge.net>\n"
@@ -613,7 +613,6 @@ msgstr ""
 
 #. type: Content of: <article><para><cmdsynopsis>
 #: English/Command_line.xml:25
-
 msgid ""
 "<command>WinMergeU</command> <arg choice=\"opt\" rep=\"norepeat\"><option>/"
 "r</option></arg> <arg choice=\"opt\" rep=\"norepeat\"><option>/r-</option></"
@@ -787,101 +786,20 @@ msgstr "<option>/?</option>"
 msgid "Opens WinMerge Help at this topic."
 msgstr "このトピックのWinMergeヘルプを開きます。"
 
-#. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:199
-msgid "<option>/loglevel <replaceable>level</replaceable></option>"
-msgstr "<option>/loglevel <replaceable>level</replaceable></option>"
-
-#. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:201
-msgid ""
-"Sets the minimum severity written by the Logger. Valid values are "
-"<literal>error</literal>, <literal>warn</literal>, and <literal>info</"
-"literal>. The default is <literal>info</literal>."
-msgstr ""
-"Logger が出力するログの最小重要度を指定します。指定できる値は "
-"<literal>error</literal>、<literal>warn</literal>、および <literal>info</"
-"literal> です。既定値は <literal>info</literal> です。"
-
-#. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:202
-msgid ""
-"Example: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\" /"
-"loglevel warn</option>"
-msgstr ""
-"例: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\" /loglevel "
-"warn</option>"
-
-#. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:207
-msgid "<option>/log <replaceable>logpath</replaceable></option>"
-msgstr "<option>/log <replaceable>logpath</replaceable></option>"
-
-#. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:209
-msgid ""
-"Writes Logger messages to the specified file. Existing content is preserved "
-"and new messages are appended."
-msgstr ""
-"Logger のメッセージを指定したファイルに出力します。既存の内容は保持され、新し"
-"いメッセージは末尾に追加されます。"
-
-#. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:210
-msgid ""
-"Example: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\"</"
-"option>"
-msgstr ""
-"例: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\"</option>"
-
-#. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:216
-msgid "display filter"
-msgstr "表示フィルター"
-
-#. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:217 English/Command_line.xml:276
-#: English/Command_line.xml:292 English/Command_line.xml:308
-msgid "applying in command line"
-msgstr "コマンドラインでの適用"
-
-#. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:220
-msgid ""
-"<option>/displayfilter <replaceable>filter-expression</replaceable></option>"
-msgstr "<option>/displayfilter  <replaceable>フィルタ式</replaceable></option>"
-
-#. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:221
-msgid "<option>/fd <replaceable>filter-expression</replaceable></option>"
-msgstr "<option>/fd <replaceable>フィルタ式</replaceable></option>"
-
-#. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:223
-msgid ""
-"Applies a display filter expression and shows the display filter bar.  The "
-"filter target is inferred from the opened comparison window type: Text/Table "
-"compare applies a display line filter, and Folder compare applies a display "
-"file filter."
-msgstr ""
-"表示フィルタ式を適用し、表示フィルタ バーを表示します。フィルタの対象は、開か"
-"れた比較ウィンドウの種類から推測されます。テキスト/テーブル比較では表示行フィ"
-"ルタが適用され、フォルダ比較では表示ファイル フィルタが適用されます。"
-
 #. type: Content of: <article><section><section><title><indexterm><seealso>
-#: English/Command_line.xml:232 English/Compare_dirs.xml:54
+#: English/Command_line.xml:200 English/Compare_dirs.xml:54
 #: English/Compare_dirs.xml:254 English/Open_paths.xml:288
 #: English/Open_paths.xml:294
 msgid "recursive folder compare"
 msgstr "再帰フォルダー比較"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:234
+#: English/Command_line.xml:202
 msgid "<option>/r</option>"
 msgstr "<option>/r</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:236
+#: English/Command_line.xml:204
 msgid ""
 "Compares all files in all subfolders (recursive compare). Unique folders "
 "(occurring only on one side) are listed in the compare result as separate "
@@ -898,17 +816,17 @@ msgstr ""
 "フォルダーの中までは比較しません。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:247
+#: English/Command_line.xml:215
 msgid "non-recursive folder compare"
 msgstr "非再帰フォルダー比較"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:249
+#: English/Command_line.xml:217
 msgid "<option>/r-</option>"
 msgstr "<option>/r-</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:251
+#: English/Command_line.xml:219
 msgid ""
 "Compares all files within the specified folders but excludes the files and "
 "subfolders within its subfolders.  This allows for a shorter comparison time."
@@ -918,24 +836,24 @@ msgstr ""
 "できます。"
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:259 English/Command_line.xml:343
-#: English/Command_line.xml:376 English/Command_line.xml:481
+#: English/Command_line.xml:227 English/Command_line.xml:327
+#: English/Command_line.xml:360 English/Command_line.xml:465
 #: English/Configuration.xml:277 English/Quick_start.xml:22
 msgid "WinMerge window"
 msgstr "WinMergeウィンドウ"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:260
+#: English/Command_line.xml:228
 msgid "closing"
 msgstr "閉じる"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:263
+#: English/Command_line.xml:231
 msgid "<option>/e</option>"
 msgstr "<option>/e</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:265
+#: English/Command_line.xml:233
 msgid ""
 "Enables you to close WinMerge with a single <keycap>Esc</keycap> key press. "
 "This is useful when you use WinMerge as an external compare application: you "
@@ -953,7 +871,7 @@ msgstr ""
 "しました)"
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:275 English/Configuration.xml:820
+#: English/Command_line.xml:243 English/Configuration.xml:820
 #: English/Configuration.xml:848 English/Configuration.xml:871
 #: English/Filters.xml:4 English/Filters.xml:96 English/Filters.xml:100
 #: English/Filters.xml:142 English/Filters.xml:1609 English/Filters.xml:1613
@@ -963,13 +881,19 @@ msgstr ""
 msgid "filters"
 msgstr "フィルター"
 
+#. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
+#: English/Command_line.xml:244 English/Command_line.xml:260
+#: English/Command_line.xml:276 English/Command_line.xml:292
+msgid "applying in command line"
+msgstr "コマンドラインでの適用"
+
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:279
+#: English/Command_line.xml:247
 msgid "<option>/f</option>"
 msgstr "<option>/f</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:281
+#: English/Command_line.xml:249
 msgid ""
 "Applies a specified filter to restrict the comparison. The filter can be a "
 "filemask like <filename><userinput>*.h *.cpp</userinput></filename>, or the "
@@ -983,17 +907,45 @@ msgstr ""
 "クで括ってください。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:291
+#: English/Command_line.xml:259
+msgid "display filter"
+msgstr "表示フィルター"
+
+#. type: Content of: <article><variablelist><varlistentry><term>
+#: English/Command_line.xml:263
+msgid ""
+"<option>/displayfilter <replaceable>filter-expression</replaceable></option>"
+msgstr "<option>/displayfilter  <replaceable>フィルタ式</replaceable></option>"
+
+#. type: Content of: <article><variablelist><varlistentry><term>
+#: English/Command_line.xml:264
+msgid "<option>/fd <replaceable>filter-expression</replaceable></option>"
+msgstr "<option>/fd <replaceable>フィルタ式</replaceable></option>"
+
+#. type: Content of: <article><variablelist><varlistentry><listitem><para>
+#: English/Command_line.xml:266
+msgid ""
+"Applies a display filter expression and shows the display filter bar.  The "
+"filter target is inferred from the opened comparison window type: Text/Table "
+"compare applies a display line filter, and Folder compare applies a display "
+"file filter."
+msgstr ""
+"表示フィルタ式を適用し、表示フィルタ バーを表示します。フィルタの対象は、開か"
+"れた比較ウィンドウの種類から推測されます。テキスト/テーブル比較では表示行フィ"
+"ルタが適用され、フォルダ比較では表示ファイル フィルタが適用されます。"
+
+#. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
+#: English/Command_line.xml:275
 msgid "compare method"
 msgstr "比較方法"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:295
+#: English/Command_line.xml:279
 msgid "<option>/m <replaceable>compare-method</replaceable></option>"
 msgstr "<option>/m <replaceable>compare-method</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:297
+#: English/Command_line.xml:281
 msgid ""
 "Sets the compare method to use for the comparison.  This can be one of the "
 "keywords <userinput>Full</userinput>, <userinput>Quick</userinput>, "
@@ -1008,17 +960,17 @@ msgstr ""
 "<userinput>Existence</userinput>"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:307
+#: English/Command_line.xml:291
 msgid "window type"
 msgstr "ウィンドウタイプ"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:311
+#: English/Command_line.xml:295
 msgid "<option>/t <replaceable>window-type</replaceable></option>"
 msgstr "<option>/t <replaceable>window-type</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:313
+#: English/Command_line.xml:297
 msgid ""
 "Specifies the type of window in which to display files.  This can be one of "
 "the keywords <userinput>Text</userinput>, <userinput>Table</userinput>, "
@@ -1031,12 +983,12 @@ msgstr ""
 "<userinput>Webpage</userinput>, <userinput>Folder</userinput>"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:321
+#: English/Command_line.xml:305
 msgid "<option>/x</option>"
 msgstr "<option>/x</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:323
+#: English/Command_line.xml:307
 msgid ""
 "Closes WinMerge (after displaying an information dialog) when you start a "
 "comparison of identical files. The parameter has no effect after the "
@@ -1052,12 +1004,12 @@ msgstr ""
 "分なステップを取り除きたい場合に便利です。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:334
+#: English/Command_line.xml:318
 msgid "<option>/xq</option>"
 msgstr "<option>/xq</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:336
+#: English/Command_line.xml:320
 msgid ""
 "Is similar to <option>/x</option> but does not show the message about "
 "identical files."
@@ -1066,17 +1018,17 @@ msgstr ""
 "ジボックスを表示しません。"
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Command_line.xml:344 English/Configuration.xml:279
+#: English/Command_line.xml:328 English/Configuration.xml:279
 msgid "limiting instances"
 msgstr "インスタンス制限"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:347
+#: English/Command_line.xml:331
 msgid "<option>/s</option>"
 msgstr "<option>/s</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:349
+#: English/Command_line.xml:333
 msgid ""
 "Limits WinMerge windows to a single instance.  For example, if WinMerge is "
 "already running, a new compare opens in the same instance. Without this "
@@ -1090,12 +1042,12 @@ msgstr ""
 "こともあります。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:358
+#: English/Command_line.xml:342
 msgid "<option>/sw</option>"
 msgstr "<option>/sw</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:360
+#: English/Command_line.xml:344
 msgid ""
 "Limit the WinMerge window to one instance as well as the option /s.  "
 "However, it waits for the instance displaying the window to terminate."
@@ -1104,12 +1056,12 @@ msgstr ""
 "ドウを表示しているインスタンスが終了するまで待機します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:367
+#: English/Command_line.xml:351
 msgid "<option>/s-</option>"
 msgstr "<option>/s-</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:369
+#: English/Command_line.xml:353
 msgid ""
 "Ensure that another instance is always executed, ignoring the value of the "
 "\"Allow only one instance to run\" option."
@@ -1118,17 +1070,17 @@ msgstr ""
 "起動されるようにします。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:377
+#: English/Command_line.xml:361
 msgid "instance groups"
 msgstr "インスタンスグループ"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:380
+#: English/Command_line.xml:364
 msgid "<option>/g</option> <replaceable>group-name</replaceable>"
 msgstr "<option>/g</option> <replaceable>group-name</replaceable>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:383
+#: English/Command_line.xml:367
 msgid ""
 "Specifies a group name for the WinMerge instance. When used with the "
 "<option>/s</option> option, instances with the same group name share the "
@@ -1140,18 +1092,18 @@ msgstr ""
 "す。"
 
 #. type: Content of: <article><section><qandaset><qandaentry><question><para><indexterm><primary>
-#: English/Command_line.xml:391 English/Configuration.xml:430
+#: English/Command_line.xml:375 English/Configuration.xml:430
 #: English/Faq.xml:114
 msgid "MRU list"
 msgstr "MRU リスト"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:394
+#: English/Command_line.xml:378
 msgid "<option>/ul</option>"
 msgstr "<option>/ul</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:396
+#: English/Command_line.xml:380
 msgid ""
 "Prevents WinMerge from adding the left path to the Most Recently Used (MRU) "
 "list. External applications should not add paths to the MRU list in the "
@@ -1162,12 +1114,12 @@ msgstr ""
 "べきではありません。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:403
+#: English/Command_line.xml:387
 msgid "<option>/um</option>"
 msgstr "<option>/um</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:405
+#: English/Command_line.xml:389
 msgid ""
 "Prevents WinMerge from adding the middle path to the Most Recently Used "
 "(MRU) list. External applications should not add paths to the MRU list in "
@@ -1178,12 +1130,12 @@ msgstr ""
 "するべきではありません。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:412
+#: English/Command_line.xml:396
 msgid "<option>/ur</option>"
 msgstr "<option>/ur</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:414
+#: English/Command_line.xml:398
 msgid ""
 "Prevents WinMerge from adding the right path to the Most Recently Used (MRU) "
 "list. External applications should not add paths to the MRU list in the "
@@ -1194,12 +1146,12 @@ msgstr ""
 "べきではありません。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:421
+#: English/Command_line.xml:405
 msgid "<option>/u</option>"
 msgstr "<option>/u</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:423
+#: English/Command_line.xml:407
 msgid ""
 "Prevents WinMerge from adding either path (left or right) to the Most "
 "Recently Used (MRU) list. External applications should not add paths to the "
@@ -1210,18 +1162,18 @@ msgstr ""
 "フォルダーの選択ダイアログのMRUリストにパスを追加するべきではありません。"
 
 #. type: Content of: <article><section><section><title><indexterm><see>
-#: English/Command_line.xml:432 English/Compare_dirs.xml:741
+#: English/Command_line.xml:416 English/Compare_dirs.xml:741
 #: English/Compare_dirs.xml:745
 msgid "protecting files"
 msgstr "ファイルの保護"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:435
+#: English/Command_line.xml:419
 msgid "<option>/wl</option>"
 msgstr "<option>/wl</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:437
+#: English/Command_line.xml:421
 msgid ""
 "Opens the left side as read-only. Use this when you don't want to change "
 "left side items in the compare."
@@ -1230,12 +1182,12 @@ msgstr ""
 "ください。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:443
+#: English/Command_line.xml:427
 msgid "<option>/wm</option>"
 msgstr "<option>/wm</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:445
+#: English/Command_line.xml:429
 msgid ""
 "Opens the middle side as read-only. Use this when you don't want to change "
 "right side items in the compare."
@@ -1244,12 +1196,12 @@ msgstr ""
 "ください。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:451
+#: English/Command_line.xml:435
 msgid "<option>/wr</option>"
 msgstr "<option>/wr</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:453
+#: English/Command_line.xml:437
 msgid ""
 "Opens the right side as read-only. Use this when you don't want to change "
 "right side items in the compare."
@@ -1258,47 +1210,47 @@ msgstr ""
 "ください。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:459
+#: English/Command_line.xml:443
 msgid "<option>/new</option>"
 msgstr "<option>/new</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:461
+#: English/Command_line.xml:445
 msgid "Opens a new blank window."
 msgstr "新規ブランクウィンドウを開きます。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:466
+#: English/Command_line.xml:450
 msgid "<option>/self-compare</option>"
 msgstr "<option>/self-compare</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:468
+#: English/Command_line.xml:452
 msgid "Compares the specified file with a copy of the file."
 msgstr "指定された１つのファイルとそのファイルのコピーを比較します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:473
+#: English/Command_line.xml:457
 msgid "<option>/clipboard-compare</option>"
 msgstr "<option>/clipboard-compare</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:475
+#: English/Command_line.xml:459
 msgid "Compares the two most recent contents of the clipboard history."
 msgstr "クリップボード履歴の直近2つの内容を比較します。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:482
+#: English/Command_line.xml:466
 msgid "opening minimized or maximized"
 msgstr "最小化または最大化で開く"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:485
+#: English/Command_line.xml:469
 msgid "<option>/minimize</option>"
 msgstr "<option>/minimize</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:487
+#: English/Command_line.xml:471
 msgid ""
 "Starts WinMerge as a minimized window.  This option can be useful during "
 "lengthy compares."
@@ -1307,72 +1259,72 @@ msgstr ""
 "に便利です。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:493
+#: English/Command_line.xml:477
 msgid "<option>/maximize</option>"
 msgstr "<option>/maximize</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:495
+#: English/Command_line.xml:479
 msgid "Starts WinMerge as a maximized window."
 msgstr "最大化状態でWinMergeを開始します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:501
+#: English/Command_line.xml:485
 msgid "<option>/fl</option>"
 msgstr "<option>/fl</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:503
+#: English/Command_line.xml:487
 msgid "Sets focus to the left side at startup."
 msgstr "起動時、左側にフォーカスを当てます。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:508
+#: English/Command_line.xml:492
 msgid "<option>/fm</option>"
 msgstr "<option>/fm</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:510
+#: English/Command_line.xml:494
 msgid "Sets focus to the middle side at startup."
 msgstr "起動時、中央にフォーカスを当てます。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:515
+#: English/Command_line.xml:499
 msgid "<option>/fr</option>"
 msgstr "<option>/fr</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:517
+#: English/Command_line.xml:501
 msgid "Sets focus to the right side at startup."
 msgstr "起動時、右側にフォーカスを当てます。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:522
+#: English/Command_line.xml:506
 msgid "<option>/l <replaceable>linenumber</replaceable></option>"
 msgstr "<option>/l <replaceable>linenumber</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:524
+#: English/Command_line.xml:508
 msgid "Specifies a line number to jump to after loading the files."
 msgstr "ファイルを読み込んだ後にジャンプする行番号を指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:529
+#: English/Command_line.xml:513
 msgid "<option>/c <replaceable>charpos</replaceable></option>"
 msgstr "<option>/c <replaceable>charpos</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:531
+#: English/Command_line.xml:515
 msgid "Specifies a character position to jump to after loading the files."
 msgstr "ファイルを読み込んだ後にジャンプする文字位置を指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:536
+#: English/Command_line.xml:520
 msgid "<option>/table-delimiter <replaceable>delimiter</replaceable></option>"
 msgstr "<option>/table-delimiter <replaceable>delimiter</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:538
+#: English/Command_line.xml:522
 msgid ""
 "Specifies a delimiter character for table editing. To specify a tab "
 "character, specify \"tab\", \"\\t\", or \"\\x09\"."
@@ -1381,12 +1333,12 @@ msgstr ""
 "「\\t」、「\\x09」を指定してください。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:543
+#: English/Command_line.xml:527
 msgid "<option>/dl</option>"
 msgstr "<option>/dl</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:545
+#: English/Command_line.xml:529
 msgid ""
 "Specifies a description in the left side title bar, overriding the default "
 "folder or filename text. For example: <userinput>/dl \"Version 1.0</"
@@ -1399,47 +1351,47 @@ msgstr ""
 "ションマークで括ってください。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:554
+#: English/Command_line.xml:538
 msgid "<option>/dm</option>"
 msgstr "<option>/dm</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:556
+#: English/Command_line.xml:540
 msgid ""
 "Specifies a description in the middle side title bar, just like <option>/dl</"
 "option>."
 msgstr "<option>/dl</option>と同様に中央タイトルバーの説明を指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:562
+#: English/Command_line.xml:546
 msgid "<option>/dr</option>"
 msgstr "<option>/dr</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:564
+#: English/Command_line.xml:548
 msgid ""
 "Specifies a description in the right side title bar, just like <option>/dl</"
 "option>."
 msgstr "<option>/dl</option>と同様に右側タイトルバーの説明を指定します。"
 
 #. type: Content of: <article><section><section><indexterm><primary>
-#: English/Command_line.xml:571 English/Command_line.xml:585
-#: English/Command_line.xml:599 English/Compare_files.xml:817
+#: English/Command_line.xml:555 English/Command_line.xml:569
+#: English/Command_line.xml:583 English/Compare_files.xml:817
 msgid "3-way merge"
 msgstr "3方向マージ"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:572
+#: English/Command_line.xml:556
 msgid "auto-merge with /al option"
 msgstr "/al オプションによる自動マージ"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:574
+#: English/Command_line.xml:558
 msgid "<option>/al</option>"
 msgstr "<option>/al</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:577
+#: English/Command_line.xml:561
 msgid ""
 "Auto-merges at startup with pane arrangement: left (merge target)  - middle "
 "(theirs) - right (base)."
@@ -1448,17 +1400,17 @@ msgstr ""
 "動マージします。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:586
+#: English/Command_line.xml:570
 msgid "auto-merge with /am option"
 msgstr "/am オプションによる自動マージ"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:588
+#: English/Command_line.xml:572
 msgid "<option>/am</option>"
 msgstr "<option>/am</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:591
+#: English/Command_line.xml:575
 msgid ""
 "Auto-merges at startup with pane arrangement: left (theirs)  - middle (merge "
 "target) - right (mine)."
@@ -1467,17 +1419,17 @@ msgstr ""
 "動マージします。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:600
+#: English/Command_line.xml:584
 msgid "auto-merge with /ar option"
 msgstr "/ar オプションによる自動マージ"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:602
+#: English/Command_line.xml:586
 msgid "<option>/ar</option>"
 msgstr "<option>/ar</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:605
+#: English/Command_line.xml:589
 msgid ""
 "Auto-merges at startup with pane arrangement: left (base)  - middle (theirs) "
 "- right (merge target)."
@@ -1486,12 +1438,12 @@ msgstr ""
 "動マージします。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:612
+#: English/Command_line.xml:596
 msgid "<option>/noninteractive</option>"
 msgstr "<option>/noninteractive</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:615
+#: English/Command_line.xml:599
 msgid ""
 "Runs WinMerge without displaying message boxes during comparison or report "
 "generation.  The process terminates automatically when the operation is "
@@ -1502,12 +1454,12 @@ msgstr ""
 "しています。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:623
+#: English/Command_line.xml:607
 msgid "<option>/noprefs</option>"
 msgstr "<option>/noprefs</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:626
+#: English/Command_line.xml:610
 msgid ""
 "Runs WinMerge without loading or saving settings from the registry.  All "
 "comparisons use default preferences only."
@@ -1516,12 +1468,12 @@ msgstr ""
 "ての比較はデフォルトの設定のみを使用します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:633
+#: English/Command_line.xml:617
 msgid "<option>/enableexitcode</option>"
 msgstr "<option>/enableexitcode</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:635
+#: English/Command_line.xml:619
 msgid ""
 "Sets the comparison result to the process exit code. 0: identical, 1: "
 "different, 2: error"
@@ -1529,24 +1481,24 @@ msgstr ""
 "比較結果をプロセス終了コードに設定します。0: 同一, 1: 差異あり, 2: エラー"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:640
+#: English/Command_line.xml:624
 msgid "<option>/ignorews</option>"
 msgstr "<option>/ignorews</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:642
+#: English/Command_line.xml:626
 msgid ""
 "Controls the \"Whitespaces\" option (whitespace comparison settings) "
 "persistently:"
 msgstr "「空白」オプションを永続的に制御します:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:644
+#: English/Command_line.xml:628
 msgid "<option>/ignorews:0</option> - do not ignore whitespace differences."
 msgstr "<option>/ignorews:0</option> - 空白の違いを無視しません。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:645
+#: English/Command_line.xml:629
 msgid ""
 "<option>/ignorews</option> or <option>/ignorews:1</option> - ignore "
 "differences in the amount of whitespace."
@@ -1555,27 +1507,27 @@ msgstr ""
 "いを無視します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:646
+#: English/Command_line.xml:630
 msgid "<option>/ignorews:2</option> - ignore all whitespace characters."
 msgstr "<option>/ignorews:2</option> - すべての空白文字を無視します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:652
+#: English/Command_line.xml:636
 msgid "<option>/ignoreblanklines</option>"
 msgstr "<option>/ignoreblanklines</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:654
+#: English/Command_line.xml:638
 msgid "Controls the \"Ignore blank lines\" option persistently:"
 msgstr "「空行を無視する」オプションを永続的に制御します:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:656
+#: English/Command_line.xml:640
 msgid "<option>/ignoreblanklines:0</option> - disables ignoring blank lines."
 msgstr "<option>/ignoreblanklines:0</option> - 空行を無視しないようにします。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:657
+#: English/Command_line.xml:641
 msgid ""
 "<option>/ignoreblanklines</option> or <option>/ignoreblanklines:1</option> - "
 "enables ignoring blank lines."
@@ -1584,22 +1536,22 @@ msgstr ""
 "option> - 空行を無視するようにします。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:663
+#: English/Command_line.xml:647
 msgid "<option>/ignorecase</option>"
 msgstr "<option>/ignorecase</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:665
+#: English/Command_line.xml:649
 msgid "Controls the \"Ignore case\" option persistently:"
 msgstr "「大文字小文字を区別しない」オプションを永続的に制御します:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:667
+#: English/Command_line.xml:651
 msgid "<option>/ignorecase:0</option> - disables ignoring case differences."
 msgstr "<option>/ignorecase:0</option> - 大文字小文字の違いを無視しません。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:668
+#: English/Command_line.xml:652
 msgid ""
 "<option>/ignorecase</option> or <option>/ignorecase:1</option> - enables "
 "ignoring case differences."
@@ -1608,22 +1560,22 @@ msgstr ""
 "文字の違いを無視します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:674
+#: English/Command_line.xml:658
 msgid "<option>/ignoreeol</option>"
 msgstr "<option>/ignoreeol</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:676
+#: English/Command_line.xml:660
 msgid "Controls the \"Ignore EOL differences\" option persistently:"
 msgstr "「改行文字の違いを無視する」オプションを永続的に制御します:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:678
+#: English/Command_line.xml:662
 msgid "<option>/ignoreeol:0</option> - disables ignoring EOL differences."
 msgstr "<option>/ignoreeol:0</option> - 改行コードの違いを無視しません。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:679
+#: English/Command_line.xml:663
 msgid ""
 "<option>/ignoreeol</option> or <option>/ignoreeol:1</option> - enables "
 "ignoring EOL differences."
@@ -1632,24 +1584,24 @@ msgstr ""
 "の違いを無視します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:685
+#: English/Command_line.xml:669
 msgid "<option>/ignorecodepage</option>"
 msgstr "<option>/ignorecodepage</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:687
+#: English/Command_line.xml:671
 msgid "Controls the \"Ignore codepage differences\" option persistently:"
 msgstr "「コードページの違いを無視する」オプションを永続的に制御します:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:689
+#: English/Command_line.xml:673
 msgid ""
 "<option>/ignorecodepage:0</option> - disables ignoring codepage differences."
 msgstr ""
 "<option>/ignorecodepage:0</option> - コードページの違いを無視しません。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:690
+#: English/Command_line.xml:674
 msgid ""
 "<option>/ignorecodepage</option> or <option>/ignorecodepage:1</option> - "
 "enables ignoring codepage differences."
@@ -1658,22 +1610,22 @@ msgstr ""
 "コードページの違いを無視します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:696
+#: English/Command_line.xml:680
 msgid "<option>/ignorecomments</option>"
 msgstr "<option>/ignorecomments</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:698
+#: English/Command_line.xml:682
 msgid "Controls the \"Ignore comment differences\" option persistently:"
 msgstr "「コメントの違いを無視する」オプションを永続的に制御します:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:700
+#: English/Command_line.xml:684
 msgid "<option>/ignorecomments:0</option> - disables ignoring comments."
 msgstr "<option>/ignorecomments:0</option> - コメントの違いを無視しません。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:701
+#: English/Command_line.xml:685
 msgid ""
 "<option>/ignorecomments</option> or <option>/ignorecomments:1</option> - "
 "enables ignoring comments."
@@ -1682,13 +1634,13 @@ msgstr ""
 "コメントの違いを無視します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:707
+#: English/Command_line.xml:691
 msgid "<option>/unpacker <replaceable>plugin pipeline</replaceable></option>"
 msgstr ""
 "<option>/unpacker <replaceable>プラグインパイプライン</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:710
+#: English/Command_line.xml:694
 msgid ""
 "Specifies the plugin pipeline for the Unpacker plugin.  Example: <option>/"
 "unpacker \"SortAscending|SelectLines 1-10\"</option>"
@@ -1697,13 +1649,13 @@ msgstr ""
 "unpacker \"SortAscending|SelectLines 1-10\"</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:717
+#: English/Command_line.xml:701
 msgid "<option>/prediffer <replaceable>plugin pipeline</replaceable></option>"
 msgstr ""
 "<option>/prediffer <replaceable>プラグインパイプライン</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:720
+#: English/Command_line.xml:704
 msgid ""
 "Specifies the plugin pipeline for the Prediffer plugin.  Example: <option>/"
 "prediffer \"IgnoreColumns 1-10\"</option>"
@@ -1712,12 +1664,12 @@ msgstr ""
 "prediffer \"IgnoreColumns 1-10\"</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:727
+#: English/Command_line.xml:711
 msgid "<option>/cp <replaceable>codepage</replaceable></option>"
 msgstr "<option>/cp <replaceable>コードページ</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:730
+#: English/Command_line.xml:714
 msgid ""
 "Specifies the codepage to use for file comparison.  Example: <option>/cp "
 "65001</option>"
@@ -1726,45 +1678,45 @@ msgstr ""
 "option>"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:737
+#: English/Command_line.xml:721
 msgid "<option>/fileext <replaceable>file-extension</replaceable></option>"
 msgstr "<option>/fileext <replaceable>ファイル拡張子</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:739
+#: English/Command_line.xml:723
 msgid "Specifies a file extension for determining syntax hightliting."
 msgstr ""
 "シンタックスハイライトの種類を決定するため、ファイル拡張子を指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:744
+#: English/Command_line.xml:728
 msgid "<option>/cfg <replaceable>name=value</replaceable></option>"
 msgstr "<option>/cfg <replaceable>名前=値</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:747
+#: English/Command_line.xml:731
 msgid "Sets a configuration value in the WinMerge registry or INI file."
 msgstr "WinMerge のレジストリまたは INI ファイルに設定値を設定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:750
+#: English/Command_line.xml:734
 msgid "Example: <option>/cfg Settings/DiffAlgorithm=3</option>"
 msgstr "例: <option>/cfg Settings/DiffAlgorithm=3</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:753
+#: English/Command_line.xml:737
 msgid ""
 "If the section name is unambiguous and does not conflict with other setting "
 "names, it can be omitted:"
 msgstr "セクション名が曖昧でなく、他の設定名と衝突しない場合、省略できます:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:756
+#: English/Command_line.xml:740
 msgid "<option>/cfg DiffAlgo=3</option>"
 msgstr "<option>/cfg DiffAlgo=3</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:759
+#: English/Command_line.xml:743
 msgid ""
 "Note: This entry does not explain which configuration names are available.  "
 "For a list of settings, refer to "
@@ -1776,37 +1728,37 @@ msgstr ""
 "filename> を参照してください。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:766
+#: English/Command_line.xml:750
 msgid "<option><replaceable>leftpath</replaceable></option>"
 msgstr "<option><replaceable>leftpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:768
+#: English/Command_line.xml:752
 msgid "Specifies the folder, file or project file to open on the left side."
 msgstr "左側で開くフォルダーやファイルを指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:773
+#: English/Command_line.xml:757
 msgid "<option><replaceable>middlepath</replaceable></option>"
 msgstr "<option><replaceable>middlepath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:775
+#: English/Command_line.xml:759
 msgid "Specifies the folder, file or project file to open on the middle side."
 msgstr "中央で開くフォルダーやファイルを指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:780
+#: English/Command_line.xml:764
 msgid "<option><replaceable>rightpath</replaceable></option>"
 msgstr "<option><replaceable>rightpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:782
+#: English/Command_line.xml:766
 msgid "Specifies the folder, file or project file to open on the right side."
 msgstr "右側で開くフォルダーやファイルを指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:784
+#: English/Command_line.xml:768
 msgid ""
 "WinMerge cannot compare files to folders, so the path parameters "
 "(<option><replaceable>leftpath</replaceable></option>, "
@@ -1826,7 +1778,7 @@ msgstr ""
 "選択できます。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:793
+#: English/Command_line.xml:777
 msgid ""
 "In file comparisons, you can specify a folder name in one of the path "
 "parameters, as long as the folder contains a file with the same name as the "
@@ -1836,12 +1788,12 @@ msgstr ""
 "だし、フォルダーは他方のファイル名と同じファイルを含んでいる必要があります。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:797
+#: English/Command_line.xml:781
 msgid "For example, consider this command:"
 msgstr "例えば、以下のコマンドを考えます:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:799
+#: English/Command_line.xml:783
 msgid ""
 "<userinput>WinMergeU <filename>C:\\Folder\\File.txt</filename> <filename "
 "class=\"directory\">C:\\Folder2</filename> </userinput>"
@@ -1850,7 +1802,7 @@ msgstr ""
 "class=\"directory\">C:\\Folder2</filename> </userinput>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><tip><para>
-#: English/Command_line.xml:802
+#: English/Command_line.xml:786
 msgid ""
 "If <filename class=\"directory\">C:\\Folder2</filename> contains a file "
 "named <filename>File.txt</filename>: WinMerge implicitly resolves the second "
@@ -1866,23 +1818,23 @@ msgstr ""
 "ば、コマンドは不正とみなされます。"
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:815 English/Compare_files.xml:1716
+#: English/Command_line.xml:799 English/Compare_files.xml:1716
 #: English/Intro_diffs.xml:253 English/Intro_diffs.xml:407
 msgid "merging differences"
 msgstr "差異をマージする"
 
 #. type: Content of: <article><section><section><title><indexterm><secondary>
-#: English/Command_line.xml:816 English/Intro_diffs.xml:409
+#: English/Command_line.xml:800 English/Intro_diffs.xml:409
 msgid "result file"
 msgstr "結果ファイル"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:819
+#: English/Command_line.xml:803
 msgid "<option>/o <replaceable>outputpath</replaceable></option>"
 msgstr "<option>/o <replaceable>outputpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:821
+#: English/Command_line.xml:805
 msgid ""
 "Specifies an optional output file path where you want merged result files to "
 "be saved."
@@ -1890,7 +1842,7 @@ msgstr ""
 "マージした結果のファイルを保存するオプションの出力ファイルパスを指定します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:824
+#: English/Command_line.xml:808
 msgid ""
 "The output path is rarely needed when you start WinMerge from the command "
 "line. It is meant to be used with version control tools, where you might "
@@ -1906,7 +1858,7 @@ msgstr ""
 "ファイルは前の状態のままになります。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:832
+#: English/Command_line.xml:816
 msgid ""
 "In a three-way text comparison, specifying an output path also opens the "
 "Merge Result pane at the bottom of the File Compare window, where the merge "
@@ -1920,7 +1872,7 @@ msgstr ""
 "結果ペイン」を参照してください。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:838
+#: English/Command_line.xml:822
 msgid ""
 "Version control systems typically refer to the source and result files using "
 "terms like <glossterm>theirs</glossterm>, <glossterm>mine</glossterm>, and "
@@ -1935,12 +1887,12 @@ msgstr ""
 "ステムと連携するならば、この順番でファイルを並べるべきです。"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:848
+#: English/Command_line.xml:832
 msgid "<option>/or <replaceable>outputpath</replaceable></option>"
 msgstr "<option>/or <replaceable>outputpath</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:851
+#: English/Command_line.xml:835
 msgid ""
 "Outputs a comparison report for files or folders.  Example: "
 "<option>WinMergeU path1 path2 /or c:\\tmp\\report.html</option>"
@@ -1949,24 +1901,24 @@ msgstr ""
 "path1 path2 /or c:\\tmp\\report.html</option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:854
+#: English/Command_line.xml:838
 msgid "It is often useful to combine this option with:"
 msgstr "このオプションは以下と組み合わせて使用すると便利です:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:856
+#: English/Command_line.xml:840
 msgid ""
 "<option>/noninteractive</option> - exits WinMerge after producing the report."
 msgstr ""
 "<option>/noninteractive</option> - レポート出力後に WinMerge を終了します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:857
+#: English/Command_line.xml:841
 msgid "<option>/minimize</option> - starts WinMerge in minimized state."
 msgstr "<option>/minimize</option> - WinMerge を最小化状態で開始します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:858
+#: English/Command_line.xml:842
 msgid ""
 "<option>/noprefs</option> - ignores the current preferences and uses default "
 "settings.  Any changes made with <option>/cfg</option> will then be "
@@ -1976,7 +1928,7 @@ msgstr ""
 "す。<option>/cfg</option> による変更は一時的なものとなり保存されません。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:862
+#: English/Command_line.xml:846
 msgid ""
 "The following <option>/cfg</option> settings can also be useful (parameter "
 "names may change in the future):"
@@ -1985,12 +1937,12 @@ msgstr ""
 "る可能性があります）:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:864
+#: English/Command_line.xml:848
 msgid "For file comparisons:"
 msgstr "ファイル比較の場合:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:866
+#: English/Command_line.xml:850
 msgid ""
 "<option>/cfg Settings/DiffContextV2=0</option> - hides matching lines in the "
 "report (equivalent to View -> Diff Context -> 0 Lines)."
@@ -1999,7 +1951,7 @@ msgstr ""
 "表示にします (「表示 → Diff コンテキスト → 0 行」と同等)。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:867
+#: English/Command_line.xml:851
 msgid ""
 "<option>/cfg Settings/ViewLineNumbers=1</option> - outputs line numbers (set "
 "to 0 to disable)."
@@ -2008,12 +1960,12 @@ msgstr ""
 "ると非表示）。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:869
+#: English/Command_line.xml:853
 msgid "For folder comparisons:"
 msgstr "フォルダー比較の場合:"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:871
+#: English/Command_line.xml:855
 msgid ""
 "<option>/cfg Settings/DirViewExpandSubdirs=1</option> - automatically expand "
 "all subfolders."
@@ -2022,14 +1974,14 @@ msgstr ""
 "に展開します。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:872
+#: English/Command_line.xml:856
 msgid ""
 "<option>/cfg ReportFiles/ReportType=2</option> - report style: Simple HTML."
 msgstr ""
 "<option>/cfg ReportFiles/ReportType=2</option> - レポート形式: Simple HTML。"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><itemizedlist><listitem><para>
-#: English/Command_line.xml:873
+#: English/Command_line.xml:857
 msgid ""
 "<option>/cfg ReportFiles/IncludeFileCmpReport=1</option> - include file "
 "comparison reports."
@@ -2038,22 +1990,22 @@ msgstr ""
 "トを含めます。"
 
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Command_line.xml:880 English/Compare_files.xml:2040
+#: English/Command_line.xml:864 English/Compare_files.xml:2040
 msgid "conflict files"
 msgstr "コンフリクトファイル"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><secondary>
-#: English/Command_line.xml:881 English/Command_line.xml:897
+#: English/Command_line.xml:865 English/Command_line.xml:881
 msgid "specifying on command line"
 msgstr "コマンドラインでの指定"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:884
+#: English/Command_line.xml:868
 msgid "<option><replaceable>conflictfile</replaceable></option>"
 msgstr "<option><replaceable>conflictfile</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:886
+#: English/Command_line.xml:870
 msgid ""
 "Specifies a conflict file, typically generated by a Version control system. "
 "The conflict file opens in the File Compare window, where you can merge and "
@@ -2067,21 +2019,68 @@ msgstr ""
 "は使用できないことに注意してください。"
 
 #. type: Content of: <article><variablelist><varlistentry><indexterm><primary>
-#: English/Command_line.xml:896
+#: English/Command_line.xml:880
 msgid "ini file"
 msgstr "ini ファイル"
 
 #. type: Content of: <article><variablelist><varlistentry><term>
-#: English/Command_line.xml:900
+#: English/Command_line.xml:884
 msgid "<option>/inifile <replaceable>inifile</replaceable></option>"
 msgstr "<option>/inifile <replaceable>inifile</replaceable></option>"
 
 #. type: Content of: <article><variablelist><varlistentry><listitem><para>
-#: English/Command_line.xml:902
+#: English/Command_line.xml:886
 msgid ""
 "specifies an INI file used to load and save settings instead of the registry."
 msgstr ""
 "レジストリの代わりに設定の読み込みと保存に使用するINIファイルを指定します。"
+
+#. type: Content of: <article><variablelist><varlistentry><term>
+#: English/Command_line.xml:891
+msgid "<option>/loglevel <replaceable>level</replaceable></option>"
+msgstr "<option>/loglevel <replaceable>level</replaceable></option>"
+
+#. type: Content of: <article><variablelist><varlistentry><listitem><para>
+#: English/Command_line.xml:893
+msgid ""
+"Sets the minimum severity written by the Logger. Valid values are "
+"<literal>error</literal>, <literal>warn</literal>, and <literal>info</"
+"literal>. The default is <literal>info</literal>."
+msgstr ""
+"Logger が出力するログの最小重要度を指定します。指定できる値は "
+"<literal>error</literal>、<literal>warn</literal>、および <literal>info</"
+"literal> です。既定値は <literal>info</literal> です。"
+
+#. type: Content of: <article><variablelist><varlistentry><listitem><para>
+#: English/Command_line.xml:894
+msgid ""
+"Example: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\" /"
+"loglevel warn</option>"
+msgstr ""
+"例: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\" /loglevel "
+"warn</option>"
+
+#. type: Content of: <article><variablelist><varlistentry><term>
+#: English/Command_line.xml:899
+msgid "<option>/log <replaceable>logpath</replaceable></option>"
+msgstr "<option>/log <replaceable>logpath</replaceable></option>"
+
+#. type: Content of: <article><variablelist><varlistentry><listitem><para>
+#: English/Command_line.xml:901
+msgid ""
+"Writes Logger messages to the specified file. Existing content is preserved "
+"and new messages are appended."
+msgstr ""
+"Logger のメッセージを指定したファイルに出力します。既存の内容は保持され、新し"
+"いメッセージは末尾に追加されます。"
+
+#. type: Content of: <article><variablelist><varlistentry><listitem><para>
+#: English/Command_line.xml:902
+msgid ""
+"Example: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\"</"
+"option>"
+msgstr ""
+"例: <option>WinMergeU path1 path2 /log \"C:\\tmp\\winmerge.log\"</option>"
 
 #. type: Content of: <article><title>
 #: English/Compare_bin.xml:5
