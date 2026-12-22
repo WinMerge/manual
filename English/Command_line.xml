@@ -165,6 +165,14 @@
       rep="norepeat"><option>/or</option>
       <replaceable>reportpath</replaceable></arg>
 
+      <arg choice="opt"
+      rep="norepeat"><option>/log</option>
+      <replaceable>logpath</replaceable></arg>
+
+      <arg choice="opt"
+      rep="norepeat"><option>/loglevel</option>
+      <replaceable>level</replaceable></arg>
+
     </cmdsynopsis></para>
 
   <cmdsynopsis sepchar=" ">
@@ -184,6 +192,22 @@
       <term><option>/?</option></term>
       <listitem>
         <para>Opens WinMerge Help at this topic.</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/loglevel <replaceable>level</replaceable></option></term>
+      <listitem>
+        <para>Sets the minimum severity written by the Logger. Valid values are <literal>error</literal>, <literal>warn</literal>, and <literal>info</literal>. The default is <literal>info</literal>.</para>
+        <para>Example: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log" /loglevel warn</option></para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/log <replaceable>logpath</replaceable></option></term>
+      <listitem>
+        <para>Writes Logger messages to the specified file. Existing content is preserved and new messages are appended.</para>
+        <para>Example: <option>WinMergeU path1 path2 /log "C:\tmp\winmerge.log"</option></para>
       </listitem>
     </varlistentry>
 
