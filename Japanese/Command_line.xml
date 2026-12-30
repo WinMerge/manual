@@ -75,6 +75,8 @@ rep="norepeat"><option>/unpacker</option>
 <replaceable>unpacker-name</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/prediffer</option>
 <replaceable>prediffer-name</replaceable></arg> <arg choice="opt"
+rep="norepeat"><option>/aligner</option>
+<replaceable>aligner-name</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/cp</option>
 <replaceable>codepage</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/fileext</option>
@@ -557,8 +559,8 @@ WorkingCopy</userinput>. スペースを含む説明はダブルクォーテー�
       <term><option>/unpacker <replaceable>プラグインパイプライン</replaceable></option></term>
       <listitem>
         <para>
-Unpacker プラグインのプラグインパイプラインを指定します。例: <option>/unpacker
-"SortAscending|SelectLines 1-10"</option></para>
+展開プラグインのプラグインパイプラインを指定します。例: <option>/unpacker "SortAscending|SelectLines
+1-10"</option></para>
       </listitem>
     </varlistentry>
 
@@ -566,8 +568,17 @@ Unpacker プラグインのプラグインパイプラインを指定します�
       <term><option>/prediffer <replaceable>プラグインパイプライン</replaceable></option></term>
       <listitem>
         <para>
-Prediffer プラグインのプラグインパイプラインを指定します。例: <option>/prediffer "IgnoreColumns
+比較前処理プラグインのプラグインパイプラインを指定します。例: <option>/prediffer "IgnoreColumns
 1-10"</option></para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/aligner <replaceable>プラグインパイプライン</replaceable></option></term>
+      <listitem>
+        <para>
+行合わせプラグインのプラグインパイプラインを指定します。例: <option>/aligner
+"PreventBlankLineMatch"</option></para>
       </listitem>
     </varlistentry>
 

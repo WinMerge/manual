@@ -702,6 +702,18 @@
             </varlistentry>
 
             <varlistentry>
+              <term><varname>Aligner</varname></term>
+              <listitem>
+                <para>
+                  Returns the name or pipeline of the aligner plugin used for the file comparison, or an empty string if no aligner was used.
+                  This is a global attribute (does not support side-specific prefixes).
+                  Example: <literal>Aligner = "PreventBlankLineMatch"</literal> to show files compared using that aligner,
+                  or <literal>Aligner != ""</literal> to show all files where an aligner was used.
+                </para>
+              </listitem>
+            </varlistentry>
+
+            <varlistentry>
               <term><varname>EOL</varname></term>
               <listitem>
                 <para>Returns the end-of-line (EOL) style as an integer value. For files, returns the predominant EOL style; for lines, returns the EOL style of that specific line.</para>

@@ -463,11 +463,11 @@ format="PNG" /> </imageobject><textobject>
       <screen>&lt;?xml version='1.0' encoding='UTF-8'?&gt;
 &lt;project&gt;
    &lt;paths&gt;
-      &lt;left&gt;c:\travail\projet1&lt;/left&gt;
+      &lt;left&gt;c:\work\project1&lt;/left&gt;
       &lt;left-readonly&gt;1&lt;/left-readonly&gt;
-      &lt;middle&gt;c:\travail\projet2&lt;/middle&gt;
+      &lt;middle&gt;c:\work\project2&lt;/middle&gt;
       &lt;middle-readonly&gt;1&lt;/middle-readonly&gt;
-      &lt;right&gt;c:\travail\projet3&lt;/right&gt;
+      &lt;right&gt;c:\work\project3&lt;/right&gt;
       &lt;right-readonly&gt;0&lt;/right-readonly&gt;
       &lt;filter&gt;Visual C++ loose&lt;/filter&gt;
       &lt;subfolders&gt;0&lt;/subfolders&gt;
@@ -587,6 +587,14 @@ contenir chacun de ces éléments :</para>
 
           <listitem>
             <para>Nom du plug-in précomparateur ou pipeline du plug-in</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><sgmltag>aligner</sgmltag></term>
+
+          <listitem>
+            <para>Aligner plugin name or plugin pipeline</para>
           </listitem>
         </varlistentry>
 

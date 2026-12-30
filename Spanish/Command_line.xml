@@ -78,6 +78,8 @@ rep="norepeat"><option>/unpacker</option>
 <replaceable>unpacker-name</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/prediffer</option>
 <replaceable>prediffer-name</replaceable></arg> <arg choice="opt"
+rep="norepeat"><option>/aligner</option>
+<replaceable>aligner-name</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/cp</option>
 <replaceable>codepage</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/fileext</option>
@@ -649,6 +651,15 @@ complementos</replaceable></option></term>
         <para>
 Especifica la secuencia del complemento para el complemento
 prediferenciador. Ejemplo: <option>/prediffer "IgnoreColumns 1-10"</option></para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/aligner <replaceable>plugin pipeline</replaceable></option></term>
+      <listitem>
+        <para>
+Specifies the plugin pipeline for the Aligner plugin.  Example:
+<option>/aligner "PreventBlankLineMatch"</option></para>
       </listitem>
     </varlistentry>
 

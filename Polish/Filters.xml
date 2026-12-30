@@ -727,6 +727,19 @@ wyświetlić wszystkie pliki, w których użyto preróżnicy.</para>
             </varlistentry>
 
             <varlistentry>
+              <term><varname>Aligner</varname></term>
+              <listitem>
+                <para>
+Returns the name or pipeline of the aligner plugin used for the file
+comparison, or an empty string if no aligner was used.  This is a global
+attribute (does not support side-specific prefixes).  Example:
+<literal>Aligner = "PreventBlankLineMatch"</literal> to show files compared
+using that aligner, or <literal>Aligner != ""</literal> to show all files
+where an aligner was used.</para>
+              </listitem>
+            </varlistentry>
+
+            <varlistentry>
               <term><varname>EOL</varname></term>
               <listitem>
                 <para>Zwraca styl końca linii (EOL) jako wartość całkowitą. W przypadku plików

@@ -78,6 +78,8 @@ rep="norepeat"><option>/unpacker</option>
 <replaceable>unpacker-name</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/prediffer</option>
 <replaceable>prediffer-name</replaceable></arg> <arg choice="opt"
+rep="norepeat"><option>/aligner</option>
+<replaceable>aligner-name</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/cp</option>
 <replaceable>codepage</replaceable></arg> <arg choice="opt"
 rep="norepeat"><option>/fileext</option>
@@ -644,6 +646,15 @@ Spécifie le canal de plug-ins pour le plug-in Décompresseur. Exemple :
         <para>
 Spécifie le canal de plug-ins pour le plug-in Précomparateur. Exemple :
 <option>/prediffer "IgnoreColumns 1-10"</option></para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><option>/aligner <replaceable>plugin pipeline</replaceable></option></term>
+      <listitem>
+        <para>
+Specifies the plugin pipeline for the Aligner plugin.  Example:
+<option>/aligner "PreventBlankLineMatch"</option></para>
       </listitem>
     </varlistentry>
 

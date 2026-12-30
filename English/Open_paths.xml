@@ -581,6 +581,14 @@ to compare one file/folder against several files/folders.</para> </tip> -->
         </varlistentry>
 
         <varlistentry>
+          <term><sgmltag>aligner</sgmltag></term>
+
+          <listitem>
+            <para>Aligner plugin name or plugin pipeline</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
           <term><sgmltag>window-type</sgmltag></term>
 
           <listitem>

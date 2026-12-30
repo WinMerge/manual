@@ -448,19 +448,19 @@ format="PNG" /> </imageobject><textobject>
       <para>I file di progetto sono semplici file XML con estensione <filename
 class="extension">.WinMerge</filename>. Per esempio:</para>
 
-      <screen>&lt;?xml versione='1.0' codifica='UTF-8'?&gt;
-&lt;progetto&gt;
-&lt;percorsi&gt;
-&lt;sinistra&gt;c:\lavoro\progetto1&lt;/sinistra&gt;
-&lt;left-readonly&gt;1&lt;/left-readonly&gt;
-&lt;centro&gt;c:\lavoro\progetto2&lt;/centro&gt;
-&lt;sola lettura centrale&gt;1&lt;/sola lettura centrale&gt;
-&lt;destra&gt;c:\lavoro\progetto3&lt;/destra&gt;
-&lt;right-readonly&gt;0&lt;/right-readonly&gt;
-&lt;filter&gt;Visual C++ sciolto&lt;/filter&gt;
-&lt;sottocartelle&gt;0&lt;/sottocartelle&gt;
-&lt;/percorsi&gt;
-&lt;/progetto&gt;</screen>
+      <screen>&lt;?xml version='1.0' encoding='UTF-8'?&gt;
+&lt;project&gt;
+   &lt;paths&gt;
+      &lt;left&gt;c:\work\project1&lt;/left&gt;
+      &lt;left-readonly&gt;1&lt;/left-readonly&gt;
+      &lt;middle&gt;c:\work\project2&lt;/middle&gt;
+      &lt;middle-readonly&gt;1&lt;/middle-readonly&gt;
+      &lt;right&gt;c:\work\project3&lt;/right&gt;
+      &lt;right-readonly&gt;0&lt;/right-readonly&gt;
+      &lt;filter&gt;Visual C++ loose&lt;/filter&gt;
+      &lt;subfolders&gt;0&lt;/subfolders&gt;
+   &lt;/paths&gt;
+&lt;/project&gt;</screen>
 
       <para>Un file di progetto contiene un elemento <sgmltag>paths</sgmltag> che può
 contenere uno di ciascuno di questi elementi:</para>
@@ -575,6 +575,14 @@ contenere uno di ciascuno di questi elementi:</para>
 
           <listitem>
             <para>Preferire il nome del plugin o la pipeline del plugin</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><sgmltag>aligner</sgmltag></term>
+
+          <listitem>
+            <para>Aligner plugin name or plugin pipeline</para>
           </listitem>
         </varlistentry>
 

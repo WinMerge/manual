@@ -629,6 +629,17 @@ DifferentMiddleRight</literal> と指定すると、左のみが中央と異な�
             </varlistentry>
 
             <varlistentry>
+              <term><varname>Aligner</varname></term>
+              <listitem>
+                <para>
+ファイル比較に使用された行合わせプラグインの名前を返します。行合わせプラグインが使用されていない場合は空文字列を返します。これはグローバル属性であり（左右別のプレフィックスには対応していません）。例:
+<literal>Aligner = "PreventBlankLineMatch"</literal> は PreventBlankLineMatch
+行合わせプラグインを使用して比較されたファイルを表示し、<literal>Aligner != ""</literal>
+は行合わせプラグインが使用されたすべてのファイルを表示します。</para>
+              </listitem>
+            </varlistentry>
+
+            <varlistentry>
               <term><varname>EOL</varname></term>
               <listitem>
                 <para>行末 (EOL) スタイルを整数値として返します。ファイルに対しては主要な EOL スタイルを返し、行に対してはその行の EOL スタイルを返します。</para>

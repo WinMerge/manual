@@ -755,6 +755,19 @@ confrontati usando il prediffer IgnoreColumns, o <literal>Prediffer !=
             </varlistentry>
 
             <varlistentry>
+              <term><varname>Aligner</varname></term>
+              <listitem>
+                <para>
+Returns the name or pipeline of the aligner plugin used for the file
+comparison, or an empty string if no aligner was used.  This is a global
+attribute (does not support side-specific prefixes).  Example:
+<literal>Aligner = "PreventBlankLineMatch"</literal> to show files compared
+using that aligner, or <literal>Aligner != ""</literal> to show all files
+where an aligner was used.</para>
+              </listitem>
+            </varlistentry>
+
+            <varlistentry>
               <term><varname>EOL</varname></term>
               <listitem>
                 <para>Restituisce lo stile di fine riga (EOL) come valore intero. Per i file,

@@ -491,7 +491,7 @@ format="PNG" /> </imageobject><textobject>
           <term><sgmltag>unpacker</sgmltag></term>
 
           <listitem>
-            <para>Unpacker プラグイン名またはプラグイン パイプライン</para>
+            <para>展開プラグイン名またはプラグイン パイプライン</para>
           </listitem>
         </varlistentry>
 
@@ -499,7 +499,15 @@ format="PNG" /> </imageobject><textobject>
           <term><sgmltag>prediffer</sgmltag></term>
 
           <listitem>
-            <para>Prediffer プラグイン名またはプラグイン パイプライン</para>
+            <para>比較前処理プラグイン名またはプラグイン パイプライン</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><sgmltag>aligner</sgmltag></term>
+
+          <listitem>
+            <para>行合わせプラグイン名またはプラグイン パイプライン</para>
           </listitem>
         </varlistentry>
 
