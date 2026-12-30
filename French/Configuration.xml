@@ -1966,18 +1966,18 @@ images.</para>
     </section>
 
     <section>
-      <title>Prefer WIC decoder</title>
+      <title>Préférer le décodeur WIC</title>
       <itemizedlist>
         <listitem>
           <para>
-<option>Disabled</option> (default): WinMerge uses its standard image
-decoder.</para>
+<option>Désactivé</option> (par défaut) : WinMerge utilise son décodeur
+d'images standard.</para>
         </listitem>
 
         <listitem>
           <para>
-<option>Enabled</option>: WinMerge prefers the Windows Imaging Component
-(WIC) decoder when opening images.</para>
+<option>Activé</option> : WinMerge utilise de préférence le décodeur Windows
+Imaging Component (WIC) pour ouvrir les images.</para>
         </listitem>
       </itemizedlist>
     </section>
@@ -2402,15 +2402,16 @@ différences de ligne</guimenuitem> </menuchoice>.</para>
                 <itemizedlist>
                   <listitem>
                     <para>
-<guilabel>Character level</guilabel> (default): Highlights individual
-characters that are different. This option can be useful if you are looking
-for changes within words, or for file formats that do not have clear word
-breaks.</para>
+<guilabel>Précision au caractère</guilabel> (par défaut) : met en évidence
+les caractères individuels qui diffèrent. Cette option peut être utile si
+vous recherchez des changements à l'intérieur des mots, ou pour des formats
+de fichiers n'ayant pas de coupures de mots claires.</para>
                   </listitem>
 
                   <listitem>
                     <para>
-<guilabel>Word-level</guilabel>: Highlights entire words that are different.</para>
+<guilabel>Précision au mot</guilabel> : met en évidence les mots entiers qui
+sont différents.</para>
 
                     <itemizedlist>
                       <listitem>
@@ -2640,12 +2641,13 @@ puis revenez au schéma modifié.</para>
 
     <variablelist>
       <varlistentry>
-        <term><guilabel>Hatch deleted lines</guilabel></term>
+        <term><guilabel>Hachurer les lignes supprimées</guilabel></term>
 
         <listitem>
           <para>
-When enabled, draws deleted lines (empty placeholder lines) with a diagonal
-hatch pattern instead of a solid background color.</para>
+Si cette option est activée, les lignes supprimées (lignes vides de
+remplissage) sont dessinées avec des hachures diagonales au lieu d'une
+couleur d'arrière-plan unie.</para>
         </listitem>
       </varlistentry>
     </variablelist>
@@ -2725,20 +2727,22 @@ puis revenez au schéma modifié.</para>
 
   <section id="Configuration_colors_system">
     <title>
-Colors &gt; System page<indexterm>
-        <primary>system colors</primary>
+Page Couleurs &gt; Système<indexterm>
+        <primary>couleurs du système</primary>
 
         <secondary>préférences</secondary>
       </indexterm></title>
 
     <para>
-Use this page to customize the system colors used by WinMerge. Enable
-<guilabel>Use custom system colors</guilabel>, select a system color from
-the list, and click its color box to choose a replacement color.</para>
+Utilisez cette page pour personnaliser les couleurs du système utilisées par
+WinMerge. Activez <guilabel>Utiliser les couleurs du système
+personnalisées</guilabel>, sélectionnez une couleur du système dans la
+liste, puis cliquez sur sa case de couleur pour choisir une couleur de
+remplacement.</para>
 
     <para>
-To revert to the default system colors, click
-<guibutton>Defaults</guibutton>.</para>
+Pour rétablir les couleurs du système par défaut, cliquez sur <guibutton>Par
+défaut</guibutton>.</para>
   </section>
 
   <section id="Configuration_archive">
@@ -3136,18 +3140,19 @@ numéro de la page de code. Par exemple, <userinput>UTF-8</userinput> ou
 
       <important>
         <para>
-Character conversions can result in lossy conversions. Use this option with
-care when files use a codepage that differs from your current codepage.</para>
+Les conversions de caractères peuvent entraîner des pertes. Utilisez cette
+option avec prudence lorsque les fichiers utilisent une page de code
+différente de votre page de code actuelle.</para>
       </important>
 
       <itemizedlist>
         <listitem>
           <para>
-<option>Enabled</option> (default): WinMerge detects the codepage for these
-extensions: <filename class="extension">html</filename>, <filename
-class="extension">rc</filename> (resource files for VC++)  and <filename
-class="extension">xml</filename>. The detected codepage overrides the
-setting for the default codepage option.</para>
+<option>Activé</option> (par défaut) : WinMerge détecte la page de code pour
+ces extensions : <filename class="extension">html</filename>, <filename
+class="extension">rc</filename> (fichiers de ressources pour VC++) et
+<filename class="extension">xml</filename>. La page de code détectée
+remplace le paramètre de l'option de page de code par défaut.</para>
 
           <para>
 Cette option est intéressante lorsque vos documents utilisent une page de
@@ -3178,8 +3183,9 @@ option.</para>
 
         <listitem>
           <para>
-<option>Disabled</option>: WinMerge does not read codepage information from
-the source files. It uses the default codepage setting instead.</para>
+<option>Désactivé</option> : WinMerge ne lit pas les informations de page de
+code à partir des fichiers sources. Il utilise à la place le paramètre de
+page de code par défaut.</para>
         </listitem>
       </itemizedlist>
     </section>
@@ -3263,14 +3269,15 @@ raccourcis WinMerge et Comparer.</para>
     </section>
 
     <section>
-      <title>Jump List</title>
+      <title>Liste de raccourcis</title>
 
       <para>
-The Jump List displays recent comparisons and provides shortcuts for
-starting new text, table, binary, image, webpage, and folder comparisons, as
-well as comparing clipboard contents. Select an item to open it again, or
-click <guibutton>Clear all recent items</guibutton> to remove the recent
-comparison history.</para>
+La liste de raccourcis affiche les comparaisons récentes et fournit des
+raccourcis pour démarrer de nouvelles comparaisons de texte, de tableaux, de
+fichiers binaires, d'images, de pages Web et de dossiers, ainsi que pour
+comparer le contenu du presse-papiers. Sélectionnez un élément pour l'ouvrir
+à nouveau, ou cliquez sur <guibutton>Effacer tous les éléments
+récents</guibutton> pour supprimer l'historique des comparaisons récentes.</para>
     </section>
   </section>
 </article>

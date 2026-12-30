@@ -110,23 +110,23 @@ caracteres de dichas columnas.</para>
       </varlistentry>
 
       <varlistentry>
-        <term>Aligner: improve line alignment<indexterm>
-            <primary>aligner plugins</primary>
+        <term>Alineador: mejora la alineación de las líneas<indexterm>
+            <primary>complementos alineadores</primary>
           </indexterm></term>
 
         <listitem>
-          <para>This type of plugin transforms the text used to determine line alignment
-during a comparison. It helps WinMerge match corresponding lines when the
-original text contains differences that would otherwise make alignment
-difficult.</para>
+          <para>Este tipo de complemento transforma el texto utilizado para determinar la
+alineación de las líneas durante una comparación. Ayuda a WinMerge a
+emparejar las líneas correspondientes cuando el texto original contiene
+diferencias que, de otro modo, dificultarían la alineación.</para>
 
-          <para>The original file contents are not changed. The transformed text is used
-only to determine line alignment, while the original text is displayed in
-the Compare window.</para>
+          <para>El contenido original de los archivos no se modifica. El texto transformado
+se utiliza únicamente para determinar la alineación de las líneas, mientras
+que en la ventana de comparación se muestra el texto original.</para>
 
-          <para>Example plugin: an Aligner plugin can ignore indentation differences when
-matching lines in source code, or ignore specified columns when aligning CSV
-files.</para>
+          <para>Complemento de ejemplo: un complemento alineador puede ignorar las
+diferencias de sangría al emparejar líneas de código fuente, o ignorar
+columnas especificadas al alinear archivos CSV.</para>
         </listitem>
       </varlistentry>
     </variablelist>
@@ -144,10 +144,11 @@ complemento: cuando la extensión de un archivo comparado coincide con una
 extensión de la lista del complemento, este se considera un
 <firstterm>complemento sugerido.</firstterm></para>
 
-    <para>There are separate WinMerge options for the unpacking, prediffer, and
-aligner types, described later in this topic, that enable you to apply the
-plugins either manually or automatically. There is no automatic mode for
-editor complement plugins.</para>
+    <para>Existen opciones independientes de WinMerge para los tipos de
+desempaquetado, prediferenciación y alineación, que se describen más
+adelante en este tema y que permiten aplicar los complementos de forma
+manual o automática. No existe un modo automático para los complementos de
+edición.</para>
 
     <para>Cuando se aplican complementos a un archivo seleccionado mediante el modo
 automático, WinMerge busca en su lista de complementos sugeridos para ese
@@ -395,54 +396,61 @@ no es necesario volver a analizarlos.</para>
     </section>
 
     <section>
-      <title>Applying aligner plugins in the Folder Compare window</title>
+      <title>Aplicación de complementos alineadores en la ventana de comparación de
+carpetas</title>
 
-      <para>With aligner plugins, you set the mode
-(<firstterm>&lt;Automatic&gt;</firstterm> or
-<firstterm>&lt;None&gt;</firstterm>) or the plugin name for individual
-files.</para>
+      <para>Con los complementos alineadores se configura el modo
+(<firstterm>&lt;Automático&gt;</firstterm> o
+<firstterm>&lt;Ninguno&gt;</firstterm>) o el nombre del complemento para
+cada archivo individual.</para>
 
-      <para>To set the mode for one or more files in the Folder Compare window,
-right-click the files and choose <menuchoice> <guimenu>Plugin
-Settings</guimenu> <guisubmenu>Aligner Settings</guisubmenu> </menuchoice>,
-then choose one of the submenu options:</para>
+      <para>Para configurar el modo de uno o varios archivos en la ventana de
+comparación de carpetas, haga clic con el botón derecho del ratón sobre los
+archivos y seleccione <menuchoice> <guimenu>Configuración de
+complementos</guimenu> <guisubmenu>Configuración del alineador</guisubmenu>
+</menuchoice> y, a continuación, seleccione una de las opciones del submenú:</para>
 
       <itemizedlist>
         <listitem>
-          <para><guisubmenu>&lt;Automatic&gt;</guisubmenu> selects the first aligner plugin
-available for the file type.</para>
+          <para><guisubmenu>&lt;Automático&gt;</guisubmenu> selecciona el primer complemento
+alineador disponible para ese tipo de archivo.</para>
         </listitem>
 
         <listitem>
-          <para><guisubmenu>&lt;None&gt;</guisubmenu> means that no aligner plugin is used.</para>
+          <para><guisubmenu>&lt;Ninguno&gt;</guisubmenu> significa que no se utiliza ningún
+complemento alineador.</para>
         </listitem>
       </itemizedlist>
 
       <para>Pulse la tecla <keycap>F5</keycap> para actualizar la ventana.</para>
 
-      <para>When you open a file from the Folder Compare window, your aligner setting
-for that file is applied before the File Compare window is opened.</para>
+      <para>Cuando abre un archivo desde la ventana de comparación de carpetas, la
+configuración del alineador para ese archivo se aplica antes de que se abra
+la ventana de comparación de archivos.</para>
     </section>
 
     <section>
-      <title>Applying aligner plugins in the File Compare window</title>
+      <title>Aplicación de complementos alineadores en la ventana de comparación de
+archivos</title>
 
-      <para>In the File Compare window, you can apply an aligner plugin by clicking
-<menuchoice> <guimenu>Plugins</guimenu> <guisubmenu>Aligner</guisubmenu>
-</menuchoice> and choosing one of the plugins in the list.  Suggested
-plugins are indicated at the top of the list.</para>
+      <para>En la ventana de comparación de archivos, puede aplicar un complemento
+alineador haciendo clic en <menuchoice> <guimenu>Complementos</guimenu>
+<guisubmenu>Alineador</guisubmenu> </menuchoice> y seleccionando uno de los
+complementos de la lista. Los complementos recomendados aparecen en la parte
+superior de la lista.</para>
 
-      <para>The files are compared again after the plugin is applied, so you don't need
-to rescan the files.</para>
+      <para>Los archivos se vuelven a comparar una vez aplicado el complemento, por lo
+que no es necesario volver a analizarlos.</para>
     </section>
 
     <section>
       <title>Uso de flujos de trabajo de complementos</title>
 
-      <para>Plugin pipelines allow you to chain multiple plugins and filter expressions
-using the pipe character (<keycap>|</keycap>) as a separator. Plugin
-pipelines can be used with all plugin types: unpacker, prediffer, aligner,
-and editor complement plugins.</para>
+      <para>Las cadenas de complementos le permiten encadenar varios complementos y
+expresiones de filtro utilizando el carácter de barra vertical
+(<keycap>|</keycap>) como separador. Las cadenas de complementos se pueden
+utilizar con todos los tipos de complementos: desempaquetadores,
+prediferenciadores, alineadores y de edición.</para>
 
       <para>Los complementos se especifican por su nombre. Por ejemplo:</para>
 
@@ -2705,15 +2713,16 @@ texto (por ejemplo, archivos NC y BASIC).</para>
 
     <section id="IgnoreAccents">
       <title><filename>IgnoreAccents<indexterm>
-          <primary>IgnoreAccents plugin file</primary>
+          <primary>Archivo del complemento IgnoreAccents</primary>
         </indexterm></filename></title>
     
-      <para>This plugin ignores differences in accents and diacritical marks.  It
-normalizes Unicode text to decomposed form, removes combining diacritical
-marks, and then normalizes the text to composed form.</para>
+      <para>Este complemento ignora las diferencias de acentos y signos
+diacríticos. Normaliza el texto Unicode a su forma descompuesta, elimina los
+signos diacríticos combinables y, a continuación, normaliza el texto a su
+forma compuesta.</para>
     
-      <para>This plugin can also generate an Aligner pipeline, which uses the same text
-transformation to improve line alignment.</para>
+      <para>Este complemento también puede generar una cadena de alineador, que utiliza
+la misma transformación de texto para mejorar la alineación de las líneas.</para>
     
       <para><segmentedlist>
           <segtitle>Categoría</segtitle>
@@ -2730,13 +2739,14 @@ transformation to improve line alignment.</para>
 
     <section id="IgnoreAllWhitespace">
       <title><filename>IgnoreAllWhitespace<indexterm>
-          <primary>IgnoreAllWhitespace plugin file</primary>
+          <primary>Archivo del complemento IgnoreAllWhitespace</primary>
         </indexterm></filename></title>
     
-      <para>This plugin ignores all whitespace characters, including spaces and tabs.</para>
+      <para>Este complemento ignora todos los caracteres de espacio en blanco, incluidos
+los espacios y las tabulaciones.</para>
     
-      <para>This plugin can also generate an Aligner pipeline, which removes whitespace
-characters when matching lines.</para>
+      <para>Este complemento también puede generar una cadena de alineador, que elimina
+los caracteres de espacio en blanco al emparejar las líneas.</para>
     
       <para><segmentedlist>
           <segtitle>Categoría</segtitle>
@@ -2753,13 +2763,14 @@ characters when matching lines.</para>
     
     <section id="IgnoreCase">
       <title><filename>IgnoreCase<indexterm>
-          <primary>IgnoreCase plugin file</primary>
+          <primary>Archivo del complemento IgnoreCase</primary>
         </indexterm></filename></title>
     
-      <para>This plugin ignores differences between uppercase and lowercase letters.</para>
+      <para>Este complemento ignora las diferencias entre letras mayúsculas y
+minúsculas.</para>
     
-      <para>This plugin can also generate an Aligner pipeline, which converts text to
-lowercase when matching lines.</para>
+      <para>Este complemento también puede generar una cadena de alineador, que
+convierte el texto a minúsculas al emparejar las líneas.</para>
     
       <para><segmentedlist>
           <segtitle>Categoría</segtitle>
@@ -2776,15 +2787,15 @@ lowercase when matching lines.</para>
     
     <section id="PreventBlankLineMatch">
       <title><filename>PreventBlankLineMatch<indexterm>
-          <primary>PreventBlankLineMatch plugin file</primary>
+          <primary>Archivo del complemento PreventBlankLineMatch</primary>
         </indexterm></filename></title>
     
-      <para>This plugin prevents blank lines at different positions from being matched
-with each other during line alignment.</para>
+      <para>Este complemento evita que las líneas en blanco situadas en posiciones
+diferentes se emparejen entre sí durante la alineación de las líneas.</para>
     
-      <para>Blank lines are replaced with unique identifiers based on the file path and
-line number, so that blank lines at different positions are treated as
-different lines.</para>
+      <para>Las líneas en blanco se sustituyen por identificadores únicos basados en la
+ruta del archivo y el número de línea, de modo que las líneas en blanco
+situadas en posiciones diferentes se traten como líneas diferentes.</para>
     
       <para><segmentedlist>
           <segtitle>Categoría</segtitle>
@@ -2792,7 +2803,7 @@ different lines.</para>
           <segtitle>Argumentos del complemento</segtitle>
           <segtitle>Compatibilidad con el cuadro de diálogo Configuración</segtitle>
           <seglistitem>
-            <seg>Aligner</seg>
+            <seg>Alineador</seg>
             <seg><filename class="extension">*.nomatch</filename></seg>
             <seg>No</seg>
           </seglistitem>

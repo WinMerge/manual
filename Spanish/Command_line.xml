@@ -179,17 +179,19 @@ filtro o un nombre si contienen espacios.</para>
 
     <varlistentry>
       <indexterm>
-        <primary>display filter</primary>
+        <primary>filtro de visualización</primary>
         <secondary>aplicación en la línea de comandos</secondary>
       </indexterm>
 
-      <term><option>/displayfilter <replaceable>filter-expression</replaceable></option></term>
-      <term><option>/fd <replaceable>filter-expression</replaceable></option></term>
+      <term><option>/displayfilter
+<replaceable>expresión-de-filtro</replaceable></option></term>
+      <term><option>/fd <replaceable>expresión-de-filtro</replaceable></option></term>
       <listitem>
-        <para>Applies a display filter expression and shows the display filter bar.  The
-filter target is inferred from the opened comparison window type: Text/Table
-compare applies a display line filter, and Folder compare applies a display
-file filter.</para>
+        <para>Aplica una expresión de filtro de visualización y muestra la barra del
+filtro de visualización. El destino del filtro se deduce del tipo de ventana
+de comparación abierta: la comparación de texto o de tablas aplica un filtro
+de visualización de líneas, y la comparación de carpetas aplica un filtro de
+visualización de archivos.</para>
       </listitem>
     </varlistentry>
 

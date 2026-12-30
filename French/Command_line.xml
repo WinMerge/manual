@@ -180,17 +180,19 @@ masque de filtre ou d'un nom contenant des espaces.</para>
 
     <varlistentry>
       <indexterm>
-        <primary>display filter</primary>
+        <primary>filtre d'affichage</primary>
         <secondary>application en ligne de commande</secondary>
       </indexterm>
 
-      <term><option>/displayfilter <replaceable>filter-expression</replaceable></option></term>
-      <term><option>/fd <replaceable>filter-expression</replaceable></option></term>
+      <term><option>/displayfilter
+<replaceable>expression-de-filtre</replaceable></option></term>
+      <term><option>/fd <replaceable>expression-de-filtre</replaceable></option></term>
       <listitem>
-        <para>Applies a display filter expression and shows the display filter bar.  The
-filter target is inferred from the opened comparison window type: Text/Table
-compare applies a display line filter, and Folder compare applies a display
-file filter.</para>
+        <para>Applique une expression de filtre d'affichage et affiche la barre du filtre
+d'affichage. La cible du filtre est déduite du type de fenêtre de
+comparaison ouverte : la comparaison de texte ou de tableaux applique un
+filtre d'affichage des lignes, et la comparaison de dossiers applique un
+filtre d'affichage des fichiers.</para>
       </listitem>
     </varlistentry>
 
