@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: WinMerge (doc) - IT - 05.10.2026\n"
 "Report-Msgid-Bugs-To: https://github.com/WinMerge/winmerge/issues\n"
-"POT-Creation-Date: 2026-12-30 14:36+0900\n"
+"POT-Creation-Date: 2027-01-01 08:45+0900\n"
 "PO-Revision-Date: 2026-10-05 14:00+0200\n"
 "Last-Translator: bovirus <bovirus@gmail.com>\n"
 "Language-Team: bovirus (bovirus@gmail.com)\n"
@@ -8265,6 +8265,7 @@ msgstr "Rilevamento Ins/Del"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><guilabel>
 #: English/Compare_images.xml:119 English/Compare_images.xml:141
+#: English/Compare_images.xml:179
 msgid "None"
 msgstr "Nessuno"
 
@@ -8278,23 +8279,93 @@ msgstr "Verticale"
 msgid "Horizontal"
 msgstr "Orizzontale"
 
+#. type: Content of: <article><section><section><title>
+#: English/Compare_images.xml:131
+msgid "Size Matching"
+msgstr ""
+
+#. type: Content of: <article><section><section><para>
+#: English/Compare_images.xml:133
+msgid ""
+"When the images have different dimensions, you can scale them before they "
+"are compared. Select a mode in the <guilabel>Size Matching</guilabel> box in "
+"the Location Pane, or from the <menuchoice><guimenu>Image</"
+"guimenu><guimenuitem>Size Matching</guimenuitem></menuchoice> menu. The "
+"aspect ratio of each image is preserved, and the image files are not resized."
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
+#: English/Compare_images.xml:142
+msgid "Compares the images at their original sizes."
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><term>
+#: English/Compare_images.xml:145
+msgid ""
+"Enlarge by Whole Number (Nearest Neighbor) - <guilabel>Enlarge (Nearest)</"
+"guilabel>"
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
+#: English/Compare_images.xml:146
+msgid ""
+"Enlarges each smaller image by the largest whole-number factor that does not "
+"exceed the width or height of the largest image. This keeps pixel edges "
+"sharp."
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><term>
+#: English/Compare_images.xml:151
+msgid ""
+"Enlarge to Largest (Matched Filter) - <guilabel>Enlarge (Matched)</guilabel>"
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
+#: English/Compare_images.xml:152
+msgid ""
+"Enlarges smaller images to fit the size of the largest image, using a "
+"resampling filter chosen automatically by comparing the result with that "
+"image."
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><term>
+#: English/Compare_images.xml:157
+msgid ""
+"Shrink to Smallest (Matched Filter) - <guilabel>Shrink (Matched)</guilabel>"
+msgstr ""
+
+#. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
+#: English/Compare_images.xml:158
+msgid ""
+"Shrinks larger images to cover the size of the smallest image, using a "
+"resampling filter chosen automatically by comparing the result with that "
+"image."
+msgstr ""
+
+#. type: Content of: <article><section><section><note><para>
+#: English/Compare_images.xml:164
+msgid ""
+"With the two Matched Filter modes, differences cannot be copied to an image "
+"that is scaled."
+msgstr ""
+
 #. type: Content of: <article><section><section><title><indexterm><primary>
-#: English/Compare_images.xml:132
+#: English/Compare_images.xml:170
 msgid "Overlay"
 msgstr "Sovrapposizione"
 
 #. type: Content of: <article><section><section><title>
-#: English/Compare_images.xml:131
+#: English/Compare_images.xml:169
 msgid "Overlaying<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "Sovrapposizione<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><term>
-#: English/Compare_images.xml:137
+#: English/Compare_images.xml:175
 msgid "Mode"
 msgstr "Modalità"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
-#: English/Compare_images.xml:139
+#: English/Compare_images.xml:177
 msgid ""
 "Currently the following <emphasis>Overlay Modes</emphasis> are possible:"
 msgstr ""
@@ -8302,27 +8373,27 @@ msgstr ""
 "sovrapposizione</emphasis>:"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><guilabel>
-#: English/Compare_images.xml:142
+#: English/Compare_images.xml:180
 msgid "XOR"
 msgstr "XOR"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><guilabel>
-#: English/Compare_images.xml:143
+#: English/Compare_images.xml:181
 msgid "Alpha Blend"
 msgstr "Miscela Alfa"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><itemizedlist><listitem><guilabel>
-#: English/Compare_images.xml:144
+#: English/Compare_images.xml:182
 msgid "Alpha Blend Animation"
 msgstr "Animazione della fusione alfa"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><term>
-#: English/Compare_images.xml:151
+#: English/Compare_images.xml:189
 msgid "Alpha"
 msgstr "Alfa"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
-#: English/Compare_images.xml:153
+#: English/Compare_images.xml:191
 msgid ""
 "The <guilabel>Alpha</guilabel> slider defines how strong the alpha blending "
 "of the overlay nodes <guilabel>Alpha Blend</guilabel> or <guilabel>Alpha "
@@ -8333,18 +8404,18 @@ msgstr ""
 "<guilabel>Animazione fusione alfa</guilabel>."
 
 #. type: Content of: <appendix><table><title>
-#: English/Compare_images.xml:163 English/Compare_images.xml:168
+#: English/Compare_images.xml:201 English/Compare_images.xml:206
 #: English/Shortcut_keys.xml:777
 msgid "Zoom"
 msgstr "Zoom"
 
 #. type: Content of: <article><section><section><title>
-#: English/Compare_images.xml:162
+#: English/Compare_images.xml:200
 msgid "Zooming<placeholder type=\"indexterm\" id=\"0\"/>"
 msgstr "Zoom<placeholder type=\"indexterm\" id=\"0\"/>"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
-#: English/Compare_images.xml:170
+#: English/Compare_images.xml:208
 msgid ""
 "With the <guilabel>Zoom</guilabel> slider you can zoom in or out of the "
 "images."
@@ -8353,12 +8424,12 @@ msgstr ""
 "immagini."
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><term>
-#: English/Compare_images.xml:175
+#: English/Compare_images.xml:213
 msgid "Page"
 msgstr "Pagina"
 
 #. type: Content of: <article><section><section><variablelist><varlistentry><listitem><para>
-#: English/Compare_images.xml:177
+#: English/Compare_images.xml:215
 msgid ""
 "If the image format support multiple pages you can select the current page "
 "with the <guilabel>Page</guilabel> number box."

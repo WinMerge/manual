@@ -113,6 +113,34 @@ linkend="Command_line" />」を参照してください。</para>
     </section>
 
     <section>
+      <title>サイズの調整</title>
+
+      <para>画像のサイズが異なる場合は、拡大または縮小してから比較できます。ロケーション
+ペインの<guilabel>サイズ合わせ</guilabel>ボックス、または<menuchoice><guimenu>画像</guimenu><guimenuitem>サイズ合わせ</guimenuitem></menuchoice>メニューでモードを選択します。各画像の縦横比は保たれ、画像ファイルのサイズは変更されません。</para>
+
+      <variablelist>
+        <varlistentry>
+          <term>なし</term>
+          <listitem><para>画像を元のサイズのまま比較します。</para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>整数倍で拡大 (最近傍補間) - <guilabel>拡大 (最近傍)</guilabel></term>
+          <listitem><para>小さい画像をそれぞれ、最も大きい画像の幅と高さを超えない最大の整数倍で拡大します。これにより、ピクセルの輪郭が鮮明に保たれます。</para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>最大サイズに拡大 (適合フィルタ) - <guilabel>拡大 (適合)</guilabel></term>
+          <listitem><para>小さい画像を、最も大きい画像のサイズに収まるように拡大します。リサンプリング フィルタは、拡大結果をその画像と比較して自動的に選択されます。</para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>最小サイズに縮小 (適合フィルタ) - <guilabel>縮小 (適合)</guilabel></term>
+          <listitem><para>大きい画像を、最も小さい画像のサイズを覆うように縮小します。リサンプリング フィルタは、縮小結果をその画像と比較して自動的に選択されます。</para></listitem>
+        </varlistentry>
+      </variablelist>
+
+      <note><para>適合フィルタを使う 2 つのモードでは、拡大または縮小された画像に差異をコピーすることはできません。</para></note>
+    </section>
+
+    <section>
       <title>重ね合わせ<indexterm>
         <primary>重ね合わせ</primary>
       </indexterm></title>

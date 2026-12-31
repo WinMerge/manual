@@ -126,6 +126,46 @@ diferencias de color.</para>
     </section>
 
     <section>
+      <title>Size Matching</title>
+
+      <para>When the images have different dimensions, you can scale them before they
+are compared. Select a mode in the <guilabel>Size Matching</guilabel> box in
+the Location Pane, or from the
+<menuchoice><guimenu>Image</guimenu><guimenuitem>Size
+Matching</guimenuitem></menuchoice> menu. The aspect ratio of each image is
+preserved, and the image files are not resized.</para>
+
+      <variablelist>
+        <varlistentry>
+          <term>Ninguna</term>
+          <listitem><para>Compares the images at their original sizes.</para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Enlarge by Whole Number (Nearest Neighbor) - <guilabel>Enlarge
+(Nearest)</guilabel></term>
+          <listitem><para>Enlarges each smaller image by the largest whole-number factor that does not
+exceed the width or height of the largest image. This keeps pixel edges
+sharp.</para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Enlarge to Largest (Matched Filter) - <guilabel>Enlarge (Matched)</guilabel></term>
+          <listitem><para>Enlarges smaller images to fit the size of the largest image, using a
+resampling filter chosen automatically by comparing the result with that
+image.</para></listitem>
+        </varlistentry>
+        <varlistentry>
+          <term>Shrink to Smallest (Matched Filter) - <guilabel>Shrink (Matched)</guilabel></term>
+          <listitem><para>Shrinks larger images to cover the size of the smallest image, using a
+resampling filter chosen automatically by comparing the result with that
+image.</para></listitem>
+        </varlistentry>
+      </variablelist>
+
+      <note><para>With the two Matched Filter modes, differences cannot be copied to an image
+that is scaled.</para></note>
+    </section>
+
+    <section>
       <title>Superposición<indexterm>
         <primary>Superposición</primary>
       </indexterm></title>
